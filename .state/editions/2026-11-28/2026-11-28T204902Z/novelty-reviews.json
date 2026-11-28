@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "insect physiology / non-human model",
+      "reason": "This study examines sleep regulation and host-seeking behavior following dietary protein ingestion in the mosquito Aedes aegypti. It lacks direct relevance to human aging or clinical healthspan.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "08b02bffb5b2ddc5f6e06fd4": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational biomarker correlation",
+      "reason": "Purely observational, cross-sectional epidemiological study (NHANES and hospital records) linking a blood biomarker ratio (RAR) to subjective sleep disturbance without establishing a causal or biophysical mechanism.",
+      "angle": "Investigating how systemic inflammation and albumin status interact in sleep architecture, provided a mechanistic intervention study emerges.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic lifestyle advisory",
+      "reason": "Recycles basic, broad lifestyle advice (reading for pleasure reduces stress and correlates with dementia risk) without revealing a novel biological pathway or intervention design.",
+      "angle": "Exploring the specific cognitive reserve or neural network maintenance mechanisms engaged by immersive reading versus other cognitive activities.",
+      "mode": "agent"
+    },
+    "82082d874dfa5b346759731c": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "clinical practice strategy / diagnostic nuance",
+      "reason": "Offers actionable clinical strategy addressing the medical paradox of sarcopenic obesity management—specifically balancing intentional weight loss against muscle protein loss and functional decline in older Asian populations.",
+      "angle": "How to structure caloric deficit and targeted resistance exercise in older adults with sarcopenic obesity to prevent functional loss.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology / non-human animal model",
+      "reason": "Focuses on environmental toxicology, copper bioaccumulation, and oxidative stress in marine fish (Oryzias melastigma). Out of scope for human health and healthy aging.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "missing content / generic association",
+      "reason": "The candidate entry lacks abstract text or specific physiological findings beyond a title indicating an association between sleep patterns and organ aging.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "recycled population epidemiological finding",
+      "reason": "Standard U-shaped epidemiological association between sleep duration (6.4–7.8 hours) and longevity. Lacks new mechanistic insights or concrete clinical interventions.",
+      "angle": "Evaluating biological clocks and cellular repair mechanisms during optimal sleep windows.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural / plant toxicology",
+      "reason": "Investigates microplastics and heavy metal toxicity in cucumber seedlings. Irrelevant to human healthy aging and longevity.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "4d9868983f5e51628bbe3603": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "broad institutional report summary",
+      "reason": "Institutional progress report summary listing generalized achievements across Alzheimer's disease research without focusing on a single breakthrough, novel trial result, or novel mechanism.",
+      "angle": "Highlighting specific translation-ready cellular therapies or novel diagnostic biomarkers cited within the NIH annual report.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "82082d874dfa5b346759731c"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "08b02bffb5b2ddc5f6e06fd4",
+    "7adb93617f970897a05fdfb4",
+    "c4583bde677abcbc81a84c9f",
+    "50f6c5396a72b8ff5c13f042",
+    "d4018a08049e4ccb1eeedfee",
+    "9404da098bb029ddba1c98c8",
+    "4d9868983f5e51628bbe3603"
+  ],
+  "mode": "agent"
+}
