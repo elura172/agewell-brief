@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "insect physiology / non-human",
+      "reason": "Investigates blood-feeding and sleep duration in Aedes aegypti mosquitoes. It lacks relevance to human aging, longevity, or human healthspan.",
+      "angle": "None for a human longevity and health audience.",
+      "mode": "agent"
+    },
+    "08b02bffb5b2ddc5f6e06fd4": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Cross-sectional NHANES study linking the red blood cell distribution width-to-albumin ratio to self-reported sleep disturbance. Lacks a clear, tested biological or cellular mechanism.",
+      "angle": "None; observational epidemiological association based on survey data.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "generic lifestyle / observational",
+      "reason": "Generic public news coverage on reading reducing dementia risk and stress. Lacks novel molecular or physiological mechanism.",
+      "angle": "None; generic wellness advice.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "cognitive neuroscience / null result",
+      "reason": "fMRI study on the phonological loop and sentence comprehension under working memory constraints. Highly specialized cognitive psychology with null primary interaction results.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "empty metadata",
+      "reason": "Title only with no abstract or structural details provided.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology / toxicology",
+      "reason": "Examines microplastic and cadmium toxicity in cucumber seedlings. Irrelevant to human biological aging and healthspan.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "aquatic ecotoxicology",
+      "reason": "Investigates copper bioaccumulation and salinity in marine medaka fish. Irrelevant to human longevity.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled topic / empty summary",
+      "reason": "Generic title from 2023 on circadian dysfunction in Alzheimer's with no abstract data provided.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled topic / missing abstract",
+      "reason": "Headline link without abstract or distinct mechanistic evidence. Broad topic already heavily covered.",
+      "angle": "None.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "08b02bffb5b2ddc5f6e06fd4",
+    "7adb93617f970897a05fdfb4",
+    "2c230304f994b1bd3d12c5d7",
+    "50f6c5396a72b8ff5c13f042",
+    "9404da098bb029ddba1c98c8",
+    "c4583bde677abcbc81a84c9f",
+    "39c6dc6485c5ad778cf80f35",
+    "d1f0483bd285ad49a95ee3e5"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
