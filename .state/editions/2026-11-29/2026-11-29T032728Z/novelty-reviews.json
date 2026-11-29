@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "animal model / non-human biology",
+      "reason": "Examines blood meal-induced protein sleep regulation in mosquitoes (Aedes aegypti). Has no direct relevance to human aging or healthy healthspan.",
+      "angle": "N/A - hold due to lack of human aging relevance.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic observational association",
+      "reason": "Re-hashes common lifestyle recommendations linking reading to a 33% reduction in Alzheimer's risk without providing any specific biological or physiological mechanism.",
+      "angle": "N/A - hold due to lack of mechanistic detail and generic headline.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquaculture / environmental toxicology",
+      "reason": "Focuses on copper toxicity and osmoregulation in marine medaka (Oryzias melastigma). Out of scope for human health and longevity.",
+      "angle": "N/A - hold due to non-human aquaculture scope.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "basic cognitive psychology / null result",
+      "reason": "Investigates the phonological loop in sentence comprehension with a null interaction result between task constraint and plausibility. Low reader-stop power and no clear translation to cognitive aging.",
+      "angle": "N/A - hold due to weak novelty and null finding.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "institutional report summary",
+      "reason": "Generic NIH grant progress update stub without specific breakthrough findings, mechanisms, or actionable data.",
+      "angle": "N/A - hold due to generic administrative nature.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "empty stub / observational correlation",
+      "reason": "Article payload contains an empty summary. Generic epidemiological title linking sleep to organ aging.",
+      "angle": "N/A - hold due to lack of abstract text and purely observational theme.",
+      "mode": "agent"
+    },
+    "680ee0f34e682161e68f6f8f": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "physiological mechanism / targeted cohort intervention",
+      "reason": "Presents specific acute neurobiological and cerebral blood flow dynamics (fNIRS prefrontal cortex monitoring and BDNF isoform tracking) in response to high-intensity arm ergometry in adults with spinal cord injury.",
+      "angle": "How high-intensity upper-body exercise triggers acute prefrontal hyperperfusion and BDNF release to bolster working memory following spinal cord injury.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant biology / environmental agriculture",
+      "reason": "Investigates microplastics and cadmium toxicity on cucumber seedlings. Irrelevant to human health and longevity.",
+      "angle": "N/A - hold due to agricultural plant scope.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty stub / familiar topic",
+      "reason": "Empty summary stub covering a well-established association (circadian dysfunction in early Alzheimer's) from 2023.",
+      "angle": "N/A - hold due to lack of text and missing novel mechanism.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "680ee0f34e682161e68f6f8f"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "7adb93617f970897a05fdfb4",
+    "c4583bde677abcbc81a84c9f",
+    "2c230304f994b1bd3d12c5d7",
+    "f89e8a853c8143bbdea1aa59",
+    "50f6c5396a72b8ff5c13f042",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
