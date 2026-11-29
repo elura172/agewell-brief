@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "mechanistic_insight",
+      "reason": "Offers a distinct biological mechanism showing how blood-derived dietary protein directly regulates post-prandial sleep duration and arousal thresholds independently of the core circadian clock cycle gene in A. aegypti.",
+      "angle": "Dietary protein as a direct driver of post-prandial sleep regulation beyond the master circadian clock.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Lacks biological or cellular mechanism; relies on broad observational associations and generic lifestyle advice regarding reading and dementia risk.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology_aquaculture",
+      "reason": "Focuses on environmental co-exposure toxicity in marine fish (Oryzias melastigma), which lacks direct relevance to human healthy aging or longevity.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "empty_summary",
+      "reason": "No summary or mechanistic detail provided to evaluate novelty; appears to be routine observational population data on sleep and organ aging.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Pure observational epidemiology correlating sleep duration windows with healthy aging without establishing a novel physiological mechanism.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "null_finding",
+      "reason": "Investigation into working memory components during sentence processing resulted in null findings without a clear biological breakthrough or application for healthy aging.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "botanical_crop_science",
+      "reason": "Focuses on plant physiology and ecotoxicology in cucumber seedlings, falling outside human healthspan and longevity.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "recycled_concept",
+      "reason": "Extremely sparse summary detailing a well-established association between circadian disruption and early-stage Alzheimer's disease.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "252214d1fcd695f60475b024": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "therapeutic_mechanism",
+      "reason": "Uses patient-derived iPSC models (dopaminergic and dentate gyrus neurons) to demonstrate how isotretinoin modulates RAI1 haploinsufficiency and fixes neurodevelopmental dysfunction.",
+      "angle": "Reversing RAI1-driven neuronal dysfunction: How retinoid signaling modulation restores patient-derived iPSC models.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "7d568d70ae094b1bb65bec5a",
+    "252214d1fcd695f60475b024"
+  ],
+  "held_back": [
+    "7adb93617f970897a05fdfb4",
+    "c4583bde677abcbc81a84c9f",
+    "50f6c5396a72b8ff5c13f042",
+    "d4018a08049e4ccb1eeedfee",
+    "2c230304f994b1bd3d12c5d7",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
