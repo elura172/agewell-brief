@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "insect biology / non-human model",
+      "reason": "Investigates blood-fed dietary protein sleep regulation in mosquitoes (Aedes aegypti). While it establishes a clear behavioral and genetic model for sleep post-feeding, it lacks direct relevance to human aging, longevity, or healthspan.",
+      "angle": "How dietary protein triggers prolonged post-meal sleep states in disease vectors.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational lifestyle association",
+      "reason": "Generic lifestyle advice linking pleasure reading to reduced Alzheimer's risk. Lacks a concrete, tested biological or physiological pathway, relying instead on high-level statistical correlations and broad stress-reduction claims.",
+      "angle": "Why cognitive reserve activities like reading correlate with lower dementia risk.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology / non-human model",
+      "reason": "Focuses on copper toxicity, osmoregulation, and oxidative stress in marine medaka (Oryzias melastigma). This is an aquatic ecotoxicology study without translational relevance to human longevity or healthy aging.",
+      "angle": "Environmental toxicity and osmoregulatory stress in marine fish exposed to copper.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Empty summary and pure observational association linking sleep patterns to organ aging. Without a specified mechanistic driver or molecular model, it falls under routine epidemiological sleep correlations.",
+      "angle": "Mapping human sleep architecture variations against systemic markers of organ aging.",
+      "mode": "agent"
+    },
+    "8bb108c54104fcb98367b1ac": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "mechanistic review / pathway target",
+      "reason": "Provides a precise molecular target (the ACSL4-ferroptosis axis) and details how food-derived bioactive peptides modulate lipid remodeling and the Nrf2/SLC7A11/GPX4 defense system to protect gut mucosal integrity.",
+      "angle": "Targeting the ACSL4-ferroptosis axis: How targeted bioactive peptides prevent gut barrier degradation.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled epidemiological correlation",
+      "reason": "Title-only submission repeating the broad observational correlation that 6.4 to 7.8 hours of sleep aids healthy aging. Lacks novel biological mechanism or actionable breakthrough.",
+      "angle": "The epidemiological sweet spot for daily sleep duration and healthy aging.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "institutional report",
+      "reason": "Generic administrative progress report summary from the NIH/NIA without specific scientific data, experimental findings, or novel mechanism highlighted.",
+      "angle": "Overview of institutional priorities in federal Alzheimer's research funding.",
+      "mode": "agent"
+    },
+    "4d9868983f5e51628bbe3603": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "institutional report",
+      "reason": "Duplicate annual NIH/NIA administrative progress report lacking actionable research data or detailed physiological mechanisms.",
+      "angle": "Annual federal benchmarks in Alzheimer's and related dementia research.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "null cognitive neuroscience finding",
+      "reason": "Investigates phonological loop constraints on sentence comprehension using fMRI. While neuroimaging is utilized, the study yielded a null interaction result, offering limited novelty or practical healthspan application for aging populations.",
+      "angle": "The neural limits of the phonological loop in processing sentence plausibility under memory load.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "8bb108c54104fcb98367b1ac"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "7adb93617f970897a05fdfb4",
+    "c4583bde677abcbc81a84c9f",
+    "50f6c5396a72b8ff5c13f042",
+    "d4018a08049e4ccb1eeedfee",
+    "f89e8a853c8143bbdea1aa59",
+    "4d9868983f5e51628bbe3603",
+    "2c230304f994b1bd3d12c5d7"
+  ],
+  "mode": "agent"
+}

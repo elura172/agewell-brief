@@ -1,0 +1,25 @@
+[
+  {
+    "article_id": "8bb108c54104fcb98367b1ac",
+    "study_type": "Literature review",
+    "key_claims": [
+      "ACSL4 promotes ferroptosis by facilitating the incorporation of long-chain polyunsaturated fatty acids into cell membrane phospholipids, increasing susceptibility to lipid peroxidation.",
+      "Ferroptosis contributes to intestinal epithelial damage, tight junction disruption, and barrier dysfunction in conditions like inflammatory bowel disease, necrotizing enterocolitis, and ischemia-reperfusion injury.",
+      "Bioactive peptides derived from food, plants, and microorganisms show potential antioxidant, anti-inflammatory, and barrier-protective properties that may modulate the ACSL4-ferroptosis network.",
+      "Direct validation of specific peptide targets and proven direct ACSL4 inhibition by food-derived peptides remains limited."
+    ],
+    "limitations": [
+      "Direct evidence establishing target engagement or direct ACSL4 regulation by bioactive peptides is currently limited.",
+      "Total iron measurements and general ROS assays are insufficient to distinguish between redox-active iron modulation and general antioxidant mechanisms.",
+      "Mechanisms require further validation across isolated intestinal epithelial cells, organoids, and disease-relevant animal models using precise genetic and pharmacological approaches.",
+      "Surrogate biomarker scores or isolated biochemical endpoints do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "what_not_to_say": [
+      "Do not state that food-derived bioactive peptides directly inhibit ACSL4 unless target engagement has been explicitly proven.",
+      "Do not claim that peptide-iron binding or total iron reduction automatically proves a decrease in ferroptotic cell death.",
+      "Do not assert that increased tight-junction protein expression (such as ZO-1) alone proves restored selective intestinal permeability.",
+      "Do not suggest that surrogate clock scores or biomarker models measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "moderate"
+  }
+]
