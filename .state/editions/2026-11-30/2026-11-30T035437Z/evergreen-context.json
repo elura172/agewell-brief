@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "d010c7895f6a0d3557cfb732",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "e7e2d20dc3405c28",
+        "source": "Dr. Maiken Nedergaard (2012) — The Glymphatic System & Astrocyte-Mediated Sleep Clearance",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 22
+      },
+      {
+        "source_id": "4f70da432ef323fc",
+        "source": "Dr. Hans Selye (1956) — The Stress of Life & General Adaptation Syndrome",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 22
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]

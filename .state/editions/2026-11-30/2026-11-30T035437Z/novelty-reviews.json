@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "entomology / non-human model",
+      "reason": "This study examines blood-meal-induced sleep changes in the mosquito species Aedes aegypti. It has no application to human healthspan, longevity, or healthy aging.",
+      "angle": "N/A - irrelevant subject matter for human healthspan.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic observational reporting",
+      "reason": "Reports on broad observational associations between leisure reading and Alzheimer's risk without identifying any concrete cellular or biophysical mechanism.",
+      "angle": "N/A - generic lifestyle observation without biological pathway investigation.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquaculture / ecotoxicology",
+      "reason": "Investigates heavy metal and microplastic accumulation in a marine fish model (Oryzias melastigma). Out of scope for human health and longevity.",
+      "angle": "N/A - marine ecotoxicology with no human health context.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Title-only submission linking sleep patterns to organ aging. Fails to provide specific physiological or biological mechanisms in the text, relying on high-level epidemiological association.",
+      "angle": "N/A - lacks text detailing concrete cellular mechanism.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "botanical agriculture / microplastics",
+      "reason": "Focuses entirely on microplastic and cadmium absorption in cucumber seedlings. Belongs in plant toxicology/agricultural research.",
+      "angle": "N/A - crop physiology.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "cognitive neuroscience / null result",
+      "reason": "Uses fMRI to test working memory constraints on sentence comprehension during dual-task articulation, yielding a null interaction result with no clear aging application.",
+      "angle": "N/A - basic cognitive linguistics with a null finding.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled epidemiological claim",
+      "reason": "Generic press report headline linking sleep duration to biological aging without any mechanistic details or abstract provided.",
+      "angle": "N/A - duplicate coverage of generic sleep-aging observational links.",
+      "mode": "agent"
+    },
+    "d010c7895f6a0d3557cfb732": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "clinical rehabilitation innovation",
+      "reason": "Proposes a novel, highly specific neuromotor rehabilitation strategy using complex Arabic phonemes to recruit distributed subcortical and brainstem networks for stroke and dysarthria recovery.",
+      "angle": "How targeted complex phonetic exercises recruit deep speech-motor networks to improve neurogenic speech rehabilitation.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "outdated headline / redundant",
+      "reason": "A 2023 review title on sleep and early Alzheimer's disease without provided body text or novel biological mechanisms.",
+      "angle": "N/A - older literature title submission.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "d010c7895f6a0d3557cfb732"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "7adb93617f970897a05fdfb4",
+    "c4583bde677abcbc81a84c9f",
+    "50f6c5396a72b8ff5c13f042",
+    "9404da098bb029ddba1c98c8",
+    "2c230304f994b1bd3d12c5d7",
+    "d1f0483bd285ad49a95ee3e5",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
