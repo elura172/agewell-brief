@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "irrelevant_species_biology",
+      "reason": "This study examines dietary protein-induced sleep post-blood meal in Aedes aegypti mosquitoes. It lacks relevance to human health, aging, or clinical translation.",
+      "angle": "N/A - Off-topic insect ecology study.",
+      "mode": "agent"
+    },
+    "33f2e3b27b35d21ac543ceb5": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "review_paper",
+      "reason": "It is a broad narrative review summarizing how polyphenols might mitigate microplastic toxicity via overlapping redox and barrier pathways. Lacks a single novel empirical mechanistic dataset.",
+      "angle": "How dietary polyphenols like quercetin interact with cell barriers to counter environmental microplastic exposure.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "generic_observational_lifestyle",
+      "reason": "Reports generic news linking pleasure reading to lower Alzheimer's risk without proposing or testing a concrete physical biological mechanism.",
+      "angle": "N/A - Generic lifestyle advice with pure observational correlation.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "null_cognitive_fMRI",
+      "reason": "Investigates phonological loop involvement in sentence comprehension via articulatory suppression fMRI, but yields mostly non-significant interactions and null findings.",
+      "angle": "N/A - Preliminary cognitive neuroimaging with non-significant primary interactions.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "missing_abstract_observational",
+      "reason": "The abstract is completely blank, and the title points to a broad observational community association between sleep patterns and organ aging.",
+      "angle": "N/A - Missing abstract content and generic epidemiology correlation.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "A standard systematic review and meta-analysis on music therapy in schizophrenia spectrum disorders. Routine clinical review without novel biological mechanism.",
+      "angle": "N/A - Conventional meta-analysis of behavioral interventions in schizophrenia.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural_plant_biology",
+      "reason": "Focuses on microplastics and cadmium accumulation in cucumber seedlings. Held back under plant production/botanical cohort rules.",
+      "angle": "N/A - Plant physiology study without direct human health relevance.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "stub_epidemiology",
+      "reason": "Extremely brief headline stub repeating generic observational association between sleep duration and aging without details or mechanism.",
+      "angle": "N/A - Duplicate/stub headline coverage.",
+      "mode": "agent"
+    },
+    "4a2c3f4f882b0ce57c126d87": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "physiological_imaging_mechanistic",
+      "reason": "Links recent dietary antioxidant intake (vitamins C and E) directly to prefrontal cortex hemodynamic responses (HbO via fNIRS) during standardized stress tasks in humans.",
+      "angle": "Nutritional neurobiology: How acute dietary antioxidants buffer stress-induced prefrontal cortex activation.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "4a2c3f4f882b0ce57c126d87"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "33f2e3b27b35d21ac543ceb5",
+    "7adb93617f970897a05fdfb4",
+    "2c230304f994b1bd3d12c5d7",
+    "50f6c5396a72b8ff5c13f042",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "d1f0483bd285ad49a95ee3e5"
+  ],
+  "mode": "agent"
+}
