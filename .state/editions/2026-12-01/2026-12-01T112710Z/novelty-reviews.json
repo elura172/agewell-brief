@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "33f2e3b27b35d21ac543ceb5": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "mechanistic evaluation & counter-narrative",
+      "reason": "Evaluates how polyphenols specifically modulate cellular pathways (redox, gut barrier integrity, and microbiota) targeted by micro- and nanoplastic toxicity, while sharply separating solid direct evidence (quercetin) from indirect mechanistic hype.",
+      "angle": "Can polyphenols shield your gut from microplastics? What the molecular evidence actually shows versus supplement marketing hype.",
+      "mode": "agent"
+    },
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "insect physiology / non-human model",
+      "reason": "Focuses on post-prandial sleep regulation and host-seeking behavior in mosquitoes driven by blood protein. It lacks translational relevance to human healthspan or aging.",
+      "angle": "How dietary protein regulates sleep duration and host-seeking behavior in mosquitoes.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "generic lifestyle association",
+      "reason": "Pure observational correlation linking leisure reading to lower Alzheimer's risk without exploring any specific biophysical, cellular, or neural network mechanism.",
+      "angle": "Why reading for pleasure correlates with brain resilience in older adults.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural plant biology",
+      "reason": "Investigates microplastic and cadmium toxicity in cucumber seedlings using LA-ICP-MS imaging. Falls directly under non-human/agricultural plant research.",
+      "angle": "How microplastics and heavy metals interact to impair crop seedling growth.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "missing content / generic association",
+      "reason": "The entry provides no abstract summary or details regarding specific biological aging mechanisms or organ-specific clocks.",
+      "angle": "Exploring the link between sleep patterns and systemic organ aging.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "meta-analysis / clinical trial summary",
+      "reason": "A standard systematic review on music therapy for schizophrenia outcomes. While clinically useful, it lacks a novel molecular or neurobiological mechanism.",
+      "angle": "Evaluating music therapy as an adjunct intervention for schizophrenia-spectrum disorders.",
+      "mode": "agent"
+    },
+    "2c230304f994b1bd3d12c5d7": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "cognitive neuroscience / null result",
+      "reason": "Examines working memory constraints and sentence processing using fMRI under articulatory suppression, but yields mostly inconclusive/null interaction results.",
+      "angle": "How the brain processes sentence logic when working memory is taxed.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic headline / pure correlation",
+      "reason": "Extremely brief headline-only item linking sleep duration to accelerated aging without detailing the biological clocks or cellular mechanism involved.",
+      "angle": "The connection between nightly sleep duration and biological age acceleration.",
+      "mode": "agent"
+    },
+    "183a9cdbd4e8be73037d68b9": {
+      "score": 66,
+      "decision": "commission",
+      "novelty_type": "specific cellular mechanism & neurobiology",
+      "reason": "Presents direct in vivo two-photon imaging of alpha-synuclein pathology in visual cortex layers (L2/3 and L4) over extended timepoints (up to 11 months), showing precise layer-specific circuit adaptations during Lewy Body Dementia progression.",
+      "angle": "How toxic alpha-synuclein aggregates alter specific cortical layers over time before visual symptoms appear.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "33f2e3b27b35d21ac543ceb5",
+    "183a9cdbd4e8be73037d68b9"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "7adb93617f970897a05fdfb4",
+    "9404da098bb029ddba1c98c8",
+    "50f6c5396a72b8ff5c13f042",
+    "985d724ae838aa7ddccac75f",
+    "2c230304f994b1bd3d12c5d7",
+    "d1f0483bd285ad49a95ee3e5"
+  ],
+  "mode": "agent"
+}

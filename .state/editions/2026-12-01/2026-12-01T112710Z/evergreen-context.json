@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "33f2e3b27b35d21ac543ceb5",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "4eaca125856ed9e3",
+        "source": "Dr. Martin Picard (2018) — Mitochondrial Psychobiology & Cellular Energy Resistance",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 25
+      },
+      {
+        "source_id": "7cd643e6f594a31c",
+        "source": "Dr. Otto Warburg (1924) — The Metabolism of Tumours & Cytochrome Oxygen Respiration",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 23
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]
