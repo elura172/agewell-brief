@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "aa6fdd404256fbdc445087ab",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "669f3413522efc26",
+        "source": "Dr. Roeland van Wijk (2014) — Light in Shaping Life: Biophotonics in Human Bio-Assessment",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 29
+      },
+      {
+        "source_id": "c282f56688b23539",
+        "source": "Dr. Vlail Kaznacheev (1976) — The Cytopathic Mirror Effect & Optical Intercellular Transfer",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 17
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]

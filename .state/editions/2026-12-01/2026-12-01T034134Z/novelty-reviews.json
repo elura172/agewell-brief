@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "33f2e3b27b35d21ac543ceb5": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "mechanistic synthesis",
+      "reason": "Provides a structured critical evaluation contrasting direct experimental evidence (quercetin) versus indirect mechanistic pathways (anthocyanins, resveratrol) for dietary polyphenols counteracting microplastic-induced biological toxicity.",
+      "angle": "Beyond the buzzwords: Which specific polyphenols actually have direct experimental proof against microplastic-induced gut and redox damage?",
+      "mode": "agent"
+    },
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "vector biology",
+      "reason": "Meets hold criteria: focused purely on insect biology/mosquito behavioral physiology with no direct relevance to human healthy aging or clinical sleep medicine.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "lifestyle correlation",
+      "reason": "Generic public-health advice relying on broad observational correlations without explaining a specific biophysical or molecular mechanism.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty metadata",
+      "reason": "Candidate entry lacks abstract text or specific physiological details to evaluate novelty.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "aa6fdd404256fbdc445087ab": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "named cellular mechanism",
+      "reason": "Identifies a specific molecular mechanism where pectolinarigenin drives proteasome-dependent degradation of PIM1 kinase to prevent vascular smooth muscle cell phenotypic switching and plaque vulnerability.",
+      "angle": "Targeting PIM1 kinase degradation: How a natural flavonoid blocks vascular smooth muscle remodeling to stabilize atherosclerotic plaques.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Standard population-level correlation between sleep duration and aging outcomes with no mechanism details provided.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "4a2c3f4f882b0ce57c126d87": {
+      "score": 55,
+      "decision": "hold",
+      "novelty_type": "preliminary clinical neuroimaging",
+      "reason": "Uses acute fNIRS imaging during stress tasks, but relies on 24-hour dietary recall correlations in young adults without isolating clear causal pathways.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology",
+      "reason": "Meets hold criteria: focused on agricultural plant toxicity (cucumber seedlings exposed to heavy metals and microplastics).",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "stub headline",
+      "reason": "Candidate is an unpopulated link entry without summary or specific new data.",
+      "angle": "None.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "33f2e3b27b35d21ac543ceb5",
+    "aa6fdd404256fbdc445087ab"
+  ],
+  "held_back": [
+    "7d568d70ae094b1bb65bec5a",
+    "7adb93617f970897a05fdfb4",
+    "50f6c5396a72b8ff5c13f042",
+    "d4018a08049e4ccb1eeedfee",
+    "4a2c3f4f882b0ce57c126d87",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
