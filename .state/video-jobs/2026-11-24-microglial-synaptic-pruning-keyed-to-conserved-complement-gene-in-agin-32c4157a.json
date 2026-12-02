@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains. Cross-species transcriptomics pinpoint a conserved complement gene driving microglial clearance of functional synapses during non-pathological brain aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1915501",
-  "trend": null,
+  "trend": {
+    "rank": 4,
+    "reader_visits": 9
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
