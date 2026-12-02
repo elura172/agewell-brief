@@ -1,0 +1,47 @@
+[
+  {
+    "article_id": "74645abbac207d56edc219b0",
+    "content_type": "signal",
+    "source_title": "Atypical B cells in human tissues share a core transcriptional programme but differ in marker expression",
+    "draft": {
+      "headline": "Single-Cell Atlas Uncovers Core Genetic Program Driving Atypical B Cells Across Human Tissues",
+      "dek": "Mapping multi-organ single-cell data reveals that atypical B cells share a core genetic program across tissues, transforming how scientists identify these immune cells outside blood samples.",
+      "bullets": [
+        "Systemic and tissue-resident atypical B cells share a conserved transcriptional program characterized by consistent upregulation of ITGAX, FCRL5, FGR, ZEB2, ZBTB32, and NKG7.",
+        "Barrier ABCs in the tonsil, appendix, and lung exhibit distinct surface phenotypes, including higher FCRL4 expression and lower levels of CCR7 and CXCR4 than blood counterparts.",
+        "Clonal tracking in the appendix demonstrates that B cells sharing the same lineage can diverge into distinct partial or barrier atypical phenotypes."
+      ],
+      "caveat": "This single-cell atlas analysis relies on reference datasets and transcript correlations without direct functional or clinical outcome measurements.",
+      "sections": [],
+      "paragraphs": [
+        "Atypical B cells expand during chronic infection, autoimmune disease, and aging, but researchers have historically characterized them primarily in blood. To determine whether similar cell populations exist and operate similarly within solid human tissues, investigators used the Tabula Sapiens multi-organ single-cell atlas as a systemic reference point. By comparing gene expression patterns relative to conventional memory B cells, the team tracked atypical B cell populations inside the tonsil, appendix, and lung. In each barrier tissue, they isolated a distinct group termed Barrier ABCs whose transcriptional shifts correlated directly with systemic reference cells. Both systemic and barrier populations consistently upregulated the genes ITGAX, FCRL5, FGR, ZEB2, ZBTB32, and NKG7, establishing a shared molecular signature across diverse anatomical compartments.",
+        "Despite this core program, barrier-resident atypical B cells displayed distinct tissue-dependent phenotypes, including less frequent detection of the transcription factor TBX21, higher expression of FCRL4, lower levels of chemokine receptors CCR7 and CXCR4, and elevated inhibitory receptor gene expression. Furthermore, lineage tracing in the appendix revealed that clonally related B cells can adopt different phenotypes, such as partial versus barrier states. Combining the conserved markers CD11c and NKG7 successfully captured these protein features across blood, tonsil, and spleen. However, surrogate cellular markers and gene expression signatures do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits, leaving the functional outcomes of these distinct surface phenotypes in human physiology to be tested in future studies."
+      ],
+      "autoresearch_antecedents": [
+        {
+          "scientist": "Michael Levin",
+          "year": "2012",
+          "discovery": "Demonstrated that somatic cells use bioelectric voltage gradients to store spatial and functional memory across tissues, anticipating how immune cells like atypical B cells adapt their core transcriptional programs to diverse microenvironments."
+        },
+        {
+          "scientist": "Max Cooper",
+          "year": "1965",
+          "discovery": "Uncovered the fundamental functional bifurcation of lymphocyte lineages, providing the foundational framework that now allows modern single-cell atlases to map specialized B cell states across human barrier tissues."
+        }
+      ],
+      "evidence_position": "emerging"
+    },
+    "bullets": [
+      "Systemic and tissue-resident atypical B cells share a conserved transcriptional program characterized by consistent upregulation of ITGAX, FCRL5, FGR, ZEB2, ZBTB32, and NKG7.",
+      "Barrier ABCs in the tonsil, appendix, and lung exhibit distinct surface phenotypes, including higher FCRL4 expression and lower levels of CCR7 and CXCR4 than blood counterparts.",
+      "Clonal tracking in the appendix demonstrates that B cells sharing the same lineage can diverge into distinct partial or barrier atypical phenotypes."
+    ],
+    "paragraphs": [
+      "Atypical B cells expand during chronic infection, autoimmune disease, and aging, but researchers have historically characterized them primarily in blood. To determine whether similar cell populations exist and operate similarly within solid human tissues, investigators used the Tabula Sapiens multi-organ single-cell atlas as a systemic reference point. By comparing gene expression patterns relative to conventional memory B cells, the team tracked atypical B cell populations inside the tonsil, appendix, and lung. In each barrier tissue, they isolated a distinct group termed Barrier ABCs whose transcriptional shifts correlated directly with systemic reference cells. Both systemic and barrier populations consistently upregulated the genes ITGAX, FCRL5, FGR, ZEB2, ZBTB32, and NKG7, establishing a shared molecular signature across diverse anatomical compartments.",
+      "Despite this core program, barrier-resident atypical B cells displayed distinct tissue-dependent phenotypes, including less frequent detection of the transcription factor TBX21, higher expression of FCRL4, lower levels of chemokine receptors CCR7 and CXCR4, and elevated inhibitory receptor gene expression. Furthermore, lineage tracing in the appendix revealed that clonally related B cells can adopt different phenotypes, such as partial versus barrier states. Combining the conserved markers CD11c and NKG7 successfully captured these protein features across blood, tonsil, and spleen. However, surrogate cellular markers and gene expression signatures do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits, leaving the functional outcomes of these distinct surface phenotypes in human physiology to be tested in future studies."
+    ],
+    "headline": "Single-Cell Atlas Reveals Core Genetic Program Driving Atypical B Cells Across Human Tissues",
+    "dek": "Researchers mapping multi-organ single-cell data find that atypical B cells share a core genetic program across tissues, transforming how scientists identify these immune cells outside blood samples.",
+    "caveat": "This single-cell atlas analysis relies on reference datasets and transcript correlations without direct functional or clinical outcome measurements."
+  }
+]

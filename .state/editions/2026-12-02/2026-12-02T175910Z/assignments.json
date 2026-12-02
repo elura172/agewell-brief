@@ -1,0 +1,16 @@
+{
+  "edition_angle": "Cellular and transcriptional mapping of atypical B cells across human mucosal and systemic barrier tissues.",
+  "assignments": [
+    {
+      "article_id": "74645abbac207d56edc219b0",
+      "role": "lead",
+      "angle": "Focus on the identification of core transcriptional programs shared by systemic and barrier atypical B cells across human organs, highlighting upregulated genes like ITGAX and FCRL5.",
+      "confidence": 0.92,
+      "reason": "Presents direct single-cell atlas data characterizing a specific immune cell population and its transcriptional states across tissues, fitting the Cell Shedding spiral well without relying on observational epidemiology."
+    }
+  ],
+  "held_back": [
+    "All other candidates lacked direct primary molecular/cellular mechanism evidence or fell into observational categories."
+  ],
+  "mode": "agent"
+}

@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7adb93617f970897a05fdfb4": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "generic lifestyle advice",
+      "reason": "Purely observational and repetitive lifestyle advice (reading for pleasure lowers dementia risk) with no novel cellular or physiological mechanism tested.",
+      "angle": "How Five Minutes of Fiction Alters Cortisol Levels",
+      "mode": "agent"
+    },
+    "db269d3a355837fe9265e1f6": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "botanical extract antioxidant screening",
+      "reason": "Standard rodent D-gal accelerated aging model testing a plant flavonoid extract (sea buckthorn). While it measures systemic antioxidant capacities, it represents a routine screening study lacking a distinct paradigm-shifting cellular discovery.",
+      "angle": "Fermented Sea Buckthorn Flavonoids Reverse Hepatic Oxidative Stress",
+      "mode": "agent"
+    },
+    "a4a9c846c65b1a8e3bde7ac1": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "microbiome-gut-brain axis polysaccharide study",
+      "reason": "Another D-gal mouse model evaluating herbal polysaccharides (Polygonatum sibiricum) on neuroinflammation and the microbiome. Relies on standard sequencing and metabolomics without breaking new biophysical ground.",
+      "angle": "Reshaping the Gut Microbiome to Rescue Hippocampal Sphingolipids",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquatic toxicology",
+      "reason": "Focuses on copper toxicity, salinity, and dissolved organic carbon in marine medaka fish (Oryzias melastigma). Commercial/aquatic toxicology with zero aging or human healthspan relevance.",
+      "angle": "Salinity Buffers Copper Influx in Marine Teleosts",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "systematic review",
+      "reason": "Systematic review and meta-analysis of music therapy in schizophrenia-spectrum disorders. While clinically valuable, broad psychiatric intervention reviews lack the precise biological novelty required for Agewell Brief.",
+      "angle": "Nonverbal Auditory Stimulation and Psychosocial Functioning in Psychosis",
+      "mode": "agent"
+    },
+    "a87525176d94305bd0c7cd36": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "targeted pharmacological analog",
+      "reason": "Investigates EF24 (a curcumin analog) limiting abdominal aortic aneurysm via macrophage Nrf2/HO-1 signaling. Shows a concrete molecular target and pathway, but sits slightly outside core aging clocks.",
+      "angle": "Curcumin Analog EF24 Hijacks Macrophage Nrf2 to Halt Aortic Aneurysms",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "government administrative report",
+      "reason": "Routine national research progress report summary from the NIH/NIA without a specific novel experimental finding.",
+      "angle": "Inside the NIH's Latest Strategic Roadmap for Dementia Research",
+      "mode": "agent"
+    },
+    "74645abbac207d56edc219b0": {
+      "score": 55,
+      "decision": "hold",
+      "novelty_type": "immunology single-cell atlas mapping",
+      "reason": "Maps atypical B cells across tissues using single-cell transcriptomics, identifying Barrier ABCs with consistent gene upregulation. Solid cellular immunology, but lacks a direct aging-intervention hook.",
+      "angle": "Single-Cell Atlas Reveals Barrier Atypical B Cells Shared Across Tissues",
+      "mode": "agent"
+    },
+    "ca9fe2eb05f70ddbaca19641": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "nutritional dairy co-product microbiome study",
+      "reason": "Examines milk fat globule membrane co-products protecting against high-fat diet cognitive decline via gut Faecalibaculum rodentium shifts. Interesting axis, but falls into standard nutritional rodent intervention territory.",
+      "angle": "Dairy Co-Product Lipids Alter Gut Metabolism to Protect Cognition",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "7adb93617f970897a05fdfb4",
+    "db269d3a355837fe9265e1f6",
+    "a4a9c846c65b1a8e3bde7ac1",
+    "c4583bde677abcbc81a84c9f",
+    "985d724ae838aa7ddccac75f",
+    "a87525176d94305bd0c7cd36",
+    "f89e8a853c8143bbdea1aa59",
+    "74645abbac207d56edc219b0",
+    "ca9fe2eb05f70ddbaca19641"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
