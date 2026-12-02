@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0c453add7d2d8c8df61d96f8": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "biophysical mechanism",
+      "reason": "Provides a specific, defined molecular mechanism for ferulic acid via direct PRDX1 interaction and SMC-derived IGF1/IGF1R-LAMP2 signaling, moving beyond generic antioxidant claims while realistically highlighting pharmacokinetic and delivery bottlenecks.",
+      "angle": "Beyond generic antioxidants: How ferulic acid targets PRDX1 and smooth muscle signaling to protect aging arteries—and the delivery tech needed to make it work.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "generic observational association",
+      "reason": "Generic headline-driven lifestyle advice reporting observational correlations without detailing any specific cellular, biophysical, or neurobiological mechanism.",
+      "angle": "Can pleasure reading protect the aging brain?",
+      "mode": "agent"
+    },
+    "db269d3a355837fe9265e1f6": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "preclinical botanical extract",
+      "reason": "Uses a standard, synthetic D-galactose-induced accelerated aging mouse model to test a botanical extract; while it measures hepatic enzymes, the findings remain incremental and typical for natural product research.",
+      "angle": "Evaluating fermented sea buckthorn leaf extract against accelerated oxidative aging in mice.",
+      "mode": "agent"
+    },
+    "fc4a3be5ac35d6877ac28ea5": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "frontier technology",
+      "reason": "presents a novel microdialyzer filtration method paired with nanoscale STORM and atomic force microscopy to isolate and categorize soluble vs. insoluble A-beta and tau aggregates directly from human cerebrospinal fluid.",
+      "angle": "Nanoscale filtration of human CSF isolates elusive, toxic Alzheimer's oligomers by physical size and shape.",
+      "mode": "agent"
+    },
+    "a4a9c846c65b1a8e3bde7ac1": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "preclinical botanical/gut-axis study",
+      "reason": "Relies on a standard D-galactose mouse aging model with generic anti-inflammatory and gut microbiome endpoints for a traditional plant polysaccharide.",
+      "angle": "How Polygonatum sibiricum polysaccharides influence gut microbiota and brain metabolomics in aging mice.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "meta-analysis/behavioral therapy",
+      "reason": "A broad systematic review on music therapy in schizophrenia spectrum disorders; lacks direct relevance to biological aging mechanisms or longevity biophysics.",
+      "angle": "Evaluating music therapy's clinical efficacy as an adjunct treatment in schizophrenia spectrum disorders.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant/agricultural toxicology",
+      "reason": "Focuses strictly on heavy metal and microplastic accumulation in cucumber seedlings; falls under plant/crop toxicology without aging or human healthspan application.",
+      "angle": "LA-ICP-MS imaging uncovers synergistic toxicity of microplastics and cadmium in cucumber seedlings.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquatic ecotoxicology",
+      "reason": "Aquatic environmental toxicology studying copper accumulation and osmoregulation in marine fish; lacks relevance to human aging or longevity.",
+      "angle": "How salinity and organic carbon alter copper bioaccumulation and gill physiology in marine fish.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "empty record",
+      "reason": "The entry contains no summary text or abstract details to evaluate.",
+      "angle": "Sleep patterns and organ aging.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "0c453add7d2d8c8df61d96f8",
+    "fc4a3be5ac35d6877ac28ea5"
+  ],
+  "held_back": [
+    "7adb93617f970897a05fdfb4",
+    "db269d3a355837fe9265e1f6",
+    "a4a9c846c65b1a8e3bde7ac1",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "c4583bde677abcbc81a84c9f",
+    "50f6c5396a72b8ff5c13f042"
+  ],
+  "mode": "agent"
+}
