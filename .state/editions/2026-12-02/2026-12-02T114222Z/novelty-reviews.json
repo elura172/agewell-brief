@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7d568d70ae094b1bb65bec5a": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "physiological mechanism",
+      "reason": "Offers a specific behavioral and physiological model demonstrating how blood-derived dietary protein directly regulates post-prandial sleep duration independently of the circadian clock gene cycle in mosquitoes.",
+      "angle": "How dietary protein triggers prolonged sleep responses independently of circadian clock genes in blood-feeding insects.",
+      "mode": "agent"
+    },
+    "db269d3a355837fe9265e1f6": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "recycled supplement claim",
+      "reason": "Standard rodent model testing plant extract antioxidants against D-galactose accelerated aging without introducing a novel biological mechanism beyond general SOD/CAT radical scavenging.",
+      "angle": "Fermented sea buckthorn leaf extract attenuates oxidative stress markers in D-galactose-induced aging mice.",
+      "mode": "agent"
+    },
+    "0c453add7d2d8c8df61d96f8": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "narrative review",
+      "reason": "Review article covering known pathways of ferulic acid in vascular health; while it notes specific interactions like PRDX1 and LAMP2, it lacks novel empirical primary data.",
+      "angle": "Mechanistic insights and pharmacokinetic bottlenecks in translating ferulic acid for vascular protection.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Generic press release aggregating broad lifestyle associations without any specific cellular, biophysical, or physiological mechanism.",
+      "angle": "Observational links between reading for pleasure and reduced cognitive decline risk.",
+      "mode": "agent"
+    },
+    "a4a9c846c65b1a8e3bde7ac1": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "recycled botanical study",
+      "reason": "Standard rodent D-galactose brain aging model showing routine reduction of inflammatory cytokines and gut microbiome shifts via a natural polysaccharide.",
+      "angle": "Polygonatum sibiricum polysaccharides modulate gut microbiota and sphingolipids to attenuate neuroinflammation in mice.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "botanical/agricultural toxicological screen",
+      "reason": "Agricultural plant study examining microplastic and heavy metal accumulation in cucumber seedlings without healthspan or human physiological relevance.",
+      "angle": "Imaging how microplastics alter heavy metal translocation in cucumber seedling vascular networks.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "aquaculture/ecotoxicology screen",
+      "reason": "Ecotoxicology study on medaka fish exposed to marine copper and organic carbon; lacks human longevity or healthspan application.",
+      "angle": "Salinity and organic carbon interactions on copper bioaccumulation in marine fish models.",
+      "mode": "agent"
+    },
+    "50f6c5396a72b8ff5c13f042": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "empty stub",
+      "reason": "Empty abstract summary provided with no methodology or biological findings to evaluate.",
+      "angle": "Community-based observational sleep tracking and systemic organ aging metrics.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "systematic review meta-analysis",
+      "reason": "Broad meta-analysis of behavioral/adjunctive therapy outcomes without testing biological mechanisms or presenting novel molecular insights.",
+      "angle": "Meta-analysis evaluating music therapy efficacy across clinical domains in schizophrenia spectrum disorders.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "7d568d70ae094b1bb65bec5a"
+  ],
+  "held_back": [
+    "db269d3a355837fe9265e1f6",
+    "0c453add7d2d8c8df61d96f8",
+    "7adb93617f970897a05fdfb4",
+    "a4a9c846c65b1a8e3bde7ac1",
+    "9404da098bb029ddba1c98c8",
+    "c4583bde677abcbc81a84c9f",
+    "50f6c5396a72b8ff5c13f042",
+    "985d724ae838aa7ddccac75f"
+  ],
+  "mode": "agent"
+}
