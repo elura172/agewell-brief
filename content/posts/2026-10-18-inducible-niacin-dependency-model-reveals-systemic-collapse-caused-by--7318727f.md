@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['cellular senescence', 'longevity', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}, {"scientist": "Robert O. Becker", "year": "1985", "discovery": "Mapped the perineural glial and Schwann-cell direct-current control system that generates measurable currents of injury, guiding cellular dedifferentiation, bone piezoelectric remodeling, and tissue regeneration. (The Body Electric: Electromagnetism and the Foundation of Life)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-7318727f"
+image: "/images/editions/2026-10-18/2026-10-18-inducible-niacin-dependency-model-reveals-systemic-collapse-caused-by--7318727f-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph illustrating hollow depleted midnight-slate coenzyme rings stalling a gear turbine amid terracotta senescence fractures on the left, refilled by burnt-saffron vitamin rings at center to reignite a structured laminar flame inside mineral-sage mitochondrial cristae on the right."
+image_caption: "Plate — Chronic cellular NAD depletion stalls metabolic turbines and triggers systemic tissue senescence that reverses when dietary niacin replenishes coenzyme pools."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A new mouse model of chronic NAD depletion drives rapid tissue decay and senescence, proving reversible through dietary repletion.

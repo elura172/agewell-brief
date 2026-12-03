@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'longevity']
 frameworks: ['Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Michael Levin", "year": "2012", "discovery": "Demonstrated that non-neural somatic cells communicate through gap-junction voltage gradients (Vmem) that store anatomical pattern memory, and that restoring youthful membrane polarization can override tissue degeneration without genomic editing. (The Bioelectric Morphogenetic Code & Anatomical Homeostasis)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-8b3b1dc1"
+image: "/images/editions/2026-10-24/2026-10-24-social-isolation-and-heavy-smoking-mirror-years-of-accelerated-cogniti-8b3b1dc1-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing an isolated midnight-slate node enveloped in stippled terracotta particulate plumes projecting eroding vectors into a dampening burnt-saffron and mineral-sage sustained-attention waveform inside an unnumbered cranial calibration arc."
+image_caption: "Plate — Social isolation and heavy smoking jointly erode sustained attention waveforms by up to nearly six age-equivalent years across adult cohorts."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 An analysis of 13,866 adults reveals that low social satisfaction and heavy smoking degrade sustained attention by up to nearly six age-equivalent years.

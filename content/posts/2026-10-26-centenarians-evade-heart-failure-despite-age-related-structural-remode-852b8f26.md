@@ -15,6 +15,16 @@ evidence_position: "established"
 topics: ['gut health', 'longevity', 'metabolic health']
 frameworks: ['Higher Flame', 'Inner Garden', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}, {"scientist": "Erwin Schrödinger", "year": "1944", "discovery": "Proposed that living organisms evade thermodynamic decay into equilibrium by continuously extracting 'negative entropy' (free energy order) from their environment and exporting thermal entropy. (What Is Life? The Physical Aspect of the Living Cell)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-852b8f26"
+image: "/images/editions/2026-10-26/2026-10-26-centenarians-evade-heart-failure-despite-age-related-structural-remode-852b8f26-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing a thickened geometric myocardial cross-section with concentric mineral-sage and midnight-slate remodeling striations circulating burnt-saffron systolic-diastolic arcs that deflect terracotta stress vectors, paired with a rotary metabolic turbine and mitochondrial cristae."
+image_caption: "Plate — Centenarian hearts sustain decades of structural remodeling without failing by preserving helical contractile geometry and mitochondrial energetic reserve."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Extreme longevity reveals how hearts withstand decades of physical stress without collapsing into terminal disease.

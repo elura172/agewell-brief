@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "
 evidence_position: "established"
 topics: ['gut health', 'longevity', 'metabolic health']
 frameworks: ['Higher Flame', 'Inner Garden', 'Living Waters']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-0c453add"
+image: "/images/editions/2026-12-02/2026-12-02-ferulic-acid-rewires-arterial-redox-signaling-and-stops-macrophage-eng-0c453add-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting an arterial wall cross-section transitioning from swollen terracotta lipid-engorged macrophages with oxidative sparks on the left through burnt-saffron phenolic rings rewiring midnight-slate redox loops at center to lean mineral-sage macrophages and smooth muscle bands beneath four laminar flow vectors on the right."
+image_caption: "Plate — Ferulic acid rewires arterial redox signaling and curtails macrophage lipid engorgement, calming vascular wall inflammation in preclinical atherosclerosis models."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Preclinical models reveal how a naturally occurring plant acid alters arterial redox signaling and smooth muscle behavior, though human clinical validation remains distant.

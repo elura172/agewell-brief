@@ -15,6 +15,16 @@ evidence_position: "established"
 topics: ['brain health', 'cellular senescence', 'longevity', "men's health", 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Martin Picard", "year": "2018", "discovery": "Established that mitochondria act as social, information-processing organelles that translate psychological stress, circadian rhythm, and autonomic tone into epigenetic, neuroendocrine, and inflammatory signals across the body. (Mitochondrial Psychobiology & Cellular Energy Resistance)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-d967f361"
+image: "/images/editions/2026-10-19/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph contrasting erratic upper terracotta pulsatile hormone spikes against a smooth lower burnt-saffron and mineral-sage laminar curve emanating from hexagonal Leydig cell clusters, flanked by a rotary metabolic switchboard, gear turbine, and mitochondrial cristae."
+image_caption: "Plate — Unlike volatile pulsatile testosterone, constitutive INSL3 output from Leydig cell clusters traces a steady longitudinal arc of male endocrine aging."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states.

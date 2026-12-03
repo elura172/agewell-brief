@@ -15,6 +15,16 @@ evidence_position: "established"
 topics: ['brain health', 'cellular senescence', 'longevity', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-f7fc5507"
+image: "/images/editions/2026-10-05/2026-10-05-mapping-cell-specific-senescence-breaks-the-dogma-of-aging-skeletal-ti-f7fc5507-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph mapping porous mineral-sage trabecular bone scaffolding split between sharp midnight-slate polygonal arrest plates on the left and concentric burnt-saffron and terracotta remodeling rings on the right, flanked by a rotary gear switchboard and mitochondrial flame."
+image_caption: "Plate — Separating p16- and p21-driven senescence states inside trabecular bone reveals distinct cellular niches governing skeletal aging."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Treating p16 and p21 as distinct cellular states reveals how distinct skeletal niches drive bone aging.

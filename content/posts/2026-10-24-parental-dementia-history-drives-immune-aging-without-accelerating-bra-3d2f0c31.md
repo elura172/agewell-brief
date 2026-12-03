@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'longevity']
 frameworks: ['Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Herbert Fröhlich", "year": "1968", "discovery": "Showed theoretically that when metabolic energy pumps dielectric cell membranes above a critical threshold, longitudinal electric dipoles condense into a single coherent vibrational mode in the gigahertz-to-terahertz range. (Long-Range Dipolar Coherence in Biological Membranes)"}, {"scientist": "Maiken Nedergaard", "year": "2012", "discovery": "Discovered the brain's glial-lymphatic (glymphatic) waste-clearance pathway, proving that cortical interstitial space expands by roughly 60% during deep slow-wave sleep so cerebrospinal fluid can flush amyloid-beta and tau via astrocyte AQP4 channels. (The Glymphatic System & Astrocyte-Mediated Sleep Clearance)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-3d2f0c31"
+image: "/images/editions/2026-10-24/2026-10-24-parental-dementia-history-drives-immune-aging-without-accelerating-bra-3d2f0c31-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph dividing a lower circulatory band where midnight-slate lineage vectors convert mineral-sage naive T cells into dense terracotta memory T-cell polygons from an upper unaccelerated cranial dome housing a balanced burnt-saffron geodesic neural network."
+image_caption: "Plate — Parental dementia history shifts peripheral immunity toward aged memory T-cell pools in midlife without accelerating structural brain aging."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Middle-aged adults with a parental history of dementia display a distinct immune shift toward memory T cells rather than generalized neural aging.

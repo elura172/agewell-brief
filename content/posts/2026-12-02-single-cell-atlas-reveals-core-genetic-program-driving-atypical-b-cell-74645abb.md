@@ -13,6 +13,16 @@ source_name: "bioRxiv immunology and cell biology"
 spiral: "Luminous Mind"
 topics: ['brain health', 'cellular senescence', 'longevity']
 frameworks: ['Cell Shedding', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-74645abb"
+image: "/images/editions/2026-12-02/2026-12-02-single-cell-atlas-reveals-core-genetic-program-driving-atypical-b-cell-74645abb-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph mapping four geometric mineral-sage and midnight-slate organ compartments whose atypical immune B-cell nodes link via burnt-saffron transcriptional meridians into a single central genetic signature ring framed by an unnumbered calibration arc."
+image_caption: "Plate — Multi-organ single-cell mapping reveals a shared core transcriptional program uniting atypical B cells across distinct human tissues outside peripheral blood."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Researchers mapping multi-organ single-cell data find that atypical B cells share a core genetic program across tissues, transforming how scientists identify these immune cells outside blood samples.

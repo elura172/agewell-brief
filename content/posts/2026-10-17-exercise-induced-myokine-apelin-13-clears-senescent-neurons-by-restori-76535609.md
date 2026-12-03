@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'cellular senescence', 'longevity', 'mobility']
 frameworks: ['Cell Shedding', 'Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Michael Levin", "year": "2012", "discovery": "Demonstrated that non-neural somatic cells communicate through gap-junction voltage gradients (Vmem) that store anatomical pattern memory, and that restoring youthful membrane polarization can override tissue degeneration without genomic editing. (The Bioelectric Morphogenetic Code & Anatomical Homeostasis)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-76535609"
+image: "/images/editions/2026-10-17/2026-10-17-exercise-induced-myokine-apelin-13-clears-senescent-neurons-by-restori-76535609-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing burnt-saffron myokine waves ascending from striated muscle arcs into a central midnight-slate rotary autophagic compass wheel that disassembles stippled terracotta inflammatory aggregates into clean mineral-sage hexagonal synaptic structures on the right."
+image_caption: "Plate — Exercise-induced apelin-13 reactivates neuronal autophagy, dismantling senescent inflammatory aggregates and preserving synaptic architecture in aging brains."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 By engaging cellular recycling machinery, apelin signaling sweeps away inflammatory proteins in aging brains, preserving cognitive function in animal models.

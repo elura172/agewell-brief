@@ -15,6 +15,16 @@ evidence_position: "established"
 topics: ['brain health', 'cellular senescence', 'longevity']
 frameworks: ['Cell Shedding', 'Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Robert O. Becker", "year": "1985", "discovery": "Mapped the perineural glial and Schwann-cell direct-current control system that generates measurable currents of injury, guiding cellular dedifferentiation, bone piezoelectric remodeling, and tissue regeneration. (The Body Electric: Electromagnetism and the Foundation of Life)"}, {"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-183ed0d1"
+image: "/images/editions/2026-10-17/2026-10-17-cellular-senescence-drives-the-mysterious-shift-toward-progressive-mul-183ed0d1-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing aged midnight-slate immune cells locked in concentric arrest rings radiating stippled terracotta inflammatory waves that erode layered mineral-sage myelin sheaths wrapping fractured burnt-saffron axonal conduits on the right."
+image_caption: "Plate — Arrested senescent immune cells broadcast chronic inflammatory waves that strip myelin insulation and fracture axons in progressive multiple sclerosis."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Chronological aging locks immune cells into a permanent arrest state, releasing inflammatory signals that accelerate brain tissue destruction.

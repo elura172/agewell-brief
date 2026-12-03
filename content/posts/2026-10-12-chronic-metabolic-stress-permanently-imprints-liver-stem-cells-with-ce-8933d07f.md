@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'cellular senescence', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Roeland van Wijk", "year": "2014", "discovery": "Synthesized decades of experimental human biophotonics, demonstrating that spontaneous ultra-weak photon emission from skin accurately tracks intracellular oxidative stress, mitochondrial redox state, and diurnal metabolic rhythm. (Light in Shaping Life: Biophotonics in Human Bio-Assessment)"}, {"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-8933d07f"
+image: "/images/editions/2026-10-12/2026-10-12-chronic-metabolic-stress-permanently-imprints-liver-stem-cells-with-ce-8933d07f-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting terracotta lipid globules fracturing a hexagonal hepatic stem cell's midnight-slate mitochondrial cristae on the left, leaving permanent dark-slate senescence arrest notches stamped into concentric rings that stall mineral-sage tissue repair budding on the right."
+image_caption: "Plate — Chronic high-fat metabolic stress imprints lasting mitochondrial damage and senescence arrest onto hepatic stem cells, curbing liver regeneration even after lipids recede."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A high-fat diet drives lasting mitochondrial failure and growth arrest in liver regenerative cells, compromising tissue repair even after removal from the metabolic stressor.

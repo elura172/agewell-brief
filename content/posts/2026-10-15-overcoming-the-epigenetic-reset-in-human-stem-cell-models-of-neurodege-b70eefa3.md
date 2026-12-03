@@ -15,6 +15,16 @@ evidence_position: "established"
 topics: ['brain health', 'longevity']
 frameworks: ['Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}, {"scientist": "Maiken Nedergaard", "year": "2012", "discovery": "Discovered the brain's glial-lymphatic (glymphatic) waste-clearance pathway, proving that cortical interstitial space expands by roughly 60% during deep slow-wave sleep so cerebrospinal fluid can flush amyloid-beta and tau via astrocyte AQP4 channels. (The Glymphatic System & Astrocyte-Mediated Sleep Clearance)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-b70eefa3"
+image: "/images/editions/2026-10-15/2026-10-15-overcoming-the-epigenetic-reset-in-human-stem-cell-models-of-neurodege-b70eefa3-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph contrasting a wiped-clean mineral-sage stem-cell circle erasing aging strata on the left against a midnight-slate and burnt-saffron reprogramming lattice preserving concentric epigenetic chromatin notches and terracotta dendritic branches on the right."
+image_caption: "Plate — Direct patient-specific cellular reprogramming preserves age-encoded epigenetic chromatin notches lost during standard stem-cell reset, sharpening neurodegeneration models."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Phase III trials fail because standard models miss complex human genetics and aging. New induced pluripotent stem cell techniques aim to rebuild patient-specific cell biology.
