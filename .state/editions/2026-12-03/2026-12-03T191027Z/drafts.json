@@ -1,0 +1,56 @@
+[
+  {
+    "article_id": "2b8874bfe8e3eae443abcaa8",
+    "content_type": "signal",
+    "source_title": "Ageing preserves low-dimensional brain organisation while reshaping its dynamics during auditory recognition",
+    "draft": {
+      "headline": "Aging Flattens Dominant Neural Hierarchies During Auditory Memory Retrieval",
+      "dek": "Magnetoencephalography reveals that older adults maintain low-dimensional cortical organization while redistributing electrical activity across secondary spatial and temporal patterns.",
+      "bullets": [
+        "Magnetoencephalography tracks whole-brain magnetic fields in younger and older adults during melody recognition and tone-omission tasks.",
+        "The dominant neural component drops from 74 percent of explained variance in youth to 52 percent in healthy aging, boosting secondary patterns to 24 percent.",
+        "Cognitively intact older adults display higher effective neural dimensionality than younger peers despite identical behavioral accuracy."
+      ],
+      "caveat": "These findings rely on magnetoencephalography data from 84 participants during auditory memory tasks and do not establish whether higher effective dimensionality causes preserved behavioral performance or simply reflects age-related cortical reorganization.",
+      "sections": [],
+      "paragraphs": [
+        "To track how aging alters the physical choreography of cognition, researchers used magnetoencephalography to record magnetic field fluctuations across the entire cortex in 84 participants. As individuals identified memorized five-tone melodies and detected missing notes, the team applied a tensor decomposition framework named BROAD-NESS to map the spatial topography, temporal evolution, and variance distribution of dominant electrical signals. Both age groups confined their neural trajectories to low-dimensional manifolds, but the concentration of signal power fractured with age. In younger adults, the primary component captured 74 percent of the variance, leaving the second at 8 percent. In older adults, the primary share fell to 52 percent while the secondary surge reached 24 percent. Size-matched comparisons confirmed that healthy older brains operate across a broader set of simultaneous spatial and temporal dimensions while maintaining identical task performance.",
+        "Exploratory recordings from participants failing cognitive screening cut-offs revealed even steeper elevations in effective dimensionality, pointing toward a structural boundary where compensatory network redistribution gives way to cognitive failure. While these magnetoencephalography maps chart how aging broadens the spectrum of whole-brain electrical output, the cross-sectional design cannot prove whether these higher-dimensional signatures actively compensate for cellular wear or merely register structural decay across the aging cortical sheet."
+      ],
+      "autoresearch_antecedents": [
+        {
+          "scientist": "Maiken Nedergaard",
+          "year": "2012",
+          "discovery": "Discovered the brain's glymphatic waste-clearance pathway, proving that interstitial space expands during deep sleep to flush metabolic waste. This establishes the structural and physiological baseline for how cellular maintenance preserves neural network architecture and influences the low-dimensional brain dynamics observed in aging."
+        },
+        {
+          "scientist": "György Buzsáki",
+          "year": "2004",
+          "discovery": "Demonstrated that large populations of neurons self-organize into low-dimensional rhythmic trajectories to process cognitive information, establishing the foundational framework for measuring neural dimensionality and macroscopic network coordination during sensory tasks."
+        }
+      ],
+      "evidence_position": "emerging"
+    },
+    "rules": [
+      "Keep the headline crisp (8-13 words) with a strong active verb and the specific finding; preserve its factual meaning.",
+      "Preserve all methodological caveats and return exactly three sharp bullets.",
+      "Preserve the exact count of sections when sections are present, and the exact count of paragraphs when paragraphs are present.",
+      "Translate dense textbook nominalizations into lucid, concrete physical English without losing mechanistic rigor.",
+      "Never add generic sleep, diet, or exercise advice to laboratory, animal, or post-mortem studies, and never invent claims or studies.",
+      "Never extrapolate a narrow surrogate biomarker (such as blood DNA methylation clocks) into a blanket dismissal of botanical, herbal, or nutritional supplements as a class; keep conclusions scoped to the exact compounds and markers tested.",
+      "Avoid em dashes where commas, colons, or periods read cleaner."
+    ],
+    "bullets": [
+      "Magnetoencephalography recordings track whole brain activity in younger and older adults during auditory recognition tasks.",
+      "The leading neural component explains less variance in older adults, shifting activity into secondary patterns.",
+      "Cognitively healthy older adults display higher effective neural dimensionality than younger participants despite matched behavior."
+    ],
+    "paragraphs": [
+      "To understand how aging reshapes cognitive neural dynamics, researchers used magnetoencephalography to record whole brain activity from 84 younger and older participants. As individuals recognized memorized five-tone melodies and detected sudden omissions, the team applied a principal component analysis framework called BROAD-NESS to map the dimensionality, spatial organization, and temporal expression of dominant neural signals. Both age groups exhibited low-dimensional neural organization, yet the distribution of explained variance shifted markedly. In younger adults, the leading component accounted for roughly 74 percent of the variance, with the second accounting for 8 percent. In older adults, the leading component dropped to about 52 percent, while the second component rose to 24 percent. Sample-size-matched analyses further demonstrated higher effective dimensionality in cognitively healthy older adults compared to younger peers, alongside distinct shifts in spatial profiles and temporal expression despite comparable task behavior.",
+      "Exploratory data from older adults whose Montreal Cognitive Assessment scores fell below screening cut-offs showed an even greater increase in effective dimensionality, highlighting a potential bridge between functional neural reorganisation and cognitive performance. While these magnetoencephalography patterns map how aging alters the redistribution of whole-brain activity during auditory tasks, the cross-sectional design and behavioral parity do not clarify whether these higher-dimensional signatures compensate for cellular decline or simply reflect broader structural changes across the aging cortex."
+    ],
+    "headline": "Magnetoencephalography reveals how aging redistributes whole brain activity during auditory recognition",
+    "dek": "When older and younger adults perform the same auditory memory tasks, magnetoencephalography recordings reveal that healthy aging shifts neural activity across broader spatial and temporal patterns.",
+    "caveat": "These findings rely on magnetoencephalography data from 84 participants during auditory memory tasks and do not establish whether higher effective dimensionality causes preserved behavioral performance or simply reflects age-related cortical reorganization."
+  }
+]

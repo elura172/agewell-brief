@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7bd09e2a0c6a1b5823aa2ca3": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "review",
+      "reason": "This is a broad review of diet-exercise synergy and gut microbiota axes without presenting a novel primary molecular discovery or unique mechanistic breakthrough.",
+      "angle": "Focus strictly on how specific short-chain fatty acids regulate bone anabolism axes.",
+      "mode": "agent"
+    },
+    "d1808309226e8d3d89aa3234": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "review",
+      "reason": "Summarizes known gut-bone axis connections and nutritional interventions rather than uncovering a novel biophysical pathway.",
+      "angle": "Highlight specific postbiotic metabolic targets for osteoporosis prevention.",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "lifestyle observation",
+      "reason": "Observational and lifestyle linkage lacking a concrete cellular or physiological mechanism tested in the study.",
+      "angle": "Examine neuroplasticity changes induced by immersive narrative reading.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "clinical meta-analysis",
+      "reason": "Clinical meta-analysis focused on music therapy for psychiatric symptoms, lacking a direct biological or cellular aging mechanism.",
+      "angle": "Explore how nonverbal auditory stimuli modulate autonomic nervous system recovery.",
+      "mode": "agent"
+    },
+    "2b8874bfe8e3eae443abcaa8": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "neuroscience imaging",
+      "reason": "Uses MEG and BROAD-NESS dimensionality frameworks to reveal unexpected preservation of low-dimensional brain organization alongside increased effective dimensionality in older adults during auditory recognition.",
+      "angle": "How aging preserves whole-brain dynamic dimensionality during sensory tasks.",
+      "mode": "agent"
+    },
+    "acc645ded5376fc3a392e682": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "clinical trial",
+      "reason": "Randomized clinical trial evaluating an optimal-massive nutritional and dental intervention for oropharyngeal dysphagia in hospitalized older patients, leaning clinical rather than mechanistic.",
+      "angle": "Detail how texture-modified diets alter local oral microbiome and aspiration risks.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "news aggregate",
+      "reason": "Duplicate headline summary pointing to observational sleep duration and biological aging correlations without new mechanistic detail.",
+      "angle": "Not suitable for feature coverage.",
+      "mode": "agent"
+    },
+    "fedd692887b36c0193630b3d": {
+      "score": 65,
+      "decision": "commission",
+      "novelty_type": "connectomics mechanism",
+      "reason": "Applies fMRI analytical techniques to whole-brain calcium-imaging in Drosophila, uncovering how unsegregated synapses dramatically elevate functional-structural connectivity correlations.",
+      "angle": "Unsegregated synapses act as super-hubs driving whole-brain functional connectivity.",
+      "mode": "agent"
+    },
+    "4beb7db4553c66734f4a54c9": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "news summary",
+      "reason": "Broad press release recap of circadian rhythm disruption and dementia risk without primary mechanistic data.",
+      "angle": "Not suitable for feature coverage.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "2b8874bfe8e3eae443abcaa8",
+    "fedd692887b36c0193630b3d"
+  ],
+  "held_back": [
+    "7bd09e2a0c6a1b5823aa2ca3",
+    "d1808309226e8d3d89aa3234",
+    "7adb93617f970897a05fdfb4",
+    "985d724ae838aa7ddccac75f",
+    "acc645ded5376fc3a392e682",
+    "d1f0483bd285ad49a95ee3e5",
+    "4beb7db4553c66734f4a54c9"
+  ],
+  "mode": "agent"
+}
