@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['cellular senescence', 'longevity', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Alexander Gurwitsch", "year": "1923", "discovery": "First demonstrated in onion-root experiments through quartz versus glass barriers that dividing cells emit ultra-weak ultraviolet photons (mitogenetic radiation) that stimulate neighboring cell division and organize tissue geometry. (Mitogenetic Radiation & Morphogenetic Fields)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-ce32f658"
+image: "/images/editions/2026-09-10/2026-09-10-blocking-the-pd-l2-immune-checkpoint-clears-zombie-cells-and-restores--ce32f658-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing bloated terracotta senescent cells hiding behind a midnight-slate checkpoint shield fractured at center by a burnt-saffron wedge, allowing mineral-sage immune cells to clear debris and restore striated muscle fibers and mitochondrial cristae on the right."
+image_caption: "Plate — Blocking the PD-L2 immune shield exposes senescent cells to immune clearance, restoring metabolic vigor and muscle strength in aged mice."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 By disabling the molecular shield that aging cells use to hide from immune surveillance, researchers restored metabolic function and physical strength in aged mice.

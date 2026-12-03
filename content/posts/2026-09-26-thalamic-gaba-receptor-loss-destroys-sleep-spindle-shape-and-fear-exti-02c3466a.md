@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'sleep health']
 frameworks: ['Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Maiken Nedergaard", "year": "2012", "discovery": "Discovered the brain's glial-lymphatic (glymphatic) waste-clearance pathway, proving that cortical interstitial space expands by roughly 60% during deep slow-wave sleep so cerebrospinal fluid can flush amyloid-beta and tau via astrocyte AQP4 channels. (The Glymphatic System & Astrocyte-Mediated Sleep Clearance)"}, {"scientist": "Herbert Fröhlich", "year": "1968", "discovery": "Showed theoretically that when metabolic energy pumps dielectric cell membranes above a critical threshold, longitudinal electric dipoles condense into a single coherent vibrational mode in the gigahertz-to-terahertz range. (Long-Range Dipolar Coherence in Biological Membranes)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-02c3466a"
+image: "/images/editions/2026-09-26/2026-09-26-thalamic-gaba-receptor-loss-destroys-sleep-spindle-shape-and-fear-exti-02c3466a-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing a midnight-slate thalamic relay core with missing inhibitory receptor gates flattening burnt-saffron sleep-spindle oscillations into low mineral-sage ripples beneath a trapped terracotta recursive fear-circuit loop inside an unnumbered circadian dome."
+image_caption: "Plate — Loss of thalamic GABA receptor inhibition flattens sleep-spindle waveforms and locks conditioned fear circuits in a closed loop."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Targeted genetic knockdown in mice reveals how inhibitory signaling failures in relay neurons flatten sleep oscillations and trap conditioned fear responses.

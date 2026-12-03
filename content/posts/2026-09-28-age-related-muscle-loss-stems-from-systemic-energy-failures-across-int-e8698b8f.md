@@ -15,6 +15,16 @@ evidence_position: "speculative"
 topics: ['brain health', 'longevity', 'metabolic health', 'mobility']
 frameworks: ['Higher Flame', 'Living Waters', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}, {"scientist": "Mae-Wan Ho", "year": "1993", "discovery": "Living organisms are quantum coherent liquid crystals capable of trapping biophotons and conducting proton and electron charge across structured interfacial water and collagen networks with minimal thermal dissipation. (The Rainbow and the Worm: The Physics of Organisms & Living Rainbow H2O)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-e8698b8f"
+image: "/images/editions/2026-09-28/2026-09-28-age-related-muscle-loss-stems-from-systemic-energy-failures-across-int-e8698b8f-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph illustrating a mineral-sage capillary oxygen tree, midnight-slate motor-nerve firing conduit, and burnt-saffron mitochondrial cristae grid developing terracotta energy-drop fractures where they converge onto thinning striated myofibril girders."
+image_caption: "Plate — Age-related muscle loss emerges from converging failures in capillary oxygen delivery, motor-nerve signaling, and mitochondrial bioenergetics rather than isolated fiber wear."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Declining muscle performance reflects a systemic breakdown in oxygen delivery, neural signaling, and mitochondrial energy production rather than isolated tissue decay.

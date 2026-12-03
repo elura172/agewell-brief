@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['cellular senescence', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Roeland van Wijk", "year": "2014", "discovery": "Synthesized decades of experimental human biophotonics, demonstrating that spontaneous ultra-weak photon emission from skin accurately tracks intracellular oxidative stress, mitochondrial redox state, and diurnal metabolic rhythm. (Light in Shaping Life: Biophotonics in Human Bio-Assessment)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-8ad29bf3"
+image: "/images/editions/2026-09-23/2026-09-23-engineered-extracellular-vesicles-rescue-mitochondrial-metabolism-and--8ad29bf3-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting burnt-saffron engineered extracellular vesicles delivering mitochondrial cargo into an arrested terracotta macrophage, reigniting folded midnight-slate cristae and metabolic gears that draw a jagged wound fissure closed into orderly mineral-sage dermal blocks."
+image_caption: "Plate — Engineered extracellular vesicles deliver mitochondrial proteins and restore arginine metabolism, reversing macrophage senescence to accelerate aged wound closure."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 By delivering mitochondrial proteins and restoring arginine metabolism, engineered extracellular vesicles reverse macrophage senescence and speed healing in aged and diabetic mouse models.

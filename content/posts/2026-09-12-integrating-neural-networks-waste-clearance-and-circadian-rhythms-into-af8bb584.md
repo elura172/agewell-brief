@@ -15,6 +15,16 @@ evidence_position: "established"
 topics: ['brain health', 'metabolic health', 'sleep health']
 frameworks: ['Higher Flame', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Maiken Nedergaard", "year": "2012", "discovery": "Discovered the brain's glial-lymphatic (glymphatic) waste-clearance pathway, proving that cortical interstitial space expands by roughly 60% during deep slow-wave sleep so cerebrospinal fluid can flush amyloid-beta and tau via astrocyte AQP4 channels. (The Glymphatic System & Astrocyte-Mediated Sleep Clearance)"}, {"scientist": "Herbert Fröhlich", "year": "1968", "discovery": "Showed theoretically that when metabolic energy pumps dielectric cell membranes above a critical threshold, longitudinal electric dipoles condense into a single coherent vibrational mode in the gigahertz-to-terahertz range. (Long-Range Dipolar Coherence in Biological Membranes)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-af8bb584"
+image: "/images/editions/2026-09-12/2026-09-12-integrating-neural-networks-waste-clearance-and-circadian-rhythms-into-af8bb584-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph of a geometric cranial meridian dome enclosed by an unnumbered 24-division midnight-slate circadian ring, synchronizing upper burnt-saffron slow-wave oscillations with mineral-sage perivascular clearance channels flushing terracotta waste particles."
+image_caption: "Plate — Integrated sleep neuroscience aligns slow-wave neural oscillations, perivascular waste clearance, and circadian timing into a single active neuroprotective engine."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 New frameworks reveal sleep as an active, multi-system driver of neuroprotection and metabolic health.

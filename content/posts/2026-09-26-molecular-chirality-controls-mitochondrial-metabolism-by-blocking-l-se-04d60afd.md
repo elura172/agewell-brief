@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'metabolic health']
 frameworks: ['Higher Flame', 'Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Erwin Schrödinger", "year": "1944", "discovery": "Proposed that living organisms evade thermodynamic decay into equilibrium by continuously extracting 'negative entropy' (free energy order) from their environment and exporting thermal entropy. (What Is Life? The Physical Aspect of the Living Cell)"}, {"scientist": "Herbert Fröhlich", "year": "1968", "discovery": "Showed theoretically that when metabolic energy pumps dielectric cell membranes above a critical threshold, longitudinal electric dipoles condense into a single coherent vibrational mode in the gigahertz-to-terahertz range. (Long-Range Dipolar Coherence in Biological Membranes)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-04d60afd"
+image: "/images/editions/2026-09-26/2026-09-26-molecular-chirality-controls-mitochondrial-metabolism-by-blocking-l-se-04d60afd-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting two mirror-image tetrahedral isomers across a midnight-slate symmetry axis where the terracotta mirror isomer wedges into a mitochondrial transport pore, blocking its burnt-saffron partner and throttling the central gear turbine inside folded mineral-sage cristae."
+image_caption: "Plate — Mirror-image D-serine competes at the mitochondrial transport pore to block L-serine entry, throttling one-carbon metabolism in rapidly dividing neural stem cells."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Mirror-image stereochemistry alters cellular energy pathways as D-serine competes for mitochondrial entry, choking the one-carbon metabolism required by rapidly dividing neural progenitor and glioblastoma stem cells.

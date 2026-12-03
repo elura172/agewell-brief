@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['metabolic health', 'mobility']
 frameworks: ['Higher Flame', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}, {"scientist": "Gerald Pollack", "year": "2013", "discovery": "Interfacial cell water organizes into a liquid-crystalline fourth phase (Exclusion Zone water, H3O2) that excludes solutes and forms an endogenous charge-separated battery powered by ambient infrared light. (The Fourth Phase of Water: Beyond Solid, Liquid, and Vapor)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-130fb4af"
+image: "/images/editions/2026-09-17/2026-09-17-gene-deletion-disrupts-mitochondrial-energy-production-in-muscular-dys-130fb4af-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph contrasting a midnight-slate genetic deletion gap fragmenting terracotta mitochondrial cristae in thinning muscle bands on the left, a burnt-saffron chemical activator key engaging a central rotary metabolic switchboard, and fused mineral-sage mitochondrial networks restoring striated muscle fibers on the right."
+image_caption: "Plate — Tracing muscular dystrophy to broken mitochondrial dynamics reveals how targeted chemical activators can re-fuse cristae networks and restore muscle energetics."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Researchers trace a genetic driver of muscular dystrophy to broken mitochondrial dynamics, showing that chemical activators can restore cellular energy production.

@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['cellular senescence', 'longevity', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Vlail Kaznacheev", "year": "1976", "discovery": "Demonstrated across thousands of hermetically sealed twin cell-culture experiments that cellular stress and viral or toxic injury signals pass through quartz windows (transparent to UV biophotons) but are blocked by ordinary silica glass. (The Cytopathic Mirror Effect & Optical Intercellular Transfer)"}, {"scientist": "Michael Levin", "year": "2012", "discovery": "Demonstrated that non-neural somatic cells communicate through gap-junction voltage gradients (Vmem) that store anatomical pattern memory, and that restoring youthful membrane polarization can override tissue degeneration without genomic editing. (The Bioelectric Morphogenetic Code & Anatomical Homeostasis)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-79e08c8d"
+image: "/images/editions/2026-09-02/2026-09-02-tabula-sapiens-2-0-maps-cellular-landscapes-across-multiple-organs-and-79e08c8d-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph presenting six tessellated geometric organ medallions filled with mineral-sage, burnt-saffron, and midnight-slate cellular constellations and stippled terracotta senescence clusters linked by meridian survey lines beside a rotary compass wheel and hexagonal honeycomb."
+image_caption: "Plate — Tabula Sapiens 2.0 charts transcription factors and context-dependent senescence across multi-organ human cellular landscapes at doubled single-cell scale."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Doubling its cellular scale, the updated human cell atlas maps transcription factors and reveals the diverse, context-dependent nature of cellular senescence.

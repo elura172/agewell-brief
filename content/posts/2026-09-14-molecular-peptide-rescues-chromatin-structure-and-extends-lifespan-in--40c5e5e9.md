@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['cellular senescence', 'longevity']
 frameworks: ['Cell Shedding', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Robert O. Becker", "year": "1985", "discovery": "Mapped the perineural glial and Schwann-cell direct-current control system that generates measurable currents of injury, guiding cellular dedifferentiation, bone piezoelectric remodeling, and tissue regeneration. (The Body Electric: Electromagnetism and the Foundation of Life)"}, {"scientist": "Michael Levin", "year": "2012", "discovery": "Demonstrated that non-neural somatic cells communicate through gap-junction voltage gradients (Vmem) that store anatomical pattern memory, and that restoring youthful membrane polarization can override tissue degeneration without genomic editing. (The Bioelectric Morphogenetic Code & Anatomical Homeostasis)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-40c5e5e9"
+image: "/images/editions/2026-09-14/2026-09-14-molecular-peptide-rescues-chromatin-structure-and-extends-lifespan-in--40c5e5e9-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph transitioning left-to-right from a warped terracotta nuclear lamina leaking disordered chromatin and stippled senescence arcs, through burnt-saffron geometric peptide struts, to a taut midnight-slate nuclear envelope enclosing orderly mineral-sage heterochromatin honeycomb lattices."
+image_caption: "Plate — An engineered heterochromatin-stabilizing peptide repairs nuclear architecture, quiets inflammatory senescence, and extends survival in premature-aging LMNA models."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 By stabilizing a crucial heterochromatin protein, a novel engineered peptide dampens inflammatory senescence pathways and prolongs survival in mice carrying the premature aging LMNA mutation.

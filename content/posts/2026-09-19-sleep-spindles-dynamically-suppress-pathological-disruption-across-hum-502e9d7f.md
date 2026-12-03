@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'sleep health']
 frameworks: ['Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Maiken Nedergaard", "year": "2012", "discovery": "Discovered the brain's glial-lymphatic (glymphatic) waste-clearance pathway, proving that cortical interstitial space expands by roughly 60% during deep slow-wave sleep so cerebrospinal fluid can flush amyloid-beta and tau via astrocyte AQP4 channels. (The Glymphatic System & Astrocyte-Mediated Sleep Clearance)"}, {"scientist": "Mae-Wan Ho", "year": "1993", "discovery": "Living organisms are quantum coherent liquid crystals capable of trapping biophotons and conducting proton and electron charge across structured interfacial water and collagen networks with minimal thermal dissipation. (The Rainbow and the Worm: The Physics of Organisms & Living Rainbow H2O)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-502e9d7f"
+image: "/images/editions/2026-09-19/2026-09-19-sleep-spindles-dynamically-suppress-pathological-disruption-across-hum-502e9d7f-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph illustrating a bidirectional thalamocortical feedback loop where jagged terracotta epileptic spikes are wrapped and damped by counter-phased burnt-saffron sleep-spindle bursts into smooth mineral-sage oscillations beneath an unnumbered circadian dome."
+image_caption: "Plate — Human intracranial recordings show sleep spindles dynamically damp pathological bursts while epileptic discharges trigger compensatory spindles to stabilize cortical networks."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Intracranial recordings reveal a bidirectional feedback loop where sleep spindles suppress epileptic discharges, while those same pathological bursts trigger compensatory spindle activity to stabilize neural networks.

@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health']
 frameworks: ['Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Robert O. Becker", "year": "1985", "discovery": "Mapped the perineural glial and Schwann-cell direct-current control system that generates measurable currents of injury, guiding cellular dedifferentiation, bone piezoelectric remodeling, and tissue regeneration. (The Body Electric: Electromagnetism and the Foundation of Life)"}, {"scientist": "Hans Selye", "year": "1956", "discovery": "Defined biological stress and the three-stage General Adaptation Syndrome (alarm, resistance, exhaustion), demonstrating that chronic unrecovered sympathetic activation depletes neuroendocrine adaptation reserves and damages mucosal and vascular tissues. (The Stress of Life & General Adaptation Syndrome)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-b49fa7d1"
+image: "/images/editions/2026-09-21/2026-09-21-mechanical-tibial-loading-triggers-a-bone-brain-axis-to-drive-neural-r-b49fa7d1-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing midnight-slate compressive force vectors loading a trabecular bone column with burnt-saffron osteocytes, sending rising mineral-sage and ochre molecular cascades into a geodesic cranial dome where fractured terracotta neural pathways knit back together."
+image_caption: "Plate — Mechanical loading of the tibia activates osteocyte Piezo1 channels, launching a systemic bone-to-brain molecular cascade that accelerates neural repair."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Physical compression of the shinbone activates osteocytes via Piezo1 channels, releasing a systemic molecular cascade that protects neurons and accelerates recovery after brain injury.

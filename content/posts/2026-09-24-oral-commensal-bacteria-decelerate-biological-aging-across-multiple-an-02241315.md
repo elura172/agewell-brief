@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['gut health', 'longevity', 'metabolic health']
 frameworks: ['Higher Flame', 'Inner Garden', 'Living Waters']
 autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "discovery": "Founded modern human mitochondrial genetics and demonstrated that age-related decline in brain, heart, skeletal muscle, and renal tissue tracks progressive erosion of mitochondrial oxidative phosphorylation capacity and mtDNA integrity. (A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases)"}, {"scientist": "Otto Warburg", "year": "1924", "discovery": "Discovered the iron-porphyrin respiratory enzyme (cytochrome oxidase) and demonstrated that cellular differentiation and longevity depend on intact mitochondrial oxygen respiration rather than glycolytic fermentation. (The Metabolism of Tumours & Cytochrome Oxygen Respiration)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-02241315"
+image: "/images/editions/2026-09-24/2026-09-24-oral-commensal-bacteria-decelerate-biological-aging-across-multiple-an-02241315-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing burnt-saffron oral commensal bacterial rods radiating mineral-sage metabolic waves across a sinusoidal nematode arc and mammalian lattice to slow an unnumbered midnight-slate aging wheel housing a Krebs-cycle gear turbine and mitochondrial cristae."
+image_caption: "Plate — AI-screened oral commensal microbes transmit conserved metabolic signals that extend nematode lifespan and restore youthful bioenergetics in aged mice."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 AI screening identifies an oral microbe that extends nematode lifespan and restores youthful metabolic profiles in aged mice.

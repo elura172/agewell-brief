@@ -15,6 +15,16 @@ evidence_position: "emerging"
 topics: ['brain health', 'sleep health']
 frameworks: ['Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Herbert Fröhlich", "year": "1968", "discovery": "Showed theoretically that when metabolic energy pumps dielectric cell membranes above a critical threshold, longitudinal electric dipoles condense into a single coherent vibrational mode in the gigahertz-to-terahertz range. (Long-Range Dipolar Coherence in Biological Membranes)"}, {"scientist": "Michael Levin", "year": "2012", "discovery": "Demonstrated that non-neural somatic cells communicate through gap-junction voltage gradients (Vmem) that store anatomical pattern memory, and that restoring youthful membrane polarization can override tissue degeneration without genomic editing. (The Bioelectric Morphogenetic Code & Anatomical Homeostasis)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-ee76de03"
+image: "/images/editions/2026-09-05/2026-09-05-transformer-networks-decode-specific-human-memories-before-and-after-s-ee76de03-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting burnt-saffron and terracotta geometric memory polygons migrating from a lower-left midnight-slate medial-temporal spiral chamber across a lattice bridge into a durable mineral-sage geodesic constellation inside an upper-right frontal cortex dome."
+image_caption: "Plate — Transformer decoding of human intracranial recordings tracks specific episodic memories migrating from medial temporal chambers to frontal cortex networks during sleep."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Intracranial recordings reveal how episodic memories migrate from the medial temporal lobe to the frontal cortex during sleep.

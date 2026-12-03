@@ -15,6 +15,16 @@ evidence_position: "speculative"
 topics: ['brain health']
 frameworks: ['Luminous Mind']
 autoresearch_antecedents: [{"scientist": "Herbert Fröhlich", "year": "1968", "discovery": "Showed theoretically that when metabolic energy pumps dielectric cell membranes above a critical threshold, longitudinal electric dipoles condense into a single coherent vibrational mode in the gigahertz-to-terahertz range. (Long-Range Dipolar Coherence in Biological Membranes)"}, {"scientist": "Maiken Nedergaard", "year": "2012", "discovery": "Discovered the brain's glial-lymphatic (glymphatic) waste-clearance pathway, proving that cortical interstitial space expands by roughly 60% during deep slow-wave sleep so cerebrospinal fluid can flush amyloid-beta and tau via astrocyte AQP4 channels. (The Glymphatic System & Astrocyte-Mediated Sleep Clearance)"}]
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-1f2772d1"
+image: "/images/editions/2026-09-05/2026-09-05-digital-brain-co-simulations-reveal-how-cerebellar-spiking-shapes-cort-1f2772d1-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing a lower-left geometric cerebellar lattice firing midnight-slate inhibitory spike trains along compass vectors through scattered terracotta cortical ripples to entrain a phase-locked burnt-saffron and mineral-sage geodesic dome on the upper right."
+image_caption: "Plate — Whole-brain co-simulations demonstrate how microscopic inhibitory spiking in cerebellar circuits dictates large-scale cortical synchronization."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 By embedding a detailed spiking neural network of the cerebellum inside a virtual mouse brain, researchers uncovered how microscopic cellular inhibition dictates large-scale cortical synchronization.
