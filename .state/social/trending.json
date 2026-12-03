@@ -1,139 +1,17 @@
 {
-  "generated_at": "2026-12-02T02:47:00.800276+00:00",
+  "generated_at": "2026-12-03T07:35:10.301412+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": true,
   "packages": [
     {
-      "article": "2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3",
-      "url": "https://agewellbrief.com/brief/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3/",
-      "category": "mobility",
-      "trend": {
-        "rank": 1,
-        "reader_visits": 28
-      },
-      "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1981209",
-      "content_record": {
-        "article_id": "2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3",
-        "article_url": "https://agewellbrief.com/brief/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3/",
-        "title": "High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory",
-        "category": "mobility",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1981209",
-        "editorial_body": "A single vigorous upper-body training session reduces mental fatigue and brightens affect in wheelchair users, even as prefrontal cortex blood flow and working memory scores remain steady. Spinal cord injuries sever the descending neural pathways that connect the brain to the sympathetic nervous system below the lesion. When those pathways go offline, the body loses its normal capacity to constrict blood vessels and drive venous return from the lower limbs. Cardiac output drops, and exercising muscles run into an early wall of physical fatigue because the cardiovascular system cannot circulate blood and clear metabolic waste the way it does in non-injured bodies. For the roughly sixty percent of individuals with spinal cord injuries who experience cognitive dysfunction, especially in executive functions like working memory, this physical deconditioning compounds daily barriers. While regular physical activity protects cardiometabolic health and sharpens cognition in able-bodied populations, researchers have struggled to adapt these protocols for wheelchair users. Moderate continuous exercise often triggers premature exhaustion before achieving the physiological stimulus needed to drive neuroplasticity. That clinical bottleneck highlights the search for efficient exercise strategies that can work around compromised autonomic function without overwhelming a fragile cardiovascular architecture. To see if a potent, short-duration stimulus can bypass these limitations, investigators recruited sixteen adults with chronic spinal cord injuries, ranging from twenty-one to fifty-six years old, spanning both paraplegia and tetraplegia. In a randomized crossover design, each participant completed a passive rest session and a high-intensity interval exercise protocol on a ski ergometer using double-poling movements. The exercise regimen involved a six-minute warm-up followed by two sets of ten intervals, where participants drove twenty seconds of work at eighty percent of their peak power output interspersed with ten seconds of self-paced recovery. The team tracked working memory using a computerized n-back task before and after each intervention, pairing the cognitive testing with functional near-infrared spectroscopy over the prefrontal cortex and transcranial Doppler ultrasonography of the middle cerebral artery. They also drew serial blood samples to assay plasma lactate, cortisol, and mature and precursor brain-derived neurotrophic factor isoforms, while monitoring psychological states through standardized affect and fatigue questionnaires. When the data were analyzed through linear mixed models, the physical exertion produced clear metabolic shifts. Blood lactate concentrations rose significantly following the high-intensity interval session compared to the resting control, confirming that the upper-body protocol successfully drove peripheral metabolism despite the spinal lesions. Participants also reported transient improvements in positive affect and notable reductions in mental fatigue immediately after exercising. However, those psychological lifts did not track with changes in working memory performance or prefrontal hemodynamic measures. Neither functional near-infrared spectroscopy signals nor middle cerebral artery blood flow velocity showed significant interaction effects between time and condition. Furthermore, circulating neurotrophic factors and cortisol levels did not diverge significantly from the resting control, showing that a single acute bout of high-intensity interval work alters immediate mood and lactate dynamics without automatically restructuring short-term executive task performance or cortical perfusion. Henriette van Praag established decades ago that physical exercise stimulates central neuroplasticity and elevates neurotrophic proteins, but translating those foundational rodent discoveries to humans with severe neurological trauma remains complex. This study shows that high-intensity interval exercise on a ski ergometer is well-tolerated by individuals with chronic spinal cord injuries and delivers an immediate psychological benefit by lifting affect and easing mental fatigue. Because this trial evaluated only the immediate aftermath of a single exercise session, surrogate blood biomarkers like circulating neurotrophic factors do not measure direct tissue-level cellular repair, joint cartilage protection, or gut barrier health. Adequately powered longitudinal trials are now required to determine whether repeated bouts of high-intensity interval exercise can convert these acute mood shifts into sustained cognitive and neurobiological adaptations for wheelchair users. Sixteen adults with chronic spinal cord injuries completed a randomized crossover trial comparing passive rest to high-intensity interval exercise. The twenty-minute double-poling ergometry protocol significantly increased blood lactate and transiently improved self-reported affect and mental fatigue. Working memory scores, prefrontal hemodynamics, and circulating neurotrophic factor levels showed no significant differences between the exercise and rest conditions. Reported from Acute high-intensity interval exercise in spinal cord injury: psychological benefits alongside cognitive and neurobiological responses (Frontiers in Human Neuroscience)."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory",
-        "article_url": "https://agewellbrief.com/brief/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory. A single vigorous upper-body training session reduces mental fatigue and brightens affect in wheelchair users, even as prefrontal cortex blood flow and working memory scores remain steady. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1981209",
-        "trend": {
-          "rank": 1,
-          "reader_visits": 28
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#6E9B77",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory\n\nA single vigorous upper-body training session reduces mental fatigue and brightens affect in wheelchair users, even as prefrontal cortex blood flow and working memory scores remain steady.",
-        "link_url": "https://agewellbrief.com/brief/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3/"
-      },
-      "tiktok": {
-        "hook": "High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory",
-        "script": "From Agewell Brief: High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory. A single vigorous upper-body training session reduces mental fatigue and brightens affect in wheelchair users, even as prefrontal cortex blood flow and working memory scores remain steady. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working M",
-        "description": "From Agewell Brief: High-Intensity Interval Exercise Lifts Mood After Spinal Cord Injury Without Changing Working Memory. A single vigorous upper-body training session reduces mental fatigue and brightens affect in wheelchair users, even as prefrontal cortex blood flow and working memory scores remain steady. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
-      "article": "2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1",
-      "url": "https://agewellbrief.com/brief/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1/",
-      "category": "longevity",
-      "trend": {
-        "rank": 2,
-        "reader_visits": 16
-      },
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769149v1?rss=1",
-      "content_record": {
-        "article_id": "2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1",
-        "article_url": "https://agewellbrief.com/brief/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1/",
-        "title": "Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay",
-        "category": "longevity",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769149v1?rss=1",
-        "editorial_body": "A protein released by aging blood vessels anchors in collagen matrix, hyperactivating Notch2 receptors to trigger vascular breakdown and muscle wasting. Age strips skeletal muscle of its bulk and strength through primary sarcopenia, while chronic metabolic and systemic illnesses trigger secondary wasting. Researchers found both pathways share a single molecular trigger: a full-length protein called Delta-like ligand 4 (Dll4), shed by the inner lining of aging blood vessels. Once released, Dll4 diffuses into the extracellular matrix between muscle fibers, binding tightly to type I collagen. Bound in place, the protein latches onto Notch2 receptors on adjacent cells, hyperactivating a signaling pathway that halts microvascular repair, forces endothelial cells into irreversible growth arrest, and degrades contractile muscle tissue. Administering sustained Dll4 inhibitors to aged mice cleared the matrix-bound protein, rebuilt capillary networks, restored lost muscle mass, and extended overall lifespan. Human observational data further identified a renal-vascular-muscle axis, demonstrating that kidney dysfunction drives up circulating Dll4 levels to trigger secondary muscle wasting. Because these lifespan extensions and tissue rescues were demonstrated in rodent models and clinical cohorts, converting these vascular mechanisms into human therapeutics requires formal clinical trials. Endothelial cells shed soluble Delta-like ligand 4 (Dll4), which binds directly to type I collagen in muscle interstitial spaces. Trapped Dll4 hyperactivates Notch2 receptors, forcing blood vessel cells into senescence, stripping capillary networks, and destroying muscle contractility. Blocking Dll4 with targeted inhibitors in aged mice restores capillary density, reverses sarcopenia, and extends lifespan. Reported from Endothelium-released Dll4 drives sarcopenia and systemic aging (bioRxiv neuroscience, genetics, physiology)."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay",
-        "article_url": "https://agewellbrief.com/brief/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay. A protein released by aging blood vessels anchors in collagen matrix, hyperactivating Notch2 receptors to trigger vascular breakdown and muscle wasting. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769149v1?rss=1",
-        "trend": {
-          "rank": 2,
-          "reader_visits": 16
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#D98A2B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay\n\nA protein released by aging blood vessels anchors in collagen matrix, hyperactivating Notch2 receptors to trigger vascular breakdown and muscle wasting.",
-        "link_url": "https://agewellbrief.com/brief/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1/"
-      },
-      "tiktok": {
-        "hook": "Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay",
-        "script": "From Agewell Brief: Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay. A protein released by aging blood vessels anchors in collagen matrix, hyperactivating Notch2 receptors to trigger vascular breakdown and muscle wasting. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay",
-        "description": "From Agewell Brief: Shed Vessel Ligands Anchor in Muscle Matrix to Drive Age-Related Decay. A protein released by aging blood vessels anchors in collagen matrix, hyperactivating Notch2 receptors to trigger vascular breakdown and muscle wasting. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
       "article": "2026-11-28-neuronal-sugar-chains-trap-toxic-synuclein-fibrils-and-block-glymphati-84cf91ce",
       "url": "https://agewellbrief.com/brief/2026-11-28-neuronal-sugar-chains-trap-toxic-synuclein-fibrils-and-block-glymphati-84cf91ce/",
       "category": "brain health",
       "trend": {
-        "rank": 3,
-        "reader_visits": 13
+        "rank": 1,
+        "reader_visits": 10
       },
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769298v1?rss=1",
       "content_record": {
@@ -153,8 +31,8 @@
         "script": "From Agewell Brief: Neuronal Sugar Chains Trap Toxic Synuclein Fibrils and Block Glymphatic Drainage. Sulfated carbohydrates on neuronal membranes anchor toxic alpha-synuclein aggregates to cell surfaces, preventing the brain's fluid pathways from flushing them away. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769298v1?rss=1",
         "trend": {
-          "rank": 3,
-          "reader_visits": 13
+          "rank": 1,
+          "reader_visits": 10
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -189,32 +67,32 @@
       }
     },
     {
-      "article": "2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a",
-      "url": "https://agewellbrief.com/brief/2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a/",
+      "article": "2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3",
+      "url": "https://agewellbrief.com/brief/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3/",
       "category": "brain health",
       "trend": {
-        "rank": 4,
+        "rank": 2,
         "reader_visits": 9
       },
-      "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1915501",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2007606",
       "content_record": {
-        "article_id": "2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a",
-        "article_url": "https://agewellbrief.com/brief/2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a/",
-        "title": "Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains",
+        "article_id": "2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3",
+        "article_url": "https://agewellbrief.com/brief/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3/",
+        "title": "Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models",
         "category": "brain health",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1915501",
-        "editorial_body": "Cross-species transcriptomics pinpoint a conserved complement gene driving microglial clearance of functional synapses during non-pathological brain aging. To map the genetic architecture of non-pathological cognitive decline, researchers conducted a cross-species bioinformatic analysis combining bibliometric mapping of 480 studies with transcriptomic datasets from healthy young and aged humans, mice, and rats. The screen isolated 11 shared differentially expressed genes associated with physiological brain aging across all three species. Among these candidates, the complement cascade gene C1QB displayed the highest coding sequence conservation. Functional enrichment analyses revealed that age-related upregulation of C1QB correlates strongly with increased microglial efferocytosis, the enzymatic recognition and engulfment of cellular targets. Rather than restricting debris removal to dying cells, this elevated complement expression tags intact, functional synapses for microglial phagocytosis, triggering excessive synaptic clearance that destroys the physical architecture underlying structural plasticity in aging neural circuits. These findings expand the molecular framework of non-pathological cognitive aging by establishing a shared transcriptomic link between complement activation and microglial synaptic removal. Most previous models derived from Alzheimer's disease architectures or single-species rodent lines, confounding healthy brain aging with explicit neurodegenerative pathology. Identifying C1QB as an evolutionarily conserved driver provides a target for interventions aimed at preserving synaptic density. However, because this study relies entirely on computational bioinformatic analysis of surrogate transcriptomic datasets, these findings do not establish a direct causal link between C1QB expression, efferocytosis rates, and cognitive decline in living organisms. Furthermore, computational gene expression markers cannot evaluate tissue-specific anti-inflammatory, joint, enzymatic, or mucosal benefits across distinct organ systems. A cross-species bioinformatic analysis of human, mouse, and rat brains identified 11 shared genes driving physiological brain aging. The complement gene C1QB showed the highest evolutionary conservation and correlated strongly with microglial efferocytosis of functional synapses. Bibliometric mapping of 480 studies confirmed efferocytosis as an emerging focus alongside classical neuroinflammation and synaptic plasticity pathways. Reported from Genetic regulatory mechanisms of synaptic plasticity in brain aging: a bibliometric and cross-species bioinformatics analysis (Frontiers in Nutrition)."
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2007606",
+        "editorial_body": "Oral administration of Zhinao Capsules re-establishes neuron-microglia communication and clears amyloid burden in transgenic mice. To test how traditional herbal mixtures influence neurodegeneration, researchers administered Zhinao Capsules, an eight-ingredient botanical preparation derived from the classical formulation Fu Lao Wan, to six-month-old APP/PS1 transgenic mice for twenty-eight days. The transgenic animals, which model human Alzheimer's disease pathology, displayed severe cognitive deficits, fragmented sleep-wake cycles, amyloid-beta accumulation, and synaptic protein loss. Daily oral gavage of the botanical extract at doses up to 0.936 grams per kilogram restored normal sleep distribution and spatial learning performance while suppressing cortical amyloid deposits and glial overactivation. At the cellular level, the treatment upregulated hippocampal CX3CL1 and CX3CR1 expression, restoring the biochemical handshake between neuronal fractalkine and microglial receptors. In parallel, in vitro co-culture experiments using Transwell plates demonstrated that recombinant CX3CL1 mirrored the protective phenotypes, whereas genetic knockdown of microglial Cx3cr1 partially attenuated the anti-inflammatory and synaptic rescue effects of the botanical mixture. These findings position intercellular fractalkine signaling as a functionally relevant pathway through which complex botanical preparations modulate neuroimmune balance and preserve synaptic structural proteins such as SYN and PSD-95. However, the evidentiary boundaries of the study remain constrained by its animal model design. Surrogate marker measurements of molecular signaling pathways and murine behavioral assays do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits in humans, and the single-time-point plasma mass spectrometry was qualitative rather than a definitive pharmacokinetic profile of maximum concentration. Oral administration of Zhinao Capsules improved abnormal sleep-wake distribution and cognitive performance in transgenic mice. Treatment reduced cortical amyloid-beta immunoreactivity and glial reactivity while preserving dendritic architecture and synaptic proteins. Upregulation of hippocampal CX3CL1/CX3CR1 signaling improved neuroimmune balance, with genetic knockdown showing partial pathway dependence. Reported from CX3CL1/CX3CR1-centered neuron-microglia communication contributes to the neuroprotective effects of Zhinao Capsules in Alzheimer’s disease (Frontiers in Pharmacology (Ethnopharmacology & Botanicals))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains",
-        "article_url": "https://agewellbrief.com/brief/2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a/",
+        "subject": "Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models",
+        "article_url": "https://agewellbrief.com/brief/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains. Cross-species transcriptomics pinpoint a conserved complement gene driving microglial clearance of functional synapses during non-pathological brain aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.1915501",
+        "script": "From Agewell Brief: Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models. Oral administration of Zhinao Capsules re-establishes neuron-microglia communication and clears amyloid burden in transgenic mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2007606",
         "trend": {
-          "rank": 4,
+          "rank": 2,
           "reader_visits": 9
         },
         "text_fore_color": "#FAF6EE",
@@ -233,50 +111,50 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains\n\nCross-species transcriptomics pinpoint a conserved complement gene driving microglial clearance of functional synapses during non-pathological brain aging.",
-        "link_url": "https://agewellbrief.com/brief/2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a/"
+        "title": "Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models\n\nOral administration of Zhinao Capsules re-establishes neuron-microglia communication and clears amyloid burden in transgenic mice.",
+        "link_url": "https://agewellbrief.com/brief/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3/"
       },
       "tiktok": {
-        "hook": "Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains",
-        "script": "From Agewell Brief: Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains. Cross-species transcriptomics pinpoint a conserved complement gene driving microglial clearance of functional synapses during non-pathological brain aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a/",
+        "hook": "Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models",
+        "script": "From Agewell Brief: Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models. Oral administration of Zhinao Capsules re-establishes neuron-microglia communication and clears amyloid burden in transgenic mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains",
-        "description": "From Agewell Brief: Microglial Synaptic Pruning Keyed to Conserved Complement Gene in Aging Brains. Cross-species transcriptomics pinpoint a conserved complement gene driving microglial clearance of functional synapses during non-pathological brain aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-11-24-microglial-synaptic-pruning-keyed-to-conserved-complement-gene-in-agin-32c4157a/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Mode",
+        "description": "From Agewell Brief: Botanical Formula Preserves Sleep Architecture and Restores Synaptic Proteins in Alzheimer Models. Oral administration of Zhinao Capsules re-establishes neuron-microglia communication and clears amyloid burden in transgenic mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     },
     {
-      "article": "2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f",
-      "url": "https://agewellbrief.com/brief/2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f/",
-      "category": "gut health",
+      "article": "2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e",
+      "url": "https://agewellbrief.com/brief/2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e/",
+      "category": "mobility",
       "trend": {
-        "rank": 5,
-        "reader_visits": 9
+        "rank": 3,
+        "reader_visits": 7
       },
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42567420/",
+      "source_url": "https://www.sciencedaily.com/releases/2026/08/260820002420.htm",
       "content_record": {
-        "article_id": "2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f",
-        "article_url": "https://agewellbrief.com/brief/2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f/",
-        "title": "High-fat diets and aging starve key gut microbes, breaching barriers to impair memory",
-        "category": "gut health",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42567420/",
-        "editorial_body": "The combined strain of aging and high-fat intake starves crucial gut microbes, triggering an inflammatory cascade that breaks colonic seals and impairs memory. When mice reach middle age on a high-fat diet, the living architecture of their gut ecosystem collapses. Researchers tracking 12-month-old mice observed that the combined stress of age and dense dietary fat selectively eliminated Muribaculaceae, a family of gut bacteria that ferment complex carbohydrates into short-chain fatty acids like butyrate. As these microbes vanished, colonic butyrate levels plummeted, clearing the signals that normally activate epithelial cell surface receptors FFAR2 and FFAR3. Deprived of this chemical input, epithelial cells stopped correctly anchoring the structural proteins ZO-1 and occludin into place, causing the colonic seal to gap open. Bacterial endotoxins like lipopolysaccharide slipped through these broken junctions into the bloodstream, triggering systemic surges of the inflammatory cytokines IL-6 and TNF-α. This circulating inflammation reached the brain, driving spatial memory loss and motor deficits in spatial maze tests. Supplementing the mice with sodium butyrate re-anchored these structural seals, quelled systemic cytokine surges, and restored cognitive performance. These findings trace a clear physical circuit from bacterial fermentation to brain function, highlighting how dietary stress accelerates biological aging. By proving that restoring short-chain fatty acids can re-lock intestinal proteins and clear inflammatory signals from the blood, the study highlights butyrate as a key mechanical lever in gut-brain signaling. However, this experiment was conducted entirely in rodent models under controlled laboratory conditions. Human gut microbiomes harbor vastly different microbial communities, and it remains unproven whether oral butyrate supplements can survive human digestive environments to achieve the same barrier-repairing effect or reverse cognitive decline in aging populations. High-fat diets in aging mice deplete Muribaculaceae bacteria, dropping colonic butyrate levels and unsealing the intestinal wall. Leaky gut barriers release inflammatory endotoxins into circulation, triggering systemic cytokine surges and hippocampal-dependent cognitive deficits. Sodium butyrate supplementation restored tight-junction protein localization, lowered inflammatory cytokines, and rescued spatial memory performance. Reported from High-fat diet and age disrupt a Muribaculaceae-associated SCFA network linked to gut barrier and cognitive deficits. (PubMed Inner Garden (SCFA Signaling & Gut-Brain Barrier))."
+        "article_id": "2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e",
+        "article_url": "https://agewellbrief.com/brief/2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e/",
+        "title": "Knee osteoarthritis isn’t inevitable — here’s what you can do",
+        "category": "mobility",
+        "source_url": "https://www.sciencedaily.com/releases/2026/08/260820002420.htm",
+        "editorial_body": "Cartilage breakdown doesn’t have to dictate your mobility. Targeted muscle strength, weight control, and anti-inflammatory eating can reduce joint stress and slow progression. Knee osteoarthritis is not a passive sentence. It is a biomechanical failure of articular cartilage, the shock-absorbing tissue that lets your femur glide over your tibia. When that cartilage thins, bones grind, pain flares, and mobility contracts. Over 30 million U.S. adults live with some form of osteoarthritis, and the knee is the most common site. Half of those affected are still of working age, meaning the condition steals income, activity, and quality of life. The stakes extend beyond the joint. Reduced movement raises the risk of heart disease, diabetes, and cancer. But the underlying physics offers a lever: cartilage is mechanosensitive. It thrives under cyclic loading and degrades under excessive impulsive force. This is not new insight. In the 1970s, Radin and Paul showed that repetitive impulsive loading—not just static compression—drives cartilage breakdown. Hefti’s biomechanical studies reinforced that moderate, cyclic stress maintains cartilage health. The modern message is a direct translation: strengthen your legs, lighten your load, and you alter the mechanical environment of your knee. The source, an expert commentary from Dr. Abby Cheng, an orthopedic surgeon and physiatrist at Washington University School of Medicine, outlines practical levers. Weak leg muscles and excess weight are primary risk factors. Women, older adults, those with prior knee injuries, and those with a family history are also more susceptible. But the key claim is that lifestyle changes can reduce pain and slow progression. Mechanically, every pound of body weight translates to roughly four pounds of force across the knee during walking. Losing just 10 pounds can unload 40 pounds of pressure per step. That reduction in impulsive loading directly addresses the Radin and Paul mechanism. Stronger thigh muscles act as dynamic shock absorbers, damping the forces that would otherwise hammer cartilage. Diet also plays a role: plant-rich, low-processed eating reduces systemic inflammation, which can lower joint pain. This is expert opinion, not a randomized trial. The evidence is mechanistic and epidemiological, not a controlled intervention. The source does not claim that lifestyle changes reverse osteoarthritis, nor that running is definitively protective. It does not quantify risk reduction from exercise or weight loss. The confidence is moderate, and the recommendations align with broader biomechanical principles. The historical lineage strengthens the interpretation. Hefti’s work on cyclic loading and Radin & Paul’s on impulsive forces provide the physical foundation. Ancestral lifestyles—daily walking, running, squatting—maintained leg muscle mass and avoided chronic caloric surplus. Our sedentary, high-calorie environment creates a mismatch: muscle atrophy and obesity amplify impulsive joint loading. The advice to strengthen and slim is not a fad; it is a restoration of the mechanical conditions under which cartilage evolved. Start with quadriceps and hamstring strengthening. Simple exercises like leg presses, wall sits, and hamstring curls build the dynamic shock absorbers that protect cartilage. Aim for consistency over intensity. Even modest gains in muscle mass reduce joint stress. Address body weight. A 10-pound loss can cut 40 pounds of knee force per step. Combine dietary changes—more plants, less processed food—with regular physical activity. Running is not inherently harmful; it can be part of an active lifestyle. If you have existing knee pain, consult a healthcare provider for a tailored plan that may include bracing, anti-inflammatory medication, or injections. Do not let family history dictate your future. Genetics load the gun, but biomechanics pulls the trigger. By strengthening your legs and managing your weight, you directly modulate the mechanical environment of your knee. That is agency. Losing 10 pounds reduces knee stress by 40 pounds per step. Strong thigh muscles act as shock absorbers for cartilage. Plant-rich diets lower inflammation and ease joint pain. This analysis is based on Knee osteoarthritis isn’t inevitable — here’s what you can do from ScienceDaily Top Health. Read the original report for full context."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "High-fat diets and aging starve key gut microbes, breaching barriers to impair memory",
-        "article_url": "https://agewellbrief.com/brief/2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f/",
+        "subject": "Knee osteoarthritis isn’t inevitable — here’s what you can do",
+        "article_url": "https://agewellbrief.com/brief/2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: High-fat diets and aging starve key gut microbes, breaching barriers to impair memory. The combined strain of aging and high-fat intake starves crucial gut microbes, triggering an inflammatory cascade that breaks colonic seals and impairs memory. When mice reach middle age on a high-fat diet, the living architecture of their gut ecosystem collapses. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42567420/",
+        "script": "From Agewell Brief: Knee osteoarthritis isn’t inevitable — here’s what you can do. Cartilage breakdown doesn’t have to dictate your mobility. Targeted muscle strength, weight control, and anti-inflammatory eating can reduce joint stress and slow progression. Knee osteoarthritis is not a passive sentence. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.sciencedaily.com/releases/2026/08/260820002420.htm",
         "trend": {
-          "rank": 5,
-          "reader_visits": 9
+          "rank": 3,
+          "reader_visits": 7
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#6E9B77",
@@ -294,19 +172,141 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "High-fat diets and aging starve key gut microbes, breaching barriers to impair memory\n\nThe combined strain of aging and high-fat intake starves crucial gut microbes, triggering an inflammatory cascade that breaks colonic seals and impairs memory.",
-        "link_url": "https://agewellbrief.com/brief/2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f/"
+        "title": "Knee osteoarthritis isn’t inevitable — here’s what you can do\n\nCartilage breakdown doesn’t have to dictate your mobility. Targeted muscle strength, weight control, and anti-inflammatory eating can reduce joint stress and slow progression. Knee osteoarthritis is not a passive sentence.",
+        "link_url": "https://agewellbrief.com/brief/2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e/"
       },
       "tiktok": {
-        "hook": "High-fat diets and aging starve key gut microbes, breaching barriers to impair memory",
-        "script": "From Agewell Brief: High-fat diets and aging starve key gut microbes, breaching barriers to impair memory. The combined strain of aging and high-fat intake starves crucial gut microbes, triggering an inflammatory cascade that breaks colonic seals and impairs memory. When mice reach middle age on a high-fat diet, the living architecture of their gut ecosystem collapses. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "High-fat diets and aging starve key gut microbes, breaching barriers to impair memory. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f/",
+        "hook": "Knee osteoarthritis isn’t inevitable — here’s what you can do",
+        "script": "From Agewell Brief: Knee osteoarthritis isn’t inevitable — here’s what you can do. Cartilage breakdown doesn’t have to dictate your mobility. Targeted muscle strength, weight control, and anti-inflammatory eating can reduce joint stress and slow progression. Knee osteoarthritis is not a passive sentence. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Knee osteoarthritis isn’t inevitable — here’s what you can do. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "High-fat diets and aging starve key gut microbes, breaching barriers to impair memory",
-        "description": "From Agewell Brief: High-fat diets and aging starve key gut microbes, breaching barriers to impair memory. The combined strain of aging and high-fat intake starves crucial gut microbes, triggering an inflammatory cascade that breaks colonic seals and impairs memory. When mice reach middle age on a high-fat diet, the living architecture of their gut ecosystem collapses. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-11-25-high-fat-diets-and-aging-starve-key-gut-microbes-breaching-barriers-to-3c19c35f/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Knee osteoarthritis isn’t inevitable — here’s what you can do",
+        "description": "From Agewell Brief: Knee osteoarthritis isn’t inevitable — here’s what you can do. Cartilage breakdown doesn’t have to dictate your mobility. Targeted muscle strength, weight control, and anti-inflammatory eating can reduce joint stress and slow progression. Knee osteoarthritis is not a passive sentence. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-08-21-knee-osteoarthritis-isn-t-inevitable-here-s-what-you-can-do-b4cc7e9e/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10",
+      "url": "https://agewellbrief.com/brief/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10/",
+      "category": "metabolic health",
+      "trend": {
+        "rank": 4,
+        "reader_visits": 7
+      },
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2037128",
+      "content_record": {
+        "article_id": "2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10",
+        "article_url": "https://agewellbrief.com/brief/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10/",
+        "title": "Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation",
+        "category": "metabolic health",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2037128",
+        "editorial_body": "Severe protein deficiency forces liver cells to shrink and stall their division, driving systemic oxidative stress that shuts down muscle building. When dietary protein drops to critical levels, the liver undergoes a profound physical transformation. In rodent models of severe protein restriction, overall liver mass shrinks by 27 percent and total organ volume falls by up to 65 percent. At the cellular scale, individual hepatocytes lose roughly 46 percent of their physical volume while the frequency of binucleated cells spikes by 90 percent, marking a failure of cytokinesis during cell division. Mechanistically, this structural remodeling disrupts mitochondrial oxidative phosphorylation, impairs fatty acid beta-oxidation, and elevates reactive oxygen species. In response, damaged hepatocytes leak inflammatory cytokines and trade metabolic stability for survival. When dietary protein returns, hepatocytes expand back toward normal dimensions, but structural inflation does not equal full functional recovery. The underlying mitochondrial machinery and metabolic signaling pathways often remain dysregulated despite the visual restoration of liver tissue. This hepatic instability ripples outward into skeletal muscle, driving a destructive inter-organ feedback loop. In human clinical cohorts with advanced liver disease, sarcopenia affects up to 44 percent of patients, doubling their overall mortality risk. When the damaged liver fails to convert metabolic byproducts like ammonia into urea, elevated blood ammonia triggers muscle-wasting pathways, shutting down anabolic protein synthesis via mTORC1 while ramping up muscle protein degradation through the ubiquitin-proteasome system. Intestinal dysbiosis and a leaky gut barrier exacerbate this decay by spilling bacterial endotoxins into the bloodstream, worsening systemic inflammation. However, while cross-sectional data clearly link hepatic remodeling to muscle loss, these observational models cannot prove direct causality, nor can structural liver metrics assess long-term tissue repair or clinical muscle performance. Severe protein restriction shrinks rodent liver volume by 65 percent and expands binucleated cell frequency by 90 percent. Refeeding inflates hepatocytes back to normal dimensions without repairing damaged mitochondrial machinery or restoring fatty acid breakdown. Advanced liver cirrhosis drives muscle wasting by dumping excess ammonia into systemic circulation, suppressing mTORC1 protein synthesis. Reported from Nutrition, malnutrition, and the liver-muscle axis: metabolic remodeling, oxidative stress, and sarcopenia (Frontiers in Nutrition)."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation",
+        "article_url": "https://agewellbrief.com/brief/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation. Severe protein deficiency forces liver cells to shrink and stall their division, driving systemic oxidative stress that shuts down muscle building. When dietary protein drops to critical levels, the liver undergoes a profound physical transformation. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2026.2037128",
+        "trend": {
+          "rank": 4,
+          "reader_visits": 7
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#D98A2B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation\n\nSevere protein deficiency forces liver cells to shrink and stall their division, driving systemic oxidative stress that shuts down muscle building.",
+        "link_url": "https://agewellbrief.com/brief/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10/"
+      },
+      "tiktok": {
+        "hook": "Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation",
+        "script": "From Agewell Brief: Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation. Severe protein deficiency forces liver cells to shrink and stall their division, driving systemic oxidative stress that shuts down muscle building. When dietary protein drops to critical levels, the liver undergoes a profound physical transformation. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation",
+        "description": "From Agewell Brief: Severe Protein Restriction Reshapes Liver Architecture to Trigger Rapid Muscle Degradation. Severe protein deficiency forces liver cells to shrink and stall their division, driving systemic oxidative stress that shuts down muscle building. When dietary protein drops to critical levels, the liver undergoes a profound physical transformation. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160",
+      "url": "https://agewellbrief.com/brief/2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160/",
+      "category": "brain health",
+      "trend": {
+        "rank": 5,
+        "reader_visits": 6
+      },
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.14.744888v1?rss=1",
+      "content_record": {
+        "article_id": "2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160",
+        "article_url": "https://agewellbrief.com/brief/2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160/",
+        "title": "Alzheimer's and ageing dismantle the brain's information topology",
+        "category": "brain health",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.14.744888v1?rss=1",
+        "editorial_body": "New mouse research shows that ageing and Alzheimer's pathology together dissolve the modular, synergistic architecture of hippocampal spatial coding—offering a biophysical map of cognitive decline. The hippocampus is the brain's cartographer. It builds spatial maps from the coordinated firing of neuronal assemblies—clusters of cells that encode place, context, and memory. How these assemblies share information is not random; it follows a precise network topology. In healthy brains, information flows preferentially between assemblies, and this surplus is synergistic: the whole carries more than the sum of its parts. This study reveals that ageing and Alzheimer's disease (AD) do not merely degrade individual neurons—they dismantle the information architecture itself. The breakdown is not uniform; it follows two distinct routes, and the damage is greatest where ageing and the 5xFAD genotype coincide. Understanding this topological collapse is essential for anyone who wants to grasp how cognitive decline physically unfolds at the network level. Using Partial Information Decomposition on calcium imaging from CA1 neurons in young and aged wild-type and 5xFAD mice, researchers quantified redundant and synergistic information sharing within and between assemblies. In healthy CA1, between-assembly pairs carried more joint spatial information than within-assembly pairs, and this surplus was synergistic—establishing network topology as an organizing principle of spatial coding. In aged 5xFAD mice, this organization broke down through two routes: redundancy lost its topology dependence as modular boundaries dissolved, and synergy lost context sensitivity during novel exploration. The functional connectivity also showed reduced modularity, weighted clustering, and small-worldness. Community-level analysis revealed a cross-scale shift toward higher-order integration during ageing, which was reversed by the genotype-age interaction. This is a mouse model study, not a human trial. The 5xFAD model recapitulates amyloid pathology but not the full complexity of human AD. The findings are specific to CA1 and may not generalize. Causality between topological changes and behavior was not established—no cognitive tests were performed. Yet the biophysical mechanism is compelling: ageing and AD together erode the modular, synergistic structure that enables efficient spatial coding. The loss of synergy during novel exploration suggests a failure to integrate new contextual information—a hallmark of early cognitive decline. The reduced small-worldness implies less efficient information transfer, a physical correlate of mental fog. This aligns with the biophysics lineage: Mae-Wan Ho's quantum coherent liquid crystals and Kaznacheev's biophotonic signaling remind us that living systems depend on coherent, low-dissipation information flow. When that coherence breaks down at the network level, cognition follows. For the sovereign adult, this study underscores the importance of protecting hippocampal network integrity. While no supplement or intervention can yet target these topological changes, lifestyle factors that support mitochondrial health and reduce neuroinflammation—regular aerobic exercise, adequate sleep, and a low-glycemic diet—remain the most evidence-based strategies. Stay alert for future research that translates these network biomarkers to humans. If we can measure topological breakdown in living brains, we may one day detect AD earlier and monitor interventions with precision. For now, the message is clear: the brain's information architecture is fragile, and ageing amplifies the damage. Between-assembly synergy is the healthy brain's spatial coding principle. Ageing plus 5xFAD dissolves modular boundaries and synergy. Network topology breakdown may underlie cognitive decline. This analysis is based on Hippocampal information topology breaks down in a mouse model of Alzheimer's disease from bioRxiv neuroscience, genetics, physiology. Read the original report for full context."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Alzheimer's and ageing dismantle the brain's information topology",
+        "article_url": "https://agewellbrief.com/brief/2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Alzheimer's and ageing dismantle the brain's information topology. New mouse research shows that ageing and Alzheimer's pathology together dissolve the modular, synergistic architecture of hippocampal spatial coding—offering a biophysical map of cognitive decline. The hippocampus is the brain's cartographer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.08.14.744888v1?rss=1",
+        "trend": {
+          "rank": 5,
+          "reader_visits": 6
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#C98B3B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Alzheimer's and ageing dismantle the brain's information topology\n\nNew mouse research shows that ageing and Alzheimer's pathology together dissolve the modular, synergistic architecture of hippocampal spatial coding—offering a biophysical map of cognitive decline. The hippocampus is the brain's cartographer.",
+        "link_url": "https://agewellbrief.com/brief/2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160/"
+      },
+      "tiktok": {
+        "hook": "Alzheimer's and ageing dismantle the brain's information topology",
+        "script": "From Agewell Brief: Alzheimer's and ageing dismantle the brain's information topology. New mouse research shows that ageing and Alzheimer's pathology together dissolve the modular, synergistic architecture of hippocampal spatial coding—offering a biophysical map of cognitive decline. The hippocampus is the brain's cartographer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Alzheimer's and ageing dismantle the brain's information topology. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Alzheimer's and ageing dismantle the brain's information topology",
+        "description": "From Agewell Brief: Alzheimer's and ageing dismantle the brain's information topology. New mouse research shows that ageing and Alzheimer's pathology together dissolve the modular, synergistic architecture of hippocampal spatial coding—offering a biophysical map of cognitive decline. The hippocampus is the brain's cartographer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-08-20-alzheimer-s-and-ageing-dismantle-the-brain-s-information-topology-e9412160/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
