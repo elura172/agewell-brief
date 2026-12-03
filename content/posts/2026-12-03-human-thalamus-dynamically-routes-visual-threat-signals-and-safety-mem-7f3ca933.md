@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Herbert Fr\u00f6hlich", "year": "1968"
 evidence_position: "emerging"
 topics: ['brain health', 'metabolic health', 'mobility']
 frameworks: ['Higher Flame', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-7f3ca933"
+image: "/images/editions/2026-12-03/2026-12-03-human-thalamus-dynamically-routes-visual-threat-signals-and-safety-mem-7f3ca933-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting sharp terracotta visual threat pulses entering a twin-chamber midnight-slate thalamic switchboard inside a geometric cranial vault, balancing a lower terracotta alarm arc against upper burnt-saffron and mineral-sage safety-memory curves converging into cortical equilibrium."
+image_caption: "Plate — Pulvinar and mediodorsal thalamic nuclei form an integrative subcortical switchboard that balances automatic visual threat signals against cognitive safety memories."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 High-resolution fMRI reveals how pulvinar and mediodorsal nuclei construct an integrative subcortical hierarchy to balance automatic fear with cognitive context.

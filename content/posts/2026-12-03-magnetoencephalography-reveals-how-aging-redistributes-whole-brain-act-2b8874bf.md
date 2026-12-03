@@ -13,6 +13,16 @@ source_name: "bioRxiv neuroscience, genetics, physiology"
 spiral: "Luminous Mind"
 topics: ['brain health', 'longevity']
 frameworks: ['Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-2b8874bf"
+image: "/images/editions/2026-12-03/2026-12-03-magnetoencephalography-reveals-how-aging-redistributes-whole-brain-act-2b8874bf-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing concentric burnt-saffron acoustic waves entering two paired geometric cranial domes—concentrating into a compact midnight-slate dipole cluster on the left and dispersing across a broader mineral-sage and terracotta whole-brain geodesic resonance network on the right."
+image_caption: "Plate — Magnetoencephalography shows healthy aging redistributes auditory recognition activity from focal temporal dipoles into broader spatial and temporal whole-brain networks."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 When older and younger adults perform the same auditory memory tasks, magnetoencephalography recordings reveal that healthy aging shifts neural activity across broader spatial and temporal patterns.
