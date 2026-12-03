@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "7bd09e2a0c6a1b5823aa2ca3": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "mechanistic intersection",
+      "reason": "Connects specific dietary regimens and exercise to musculoskeletal outcomes through gut microbiota axes (gut-muscle, gut-bone, gut-joint) with distinct short-chain fatty acid and barrier integrity pathways.",
+      "angle": "How specific anti-aging diets and exercise shape the gut-bone-muscle axis through microbial metabolites.",
+      "mode": "agent"
+    },
+    "d1808309226e8d3d89aa3234": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "literature review",
+      "reason": "While highlighting postbiotics and probiotics for bone health, it is a broad review summarizing known gut-bone axis mechanisms without a singular breakthrough finding.",
+      "angle": "Targeting bone fragility through microbial postbiotics and probiotics.",
+      "mode": "agent"
+    },
+    "eb11b2e97de45af93a28690f": {
+      "score": 75,
+      "decision": "commission",
+      "novelty_type": "unusual intervention",
+      "reason": "Tests chronic intermittent low-dose 1P-LSD (a psychedelic prodrug) on aged mice over 90 days, demonstrating selective motor and cognitive flexibility improvements tied to interneuron preservation.",
+      "angle": "Can chronic low-dose psychedelics reverse age-related motor and cognitive decline by rescuing inhibitory interneurons?",
+      "mode": "agent"
+    },
+    "7adb93617f970897a05fdfb4": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "observational lifestyle",
+      "reason": "Generic wellness advice and recycled statistics on reading and Alzheimer's risk without a novel mechanistic study.",
+      "angle": "The neurological impact of leisure reading on stress and dementia risk.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "systematic review",
+      "reason": "A clinical meta-analysis on music therapy for schizophrenia-spectrum disorders. Lacks a fundamental biophysical aging mechanism.",
+      "angle": "Evaluating music-based interventions in psychosis-spectrum disorders.",
+      "mode": "agent"
+    },
+    "acc645ded5376fc3a392e682": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "clinical trial",
+      "reason": "Clinical trial evaluating an optimal-massive intervention for oropharyngeal dysphagia in older hospitalized patients. Highly practical for geriatric care but lacks a novel molecular or biophysical aging discovery.",
+      "angle": "Enhanced nutritional and dental care interventions for older hospitalized patients with dysphagia.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "administrative report",
+      "reason": "A federal agency annual progress report link with no specific study breakdown.",
+      "angle": "Inside the NIH's latest strategic priorities for dementia research.",
+      "mode": "agent"
+    },
+    "6dedfb9750d378969ba8b950": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "neurophysiological dynamics",
+      "reason": "Uses two-photon calcium imaging in mice to reveal how passive sound exposure modulates ongoing parietal and frontal cortex dynamics during wakefulness and NREM sleep.",
+      "angle": "Two-photon imaging reveals how sensory sounds hijack frontal and parietal networks during sleep.",
+      "mode": "agent"
+    },
+    "cadce59ed8f9539ef7a34ac6": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "routine advice",
+      "reason": "Standard consumer listicle for senior balance exercises.",
+      "angle": "Simple mobility routines for maintaining stability in older age.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "7bd09e2a0c6a1b5823aa2ca3",
+    "eb11b2e97de45af93a28690f",
+    "6dedfb9750d378969ba8b950"
+  ],
+  "held_back": [
+    "d1808309226e8d3d89aa3234",
+    "7adb93617f970897a05fdfb4",
+    "985d724ae838aa7ddccac75f",
+    "acc645ded5376fc3a392e682",
+    "f89e8a853c8143bbdea1aa59",
+    "cadce59ed8f9539ef7a34ac6"
+  ],
+  "mode": "agent"
+}
