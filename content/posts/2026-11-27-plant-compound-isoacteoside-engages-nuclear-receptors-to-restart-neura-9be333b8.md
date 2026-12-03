@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Alexander Gurwitsch", "year": "1923", 
 evidence_position: "emerging"
 topics: ['brain health', 'gut health', 'longevity', 'mobility']
 frameworks: ['Inner Garden', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-9be333b8"
+image: "/images/editions/2026-11-27/2026-11-27-plant-compound-isoacteoside-engages-nuclear-receptors-to-restart-neura-9be333b8-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing scattered terracotta amyloid fragments on the left while a burnt-saffron botanical molecule docks into a midnight-slate nuclear receptor core, igniting concentric mitotic rings that sprout branching mineral-sage newborn neurons across an unnumbered circadian astrolabe."
+image_caption: "Plate — Isoacteoside engages the TLX nuclear receptor to awaken dormant neural stem cells and restore neurogenesis even amid toxic amyloid burden."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Researchers found that isoacteoside binds the TLX receptor in rats, prompting dormant stem cells to generate fresh neurons despite toxic amyloid accumulation.

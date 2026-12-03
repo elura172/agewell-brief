@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "
 evidence_position: "emerging"
 topics: ['metabolic health', 'mobility']
 frameworks: ['Higher Flame', 'Living Waters']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-82082d87"
+image: "/images/editions/2026-11-28/2026-11-28-targeted-protein-and-resistance-exercise-reverses-sarcopenic-obesity-82082d87-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting striated mineral-sage skeletal muscle bundles reinforced by midnight-slate mechanical tension vectors and burnt-saffron amino-acid lattice blocks displacing terracotta adipose globules, beside a rotary metabolic switchboard, gear turbine, and folded mitochondrial cristae."
+image_caption: "Plate — Progressive mechanical loading paired with targeted protein intake rebuilds contractile myofibril density and mitochondrial capacity while displacing fat infiltration in sarcopenic obesity."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A synthesis of Asian cohort data shows that progressive mechanical strain and protein intake protect muscle quality better than aggressive calorie restriction.

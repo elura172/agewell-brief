@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Otto Warburg", "year": "1924", "discov
 evidence_position: "emerging"
 topics: ['consumer safety', 'detoxification', 'gut health', 'metabolic health']
 frameworks: ['Dark Mirror', 'Higher Flame', 'Inner Garden']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-33f2e3b2"
+image: "/images/editions/2026-12-01/2026-12-01-dietary-polyphenols-shield-cells-against-damage-caused-by-ingested-mic-33f2e3b2-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting jagged midnight-slate microplastic shards drifting above mineral-sage intestinal epithelial palisade blocks reinforced by burnt-saffron hexagonal polyphenol clasps that deflect terracotta oxidative shockwaves from concentric protected cell nuclei below."
+image_caption: "Plate — Dietary polyphenols such as quercetin tighten epithelial junctions and fortify cellular antioxidant rings against oxidative shock from ingested microplastics."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Molecules like quercetin reinforce internal antioxidant defenses and tighten the gut lining, buffering tissue against microscopic plastic particles without physically removing them.

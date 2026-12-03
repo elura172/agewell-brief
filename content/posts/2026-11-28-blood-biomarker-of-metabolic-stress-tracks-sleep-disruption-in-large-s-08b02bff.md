@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Hans Selye", "year": "1956", "discover
 evidence_position: "speculative"
 topics: ['metabolic health', 'mobility', 'sleep health']
 frameworks: ['Higher Flame', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-08b02bff"
+image: "/images/editions/2026-11-28/2026-11-28-blood-biomarker-of-metabolic-stress-tracks-sleep-disruption-in-large-s-08b02bff-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing a laminar blood vessel carrying terracotta metabolic-stress particles and mineral-sage nutritional spheres sending ascending vectors upward into a midnight-slate and burnt-saffron slow-wave sleep curve, fragmenting it into staggered ripples inside an unnumbered circadian arc."
+image_caption: "Plate — Systemic inflammatory and nutritional stress markers in blood track fragmented sleep architecture across population cohorts, though without clinical screening precision."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A study of over 23,000 adults links systemic inflammatory and nutritional strain to reported sleep trouble, though the biomarker lacks the precision needed for clinical screening.

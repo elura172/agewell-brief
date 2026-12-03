@@ -13,6 +13,16 @@ source_name: "bioRxiv neuroscience, genetics, physiology"
 spiral: "Luminous Mind"
 topics: ['brain health', 'longevity', 'metabolic health']
 frameworks: ['Higher Flame', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-1351fb67"
+image: "/images/editions/2026-11-26/2026-11-26-gestational-protein-deprivation-primes-sexually-divergent-behavioral-a-1351fb67-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting a single early developmental sphere enclosed by muted rings bifurcating into an upper spiked terracotta affective-stress trajectory and a lower smooth mineral-sage and burnt-saffron arc ending in an intact geometric memory lattice beside a dimmed midnight-slate crescent."
+image_caption: "Plate — Gestational protein deprivation sets sex-divergent lifespan arcs, priming early anxiety spikes in males and preserved late-life memory at a hedonic cost in females."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Maternal nutrient restriction forces distinct metabolic and affective outcomes across the lifespan, driving early anxiety in males and late-life memory preservation at a hedonic cost in females.

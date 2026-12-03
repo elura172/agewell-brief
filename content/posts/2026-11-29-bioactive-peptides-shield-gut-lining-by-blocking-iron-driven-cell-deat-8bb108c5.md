@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Herbert Fr\u00f6hlich", "year": "1968"
 evidence_position: "speculative"
 topics: ['gut health', 'metabolic health']
 frameworks: ['Higher Flame', 'Inner Garden']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-8bb108c5"
+image: "/images/editions/2026-11-29/2026-11-29-bioactive-peptides-shield-gut-lining-by-blocking-iron-driven-cell-deat-8bb108c5-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing sharp terracotta iron-ion and lipid-peroxidation shards from the left intercepted by interlocking burnt-saffron bioactive peptide chains anchored to a lipid bilayer, shielding intact mineral-sage intestinal epithelial palisade blocks on the right."
+image_caption: "Plate — Dietary bioactive peptides intercept iron-catalyzed lipid peroxidation along the intestinal bilayer, halting ferroptotic breakdown and preserving epithelial barrier integrity."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A comprehensive review reveals how dietary protein fragments intercept lipid oxidation pathways to preserve intestinal barrier integrity in inflammatory gut disorders.

@@ -13,6 +13,16 @@ source_name: "Frontiers in Pharmacology (Ethnopharmacology & Botanicals)"
 spiral: "Cell Shedding"
 topics: ['brain health', 'cellular senescence', 'gut health', 'longevity', 'metabolic health']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Inner Garden', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-940940d9"
+image: "/images/editions/2026-11-27/2026-11-27-botanical-compounds-engage-interlocking-cellular-networks-to-shield-ag-940940d9-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph depicting burnt-saffron botanical ligands engaging three concentric rings—a midnight-slate protein switchboard, mineral-sage mitochondrial cristae grid, and inner chromatin lattice—dissolving outer terracotta decay arcs beside a rotary autophagic wheel and hexagonal honeycomb."
+image_caption: "Plate — Botanical compounds act across interlocking protein, mitochondrial, and chromatin networks simultaneously to dissipate cellular decay in aging neurons."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Multi-omics analysis reveals how plant molecules modify key regulatory proteins, maintain mitochondrial power grids, and reshape chromatin to halt systems-level neuronal decay.

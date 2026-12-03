@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "
 evidence_position: "emerging"
 topics: ['gut health', 'metabolic health', 'mobility']
 frameworks: ['Higher Flame', 'Inner Garden', 'Living Waters']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-9cd77d10"
+image: "/images/editions/2026-11-26/2026-11-26-severe-protein-restriction-reshapes-liver-architecture-to-trigger-rapi-9cd77d10-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing shrinking terracotta hepatic lobule hexagons stalled along midnight-slate axes on the left, projecting sharp oxidative stress arrows into burnt-saffron protein-synthesis gears inside thinning, fraying mineral-sage skeletal muscle fibers on the right."
+image_caption: "Plate — Severe protein restriction shrinks hepatocytes and stalls liver cell division, radiating systemic oxidative stress that shuts down muscle protein synthesis."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Severe protein deficiency forces liver cells to shrink and stall their division, driving systemic oxidative stress that shuts down muscle building.

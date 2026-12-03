@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Douglas C. Wallace", "year": "2005", "
 evidence_position: "emerging"
 topics: ['metabolic health']
 frameworks: ['Higher Flame', 'Living Waters']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-aa6fdd40"
+image: "/images/editions/2026-12-01/2026-12-01-plant-flavonoid-pectolinarigenin-stabilizes-arterial-plaques-by-silenc-aa6fdd40-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing unstable terracotta smooth muscle cells migrating into a fissured arterial plaque on the left, halted at the center by a burnt-saffron botanical flavonoid hexagon locking into a midnight-slate kinase gate, restoring parallel mineral-sage smooth muscle bands beneath an intact fibrous cap and four laminar flow vectors on the right."
+image_caption: "Plate — Pectolinarigenin silences PIM1 kinase to halt vascular smooth muscle shape-shifting, quieting arterial oxidation and anchoring a stable fibrous cap."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Researchers discover how a plant compound halts smooth muscle cellular shape-shifting, curbing arterial inflammation and oxidation in mouse models of atherosclerosis.

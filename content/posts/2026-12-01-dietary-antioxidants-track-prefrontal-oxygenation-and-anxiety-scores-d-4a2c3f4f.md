@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Martin Picard", "year": "2018", "disco
 evidence_position: "emerging"
 topics: ['brain health', 'metabolic health']
 frameworks: ['Higher Flame', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-4a2c3f4f"
+image: "/images/editions/2026-12-01/2026-12-01-dietary-antioxidants-track-prefrontal-oxygenation-and-anxiety-scores-d-4a2c3f4f-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph of a geometric sagittal prefrontal dome where jagged terracotta stress spikes from the left are stabilized by burnt-saffron and mineral-sage botanical spheres along oxygenated microvascular branches into smooth phase-coherent wave harmonics on the right."
+image_caption: "Plate — Recent dietary antioxidant intake tracks stronger oxygenated microvascular delivery to prefrontal networks and calmer neural oscillations under acute stress."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Recent intake of plant pigments and vitamins predicts lower anxiety and stronger oxygenated blood delivery to executive brain networks under pressure.

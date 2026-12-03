@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Maiken Nedergaard", "year": "2012", "d
 evidence_position: "emerging"
 topics: ['brain health']
 frameworks: ['Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-84cf91ce"
+image: "/images/editions/2026-11-28/2026-11-28-neuronal-sugar-chains-trap-toxic-synuclein-fibrils-and-block-glymphati-84cf91ce-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing branching midnight-slate sulfated carbohydrate chains on a neuronal lipid bilayer tethering tangled terracotta alpha-synuclein fibrils that obstruct burnt-saffron and mineral-sage glymphatic fluid currents beneath an unnumbered circadian astrolabe dome."
+image_caption: "Plate — Sulfated neuronal surface glycans tether toxic alpha-synuclein fibrils to the membrane, impeding perivascular glymphatic currents from clearing them."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Sulfated carbohydrates on neuronal membranes anchor toxic alpha-synuclein aggregates to cell surfaces, preventing the brain's fluid pathways from flushing them away.

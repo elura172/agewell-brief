@@ -13,6 +13,16 @@ source_name: "Frontiers in Pharmacology (Ethnopharmacology & Botanicals)"
 spiral: "Luminous Mind"
 topics: ['brain health', 'mobility', 'sleep health']
 frameworks: ['Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-c4e667b3"
+image: "/images/editions/2026-11-26/2026-11-26-botanical-formula-preserves-sleep-architecture-and-restores-synaptic-p-c4e667b3-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph of a geometric sleeping brain circuit where burnt-saffron botanical spheres bridge midnight-slate neurons and star-shaped mineral-sage microglia, clearing fractured terracotta amyloid clusters beneath synchronized slow-wave oscillations and an unnumbered circadian arc."
+image_caption: "Plate — Oral Zhinao botanical therapy re-establishes neuron-microglia signaling, clears amyloid burden, and restores slow-wave sleep architecture and synaptic proteins."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Oral administration of Zhinao Capsules re-establishes neuron-microglia communication and clears amyloid burden in transgenic mice.

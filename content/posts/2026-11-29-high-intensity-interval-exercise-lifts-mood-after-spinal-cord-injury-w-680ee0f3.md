@@ -13,6 +13,16 @@ source_name: "Frontiers in Human Neuroscience"
 spiral: "Luminous Mind"
 topics: ['brain health', 'gut health', 'metabolic health', 'mobility']
 frameworks: ['Higher Flame', 'Inner Garden', 'Living Waters', 'Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-680ee0f3"
+image: "/images/editions/2026-11-29/2026-11-29-high-intensity-interval-exercise-lifts-mood-after-spinal-cord-injury-w-680ee0f3-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph pairing a burnt-saffron rotary flywheel pulsing upward into a midnight-slate, mineral-sage, and ochre limbic crescent on the left with a steady prefrontal geometric lattice held level along a horizontal datum line inside an unnumbered calibration ring on the right."
+image_caption: "Plate — A single bout of vigorous upper-body interval exercise lifts affective tone and relieves mental fatigue after spinal cord injury while prefrontal working-memory output holds steady."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A single vigorous upper-body training session reduces mental fatigue and brightens affect in wheelchair users, even as prefrontal cortex blood flow and working memory scores remain steady.

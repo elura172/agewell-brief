@@ -15,6 +15,16 @@ autoresearch_antecedents: [{"scientist": "Artur Tokarz and Spyridon Artavanis-Ts
 evidence_position: "emerging"
 topics: ['cellular senescence', 'longevity', 'metabolic health', 'mobility']
 frameworks: ['Cell Shedding', 'Higher Flame', 'Living Waters']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-6bd9c9f1"
+image: "/images/editions/2026-11-28/2026-11-28-shed-vessel-ligands-anchor-in-muscle-matrix-to-drive-age-related-decay-6bd9c9f1-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph illustrating a narrowing midnight-slate capillary wall shedding terracotta ligand wedges through a woven collagen matrix into burnt-saffron receptor notches, fracturing the adjacent mineral-sage skeletal muscle lattice and obstructing hexagonal water-lattice drainage channels."
+image_caption: "Plate — Aging microvessels shed matrix-anchored ligands that hyperactivate Notch2 signaling, fracturing skeletal muscle architecture and narrowing capillary perfusion."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 A protein released by aging blood vessels anchors in collagen matrix, hyperactivating Notch2 receptors to trigger vascular breakdown and muscle wasting.

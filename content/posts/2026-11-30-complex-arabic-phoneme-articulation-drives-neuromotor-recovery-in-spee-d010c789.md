@@ -13,6 +13,16 @@ source_name: "Frontiers in Human Neuroscience"
 spiral: "Luminous Mind"
 topics: ['brain health']
 frameworks: ['Luminous Mind']
+image_provider: "Agewell Visual Desk"
+image_provider_id: "gemini-lithograph-d010c789"
+image: "/images/editions/2026-11-30/2026-11-30-complex-arabic-phoneme-articulation-drives-neuromotor-recovery-in-spee-d010c789-lithograph.webp"
+image_alt: "Post-constructivist scientific lithograph showing a geometric sagittal vocal-tract cross-section on the left emitting layered burnt-saffron acoustic waves along midnight-slate ruling lines beneath an unnumbered astrolabe arc to activate a distributed mineral-sage and terracotta geodesic cortical motor network on the right."
+image_caption: "Plate — Articulating complex pharyngeal and uvular phonemes drives high-intensity acoustic-motor signaling across distributed cortical networks during post-stroke speech recovery."
+image_width: 1376
+image_height: 768
+image_photographer: "Agewell Brief Visual Desk"
+image_review_status: "vision-approved"
+image_avg_color: "#f4efe4"
 ---
 
 Challenging the brain with pharyngeal and uvular speech sounds engages distributed motor networks, offering a high-intensity pathway for post-stroke rehabilitation.
