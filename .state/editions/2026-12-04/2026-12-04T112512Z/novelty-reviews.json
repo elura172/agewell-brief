@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "eb11b2e97de45af93a28690f": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "mechanistic preclinical breakthrough",
+      "reason": "Tests sub-hallucinogenic 1P-LSD in naturally aged mice over 90 days, demonstrating precise cognitive flexibility gains (reversal learning) and bridge walking balance without affecting anxiety, general locomotion, or fear memory. It addresses the targeted restoration of aging interneuron dysfunction without acute cognitive disruption.",
+      "angle": "Can low-dose 1P-LSD rewire age-related cognitive rigidity without psychedelic trips? Aged mouse study pinpoints targeted gains in executive flexibility and balance.",
+      "mode": "agent"
+    },
+    "229ca3d5e3e96c01b87d88ec": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "incomplete metadata",
+      "reason": "The record lacks a summary or abstract text to evaluate the specific cellular delivery mechanics beyond the title, making it impossible to verify methodological novelty.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "6b1126ab337bd0f632a5574d": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "routine clinical observational",
+      "reason": "Retrospective cohort study showing that malnourishment (defined by the Geriatric Nutritional Risk Index) predicts worse post-op outcomes and higher transfusion rates after hip surgery. While clinically sound, it is a standard observational correlation lacking novel biological mechanism.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology / environmental chemistry",
+      "reason": "Off-target ecotoxicology study on marine fish (Oryzias melastigma) measuring heavy metal and carbon co-exposure in aquatic environments. Irrelevant to human aging or longevity.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "generic meta-analysis",
+      "reason": "Systematic review/meta-analysis on music therapy for schizophrenia spectrum disorders. Evaluates general psychosocial interventions without investigating underlying neurobiological mechanisms.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "government administrative report",
+      "reason": "High-level summary entry of an annual NIH progress report without distinct single-study mechanistic findings or actionable new data.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "a5297f9bcc2bd62dcf5f5188": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "frontier technology & novel therapeutic mechanism",
+      "reason": "Describes intranasal mRNA-based therapy that preserves memory in aging and Alzheimer's mice by promoting neuroprotective protein expression, achieving cognitive protection independently of amyloid plaque clearance.",
+      "angle": "Bypassing plaques: How intranasal mRNA delivery of protective proteins preserves youthful memory in aging brains without targeting amyloid.",
+      "mode": "agent"
+    },
+    "6dedfb9750d378969ba8b950": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "basic neurophysiology",
+      "reason": "Two-photon imaging study in mice showing secondary motor and parietal cortices process passive auditory signals as high-variability background noise rather than detailed auditory representations during sleep/wakefulness. Good neurobiology, but lacks direct relevance to aging or functional decline.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "botanical / agricultural toxicology",
+      "reason": "Agricultural toxicology study examining microplastics and cadmium accumulation in cucumber seedlings. Entirely outside the human healthspan scope.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "eb11b2e97de45af93a28690f",
+    "a5297f9bcc2bd62dcf5f5188"
+  ],
+  "held_back": [
+    "229ca3d5e3e96c01b87d88ec",
+    "6b1126ab337bd0f632a5574d",
+    "c4583bde677abcbc81a84c9f",
+    "985d724ae838aa7ddccac75f",
+    "f89e8a853c8143bbdea1aa59",
+    "6dedfb9750d378969ba8b950",
+    "9404da098bb029ddba1c98c8"
+  ],
+  "mode": "agent"
+}
