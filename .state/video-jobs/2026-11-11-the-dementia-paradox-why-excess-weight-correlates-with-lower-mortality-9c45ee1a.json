@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: The dementia paradox: why excess weight correlates with lower mortality. A sweeping 24-year longitudinal cohort analysis reveals an unexpected survival advantage in overweight and obese individuals diagnosed with dementia. In biological systems facing systemic crisis, energy reserves dictate survival. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.sciencedaily.com/releases/2026/11/261109205401.htm",
-  "trend": null,
+  "trend": {
+    "rank": 2,
+    "reader_visits": 20
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",

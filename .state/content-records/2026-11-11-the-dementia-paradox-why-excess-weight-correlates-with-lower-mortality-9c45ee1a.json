@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-11T20:06:52.786564+00:00",
+  "generated_at": "2026-12-04T14:56:42.786037+00:00",
   "article": {
     "article": "2026-11-11-the-dementia-paradox-why-excess-weight-correlates-with-lower-mortality-9c45ee1a",
     "url": "https://agewellbrief.com/brief/2026-11-11-the-dementia-paradox-why-excess-weight-correlates-with-lower-mortality-9c45ee1a/",
     "category": "brain health",
-    "trend": null,
+    "trend": {
+      "rank": 2,
+      "reader_visits": 20
+    },
     "source_url": "https://www.sciencedaily.com/releases/2026/11/261109205401.htm",
     "content_record": {
       "article_id": "2026-11-11-the-dementia-paradox-why-excess-weight-correlates-with-lower-mortality-9c45ee1a",
@@ -23,7 +26,10 @@
       "voice_name": "en-US-AvaNeural",
       "script": "From Agewell Brief: The dementia paradox: why excess weight correlates with lower mortality. A sweeping 24-year longitudinal cohort analysis reveals an unexpected survival advantage in overweight and obese individuals diagnosed with dementia. In biological systems facing systemic crisis, energy reserves dictate survival. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261109205401.htm",
-      "trend": null,
+      "trend": {
+        "rank": 2,
+        "reader_visits": 20
+      },
       "text_fore_color": "#FAF6EE",
       "highlight_color": "#C98B3B",
       "stroke_color": "#181A1B",

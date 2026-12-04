@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Complex Arabic Phoneme Articulation Drives Neuromotor Recovery in Speech Therapy. Challenging the brain with pharyngeal and uvular speech sounds engages distributed motor networks, offering a high-intensity pathway for post-stroke rehabilitation. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1844047",
-  "trend": null,
+  "trend": {
+    "rank": 5,
+    "reader_visits": 20
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
