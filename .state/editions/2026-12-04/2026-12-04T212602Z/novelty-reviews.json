@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "229ca3d5e3e96c01b87d88ec": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "specific biological mechanism",
+      "reason": "It details a precise extracellular vesicle transport pathway delivering FNDC5/irisin to restore memory function in Alzheimer's models, bridging systemic physical activity to targeted central nervous system pathology.",
+      "angle": "How physical exercise package irisin into circulating extracellular vesicles that cross the blood-brain barrier to directly rescue cognitive decline.",
+      "mode": "agent"
+    },
+    "6b1126ab337bd0f632a5574d": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational clinical association",
+      "reason": "Routine retrospective clinical correlation showing malnourishment leads to worse postoperative outcomes in elderly hip fracture patients. Lacks novelty and specific biological mechanistic insight.",
+      "angle": "Evaluating GNRI-defined nutritional risk assessment as a preoperative screening tool for hip arthroplasty.",
+      "mode": "agent"
+    },
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "broad descriptive findings",
+      "reason": "Vague summary of broad proteomic brain changes during aging without highlighting a specific novel pathway, target, or actionable biological mechanism.",
+      "angle": "Mapping global proteomic changes in preclinical models to identify early brain aging markers.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Correlates chewing ability with functional disability or death in older adults without establishing an underlying biophysical or molecular mechanism.",
+      "angle": "Masticatory performance as a practical functional biomarker for cognitive and systemic decline.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "meta-analysis / clinical trial synthesis",
+      "reason": "Standard systematic review evaluating music therapy in schizophrenia-spectrum disorders; lacks direct relevance to fundamental biological aging or geroscience mechanisms.",
+      "angle": "Synthesizing clinical evidence for music therapy as a non-pharmacological adjunct in schizophrenia spectrum care.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology / environmental toxicology",
+      "reason": "Focuses strictly on microplastic and heavy metal accumulation in cucumber seedlings. Out of scope for human aging and healthspan.",
+      "angle": "Imaging microplastic and heavy metal synergistic toxicity in agricultural crops using LA-ICP-MS.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "aquaculture / marine toxicology",
+      "reason": "Examines copper accumulation and osmoregulation in marine medaka (Oryzias melastigma). Irrelevant to human longevity or geroscience.",
+      "angle": "Environmental factors modulating copper toxicity and bioaccumulation in marine teleosts.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "institutional report summary",
+      "reason": "Generic overview release of an NIH research progress report without highlighting a specific groundbreaking discovery or mechanistically novel paper.",
+      "angle": "Key policy and research funding highlights from the latest NIH Alzheimer's progress report.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "recycled narrative review",
+      "reason": "Older paper (2023) covering general circadian and sleep rhythm dysfunction in early Alzheimer's without introducing a new distinct biochemical driver.",
+      "angle": "Early disruption of sleep and circadian pacemakers as a driver of neurodegenerative pathology.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "229ca3d5e3e96c01b87d88ec"
+  ],
+  "held_back": [
+    "6b1126ab337bd0f632a5574d",
+    "c1af39fac5e2bc2cb09ecb6e",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "c4583bde677abcbc81a84c9f",
+    "f89e8a853c8143bbdea1aa59",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
