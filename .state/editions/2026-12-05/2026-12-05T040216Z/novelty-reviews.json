@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "07af459f5aa78a755a0c7ea1": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "specific molecular mechanism and targeted intervention",
+      "reason": "It identifies a precise degenerative protein modification (accumulation of isoDGR via spontaneous NGR deamidation in matrix proteins) as an upstream driver of age-related blood-brain barrier breakdown, backed by PCMT1 knockout models and a neutralizing monoclonal antibody.",
+      "angle": "How neutralizing isoDGR protein modifications in extracellular matrices could prevent age-related blood-brain barrier breakdown.",
+      "mode": "agent"
+    },
+    "d1808309226e8d3d89aa3234": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad narrative review",
+      "reason": "This is a standard broad review summarizing existing concepts on the gut-bone axis and general nutritional interventions (probiotics, prebiotics, Mediterranean diet) without presenting a novel empirical scientific finding.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "6b1126ab337bd0f632a5574d": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "routine clinical retrospective cohort",
+      "reason": "It evaluates a known screening index (GNRI) in post-hip arthroplasty patients, showing routine observational correlations between baseline clinical malnutrition metrics and standard postoperative complications without novel biological mechanism.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic press blurb",
+      "reason": "Extremely vague press note asserting that age influences overall protein changes in the brain without specific mechanistic details, identified molecules, or novel findings in the abstract provided.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty stub",
+      "reason": "Candidate contains no abstract text or descriptive summary to evaluate.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "heterogeneous meta-analysis",
+      "reason": "Evaluates music therapy for schizophrenia spectrum disorders; lacks aging or geroscience focus and presents familiar psychosocial meta-analytic observations without a concrete biological mechanism.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "institutional report stub",
+      "reason": "Generic government progress report headline without specific scientific data or distinct mechanistic findings included.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "headline title stub",
+      "reason": "Bare title stub from 2023 with no summary or detailed mechanistic findings provided.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 22,
+      "decision": "hold",
+      "novelty_type": "headline title stub",
+      "reason": "Bare news title stub regarding sleep duration and aging without abstract details, mechanisms, or contextual data.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "07af459f5aa78a755a0c7ea1"
+  ],
+  "held_back": [
+    "d1808309226e8d3d89aa3234",
+    "6b1126ab337bd0f632a5574d",
+    "c1af39fac5e2bc2cb09ecb6e",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "f89e8a853c8143bbdea1aa59",
+    "39c6dc6485c5ad778cf80f35",
+    "d1f0483bd285ad49a95ee3e5"
+  ],
+  "mode": "agent"
+}
