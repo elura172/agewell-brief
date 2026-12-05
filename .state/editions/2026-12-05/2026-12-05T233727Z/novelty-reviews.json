@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "6b1126ab337bd0f632a5574d": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "Observational Risk Stratification",
+      "reason": "Retrospective cohort study showing that poor nutritional status (GNRI index) correlates with worse post-hip arthroplasty outcomes and higher transfusion rates. Lacks a granular, cellular or molecular mechanism.",
+      "angle": "Why perioperative geriatric nutritional risk indexes predict surgical transfusion needs and functional recovery.",
+      "mode": "agent"
+    },
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "Generic Proteomic Overview",
+      "reason": "Extremely generic summary stating that age influences protein changes in the brain without detailing specific molecular cascades, target proteins, or biophysical pathways.",
+      "angle": "How brain proteome remodeling during aging pre-disposes preclinical models to neurodegenerative pathology.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "Ecotoxicology / Aquaculture",
+      "reason": "Focuses on environmental copper toxicity and osmoregulation in marine fish (Oryzias melastigma). Out of scope for human healthspan, aging, or longevity.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Observational Correlation",
+      "reason": "Abstract is empty, but title indicates an observational cohort study linking masticatory performance to disability/mortality risk without biological mechanism.",
+      "angle": "Evaluating the link between masticatory efficiency and functional decline in cognitive impairment.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "Meta-analysis / Non-pharmacological Intervention",
+      "reason": "Standard systematic review of music therapy for schizophrenia. Lacks novelty in biological aging or basic physiological mechanism.",
+      "angle": "The clinical effect sizes of music-based interventions on psychosocial functioning in schizophrenia.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "Agricultural Bioimaging",
+      "reason": "Investigates microplastics and cadmium co-exposure in cucumber seedlings. Out of scope for human aging or clinical healthspan.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "Institutional Progress Report",
+      "reason": "Generic government progress report headline without specific scientific findings, detailed biochemical data, or mechanistic breakthroughs attached.",
+      "angle": "Highlights from the 2025 NIH Alzheimer's research progress report.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "Review / Descriptive Literature",
+      "reason": "Generic citation entry for circadian dysfunction in early Alzheimer's disease without specific new experimental data or newly elucidated biological mechanism in the provided text.",
+      "angle": "How early-stage Alzheimer's pathology disrupts molecular circadian pacemakers.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Epidemiological Association",
+      "reason": "Bare headline linking sleep duration to accelerated aging. Highly redundant with existing coverage in trend topics and lacks detailed mechanistic explanation in the prompt.",
+      "angle": "The epidemiological relationship between extreme sleep duration and biological age markers.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "6b1126ab337bd0f632a5574d",
+    "c1af39fac5e2bc2cb09ecb6e",
+    "c4583bde677abcbc81a84c9f",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "f89e8a853c8143bbdea1aa59",
+    "39c6dc6485c5ad778cf80f35",
+    "d1f0483bd285ad49a95ee3e5"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}

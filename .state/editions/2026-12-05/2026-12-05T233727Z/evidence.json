@@ -1,0 +1,22 @@
+[
+  {
+    "article_id": "6b1126ab337bd0f632a5574d",
+    "study_type": "Retrospective observational cohort study",
+    "key_claims": [
+      "Older adults classified as having severe nutritional risk (SNF) via the Geriatric Nutritional Risk Index (GNRI) had higher unadjusted rates of postoperative complications, delirium, pneumonia, transfusions, and longer times to initial mobilization compared to those with no nutritional risk (NNF).",
+      "One-year all-cause mortality rates were higher across increasing nutritional risk groups, reaching 36.5% in the severe risk (SNF) group compared to 13.3% in the no nutritional risk (NNF) group.",
+      "After adjusting for age, sex, ASA physical status class, comorbidity burden, and other clinical covariates, severe nutritional risk remained associated with higher odds of one-year mortality, postoperative complications, and delirium compared to no nutritional risk."
+    ],
+    "limitations": [
+      "The single-center retrospective observational design means unmeasured confounding factors cannot be completely ruled out.",
+      "The specific numerical cut-off thresholds used to define the GNRI risk categories (NNF, MNF, and SNF) were not detailed in the analytical records.",
+      "The study reports odds ratios rather than time-to-event hazard ratios for long-term outcomes and relies on single-center electronic medical records."
+    ],
+    "what_not_to_say": [
+      "Do not claim that preoperative nutritional supplementation or specific diet interventions cause a direct reduction in post-arthroplasty mortality or complications, as this observational study did not evaluate nutritional treatments.",
+      "Do not assert definitive direct causal links between GNRI scores and specific surgical outcomes, given the retrospective non-randomized study design.",
+      "Surrogate clock scores do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "high"
+  }
+]
