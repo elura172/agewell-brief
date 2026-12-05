@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "6b1126ab337bd0f632a5574d": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "clinical observational correlation",
+      "reason": "Evaluates a clinical screening tool (GNRI) and post-op outcomes. Lacks specific cellular or biophysical mechanism.",
+      "angle": "Evaluating GNRI score predictive validity in post-hip arthroplasty geriatric care.",
+      "mode": "agent"
+    },
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic press summary",
+      "reason": "Vague summary of broad proteomic changes in aging preclinical models without a clear specific pathway or concrete finding named.",
+      "angle": "General overview of proteomic brain changes during preclinical aging.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology/aquaculture study",
+      "reason": "Ecotoxicology study in medaka fish (Oryzias melastigma). Out of scope for human healthspan and longevity.",
+      "angle": "Interactive effects of salinity and organic carbon on heavy metal accumulation in fish.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Empty summary provided, and masticatory performance correlation with mortality is observational epidemiological data without explicit cellular mechanisms.",
+      "angle": "Association between masticatory function and functional decline in older adults.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "meta-analysis/systematic review",
+      "reason": "Heterogeneous review of music therapy on psychiatric outcomes; lacks novelty and biochemical mechanism.",
+      "angle": "Meta-analysis of non-pharmacological music interventions in schizophrenia spectrum disorders.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "plant biology/botanical toxicology",
+      "reason": "Agricultural toxicology study focusing on cucumber seedlings. Retain zero applicability to human aging.",
+      "angle": "LA-ICP-MS imaging of microplastic and cadmium co-exposure in plant tissues.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "broad institutional report",
+      "reason": "Generic high-level government progress report summary without specific mechanistic focus or concrete single scientific break.",
+      "angle": "NIH 2025 progress report summary on Alzheimer's research funding and updates.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "recycled topic/well-known association",
+      "reason": "Title-only entry from 2023 on early circadian dysfunction in Alzheimer's. Heavily covered area without new actionable data provided in text.",
+      "angle": "Circadian rhythm breakdown as an early marker in Alzheimer's progression.",
+      "mode": "agent"
+    },
+    "014d2cbe179c1f8f4ddda423": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "frontier neurotechnology / electrophysiology",
+      "reason": "Examines non-invasive accelerated personalized theta-burst stimulation (tBS) to modulate hippocampal networks and enhance memory performance in older adults.",
+      "angle": "How targeted personalized theta-burst stimulation re-tunes aging hippocampal circuitry to restore memory acquisition.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "014d2cbe179c1f8f4ddda423"
+  ],
+  "held_back": [
+    "6b1126ab337bd0f632a5574d",
+    "c1af39fac5e2bc2cb09ecb6e",
+    "c4583bde677abcbc81a84c9f",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "f89e8a853c8143bbdea1aa59",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
