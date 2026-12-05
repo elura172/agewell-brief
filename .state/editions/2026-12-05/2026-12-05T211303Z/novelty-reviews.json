@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "6b1126ab337bd0f632a5574d": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "Observational Clinical Metric Correlation",
+      "reason": "This is a single-center retrospective observational study showing that a clinical risk index (GNRI) correlates with post-op hip fracture outcomes. While clinically useful, it lacks a specific novel biophysical or molecular mechanism.",
+      "angle": "How baseline nutritional risk metrics predict recovery trajectories following major orthopedic surgery in older adults.",
+      "mode": "agent"
+    },
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "Broad Proteomic Mapping",
+      "reason": "The summary provides only a high-level, generic statement that age influences overall protein changes in preclinical brain models without detailing a specific cellular mechanism, novel pathway, or distinct protein target.",
+      "angle": "Mapping global proteomic shifts in aging preclinical brain models.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "Ecotoxicology / Aquatic Organism",
+      "reason": "This study focuses on marine ecotoxicology in medaka fish (Oryzias melastigma) exposed to copper, DOC, and salinity. It falls under environmental/aquatic science with no direct healthspan or aging relevance for human readers.",
+      "angle": "Salinity and organic carbon interactions on heavy metal bioaccumulation in marine teleosts.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Observational Association",
+      "reason": "The candidate has no text summary, and the title points to a routine observational correlation between masticatory performance and disability/mortality risks without a granular biological mechanism.",
+      "angle": "Investigating chewing efficiency as a functional marker for decline in dementia.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "Meta-analysis / Non-pharmacological Intervention",
+      "reason": "A systematic review of music therapy in schizophrenia-spectrum disorders. It presents heterogeneous behavioral and psychosocial outcomes without exploring direct biological pathways or healthspan/longevity mechanisms.",
+      "angle": "Evaluating music-based interventions as non-pharmacological adjuncts in psychiatric care.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "Plant Ecotoxicology",
+      "reason": "This study evaluates microplastic and heavy metal co-exposure toxicity in cucumber seedlings using LA-ICP-MS imaging. It is a plant agricultural/environmental study with no human aging or healthspan translation.",
+      "angle": "Visualizing microplastic and heavy metal bioaccumulation pathways in crop plants.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "High-Level Institutional Progress Report",
+      "reason": "This is a generic government progress report announcement title with empty summary text, lacking detailed scientific findings or specific mechanistic breakthroughs.",
+      "angle": "Key institutional policy highlights from the 2025 NIH dementia research updates.",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "Generic News Headline",
+      "reason": "The candidate text contains only a repeated title linking sleep duration to accelerated aging. Without detailed mechanistic data or novel biological findings in the text, it represents a generic lifestyle reporting topic.",
+      "angle": "How extremes in sleep duration mirror biological aging clocks.",
+      "mode": "agent"
+    },
+    "fedd692887b36c0193630b3d": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "Biophysical / Circuit Neurobiology Mechanism",
+      "reason": "Provides a compelling biophysical finding applying neuroimaging techniques to Drosophila whole-brain calcium networks. It uncovers that neurons with unsegregated pre- and post-synaptic sites disproportionately drive functional connectivity, mirroring structural-functional dynamics across species.",
+      "angle": "How unsegregated synaptic hubs override classical circuit wiring to drive functional brain connectivity.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "fedd692887b36c0193630b3d"
+  ],
+  "held_back": [
+    "6b1126ab337bd0f632a5574d",
+    "c1af39fac5e2bc2cb09ecb6e",
+    "c4583bde677abcbc81a84c9f",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "f89e8a853c8143bbdea1aa59",
+    "d1f0483bd285ad49a95ee3e5"
+  ],
+  "mode": "agent"
+}
