@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory. Delivering targeted magnetic pulses across multiple daily sessions deepens neural coupling and delivers durable memory gains in healthy aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://link.springer.com/article/10.1007/s11357-026-02690-1",
-  "trend": null,
+  "trend": {
+    "rank": 2,
+    "reader_visits": 13
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
