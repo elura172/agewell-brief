@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Plant Carbohydrates Rebuild Gut Ecosystems to Shield hippocampal Neurons From Oxidative Decay. A rodent study demonstrates how complex sugars from a medicinal root suppress neuroinflammation and restore hippocampal lipid membranes by restructuring intestinal bacteria. The mammalian central nervous system operates on a metabolic tightrope. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1959011",
-  "trend": null,
+  "trend": {
+    "rank": 2,
+    "reader_visits": 12
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
