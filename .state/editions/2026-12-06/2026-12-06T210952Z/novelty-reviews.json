@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquatic toxicology",
+      "reason": "This is an ecotoxicology and aquaculture-adjacent study examining copper accumulation and salinity in marine fish (Oryzias melastigma). It lacks any relevance to human aging or longevity.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational gerontology",
+      "reason": "The summary is missing, but the title points to an observational cohort study examining masticatory performance and functional disability. Observational cohort studies without deep mechanistic data are scored down.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "clinical review",
+      "reason": "Systematic review and meta-analysis on music therapy for schizophrenia-spectrum disorders. While clinically useful, it evaluates behavioral interventions rather than novel biological or physiological longevity mechanisms.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "institutional report",
+      "reason": "A high-level institutional progress report from the NIH/NIA. Too broad and administrative to offer a specific, novel scientific mechanism.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "4e187e3998b28429de3ac4fe": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "clinical stroke study",
+      "reason": "A retrospective clinical cohort study examining immunonutritional indices (PNI, HALP) in acute ischemic stroke patients receiving thrombolysis. It is clinically informative but lacks a fundamental biophysical discovery or cellular aging mechanism.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical toxicology",
+      "reason": "Study investigates the synergistic toxic effects of microplastics and cadmium on cucumber seedlings using LA-ICP-MS imaging. Completely outside the scope of human aging and biogerontology.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "682f41258d642ed14135e71e": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "occupational epidemiology",
+      "reason": "Differentiates recreational exercise from physically demanding occupational work regarding dementia risk. While interesting context, it remains epidemiological and lacks a detailed cellular pathway.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "d1f0483bd285ad49a95ee3e5": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "epidemiological correlation",
+      "reason": "Links sleep duration to biological aging clocks, which is a growing epidemiological field, but lacks a deep dive into the precise molecular cascades linking sleep duration to epigenetic or molecular clocks.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "7885530a286246ee9456058d": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "clinical neurology",
+      "reason": "Associates circadian rhythm changes with higher dementia risk. Useful clinical warning, but lacks a novel cellular or biophysical mechanism connecting circadian disruption to neurodegeneration.",
+      "angle": "None",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "c4583bde677abcbc81a84c9f",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "f89e8a853c8143bbdea1aa59",
+    "4e187e3998b28429de3ac4fe",
+    "9404da098bb029ddba1c98c8",
+    "682f41258d642ed14135e71e",
+    "d1f0483bd285ad49a95ee3e5",
+    "7885530a286246ee9456058d"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
