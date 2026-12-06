@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "preclinical model mechanism",
+      "reason": "It investigates age-linked protein changes in the brain in a preclinical model, but the summary remains vague and generic without specifying the specific proteins, cellular pathways, or biophysical mechanisms identified.",
+      "angle": "How age-driven proteomic shifts in preclinical brain models expose specific novel therapeutic targets for Alzheimer's.",
+      "mode": "agent"
+    },
+    "c4583bde677abcbc81a84c9f": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology aquaculture",
+      "reason": "Exclusively an environmental toxicity and ecotoxicology study on fish (Oryzias melastigma) measuring copper, salinity, and microplastics without direct relevance to human aging or adult healthspan.",
+      "angle": "N/A - Off-topic aquaculture/environmental toxicology.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural botanical science",
+      "reason": "Focuses on microplastics and cadmium toxicity in cucumber seedlings. Irrelevant to human longevity, aging biology, or adult health.",
+      "angle": "N/A - Off-topic plant agriculture research.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "meta-analysis review",
+      "reason": "A broad systematic review and meta-analysis on music therapy for schizophrenia spectrum disorders. Lacks concrete cellular/biophysical mechanisms and is not tailored to biological aging or healthspan.",
+      "angle": "Measuring the tangible neuro-psychosocial impact of non-pharmacological interventions in severe psychiatric care.",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "institutional report summary",
+      "reason": "A high-level annual progress report from the NIA without specific single findings, mechanistic breakthroughs, or actionable clinical data.",
+      "angle": "Key milestones and funding shifts in the 2025 NIH Alzheimer's research landscape.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Empty summary provided, and the headline describes an observational association between masticatory performance and disability/mortality without underlying biological mechanism.",
+      "angle": "How objective masticatory mechanics reflect neurological and functional decline in older adults.",
+      "mode": "agent"
+    },
+    "4e187e3998b28429de3ac4fe": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "clinical biomarker validation",
+      "reason": "Provides concrete 24-hour post-stroke outcome data evaluating specific systemic immunonutritional biomarkers (PNI, HALP) to predict immediate neurological recovery following thrombolysis.",
+      "angle": "How baseline immunonutritional scores predict early neurological recovery within 24 hours of stroke thrombolysis.",
+      "mode": "agent"
+    },
+    "b291769726a3d788d11dcf4d": {
+      "score": 58,
+      "decision": "commission",
+      "novelty_type": "diagnostic workflow innovation",
+      "reason": "Explores combining digital cognitive screening with plasma biomarkers in a sequential protocol for non-invasive early Alzheimer's detection.",
+      "angle": "Combining digital cognitive tests with blood plasma biomarkers for scalable, early Alzheimer's screening.",
+      "mode": "agent"
+    },
+    "e3965b7d982937d70c900ee5": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Extremely brief headline-only item linking circadian disruptions to frailty risk. We recently covered sleep/circadian mechanics, making this redundant without new biological mechanisms.",
+      "angle": "The physiological link between circadian rhythm breakdown and physical frailty in older adults.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "4e187e3998b28429de3ac4fe",
+    "b291769726a3d788d11dcf4d"
+  ],
+  "held_back": [
+    "c1af39fac5e2bc2cb09ecb6e",
+    "c4583bde677abcbc81a84c9f",
+    "9404da098bb029ddba1c98c8",
+    "985d724ae838aa7ddccac75f",
+    "f89e8a853c8143bbdea1aa59",
+    "8dfea6330bdc6300c7e2f9a4",
+    "e3965b7d982937d70c900ee5"
+  ],
+  "mode": "agent"
+}
