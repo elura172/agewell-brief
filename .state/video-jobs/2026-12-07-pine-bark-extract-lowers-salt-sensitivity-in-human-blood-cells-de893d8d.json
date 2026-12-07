@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1993482",
-  "trend": null,
+  "trend": {
+    "rank": 3,
+    "reader_visits": 10
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#D98A2B",
   "stroke_color": "#181A1B",
