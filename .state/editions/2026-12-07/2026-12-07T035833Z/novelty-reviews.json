@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "023b0454170cec38cbc6d76b": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational prediction",
+      "reason": "Relies on predictive functional profiling of gut microbiome samples in an elderly cohort without demonstrating a direct physiological mechanism linking specific metabolites to clinical Alzheimer's stages.",
+      "angle": "What gut metabolite predictions reveal about cognitive health in longevity hotspots",
+      "mode": "agent"
+    },
+    "c86e54666a7bd0ceb5dac455": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "botanical mechanism",
+      "reason": "Identifies a specific acidic heteropolysaccharide (FSCP) from Schisandra chinensis that suppresses aging-associated genes (p53, p21, p16) and restores mitochondrial membrane potential in D-galactose senescence models.",
+      "angle": "How an active plant polysaccharide restores mitochondrial function and halts cellular senescence",
+      "mode": "agent"
+    },
+    "c1af39fac5e2bc2cb09ecb6e": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "general preclinical observation",
+      "reason": "Broad finding that age influences overall protein changes in the brain without isolating a novel actionable pathway or target.",
+      "angle": "Mapping the proteomic shifts that drive age-related brain vulnerability",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "epidemiological correlation",
+      "reason": "Observational cohort study correlating masticatory performance with functional disability or death; lacks a cellular or physiological mechanism.",
+      "angle": "Can chewing efficiency predict long-term functional independence in older adults?",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "clinical review",
+      "reason": "Systematic review and meta-analysis of music therapy in psychiatric populations; general psychosocial intervention without aging-specific biological mechanisms.",
+      "angle": "Evaluating the therapeutic reach of music-based interventions for cognitive and affective symptoms",
+      "mode": "agent"
+    },
+    "f89e8a853c8143bbdea1aa59": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "institutional report",
+      "reason": "Broad administrative progress report from the NIH without a specific novel scientific finding or mechanism.",
+      "angle": "Inside the NIH's latest roadmap for Alzheimer's and related dementias research",
+      "mode": "agent"
+    },
+    "de893d8da551ae0a6dafd473": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "vascular biophysics",
+      "reason": "Demonstrates that a standardized pine bark extract (Pycnogenol) alters erythrocyte salt sensitivity and reduces heparan sulfate components, pointing to direct endothelial glycocalyx modulation.",
+      "angle": "Targeting the endothelial glycocalyx: how pine bark extract buffers salt sensitivity in aging blood vessels",
+      "mode": "agent"
+    },
+    "7885530a286246ee9456058d": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "observational link",
+      "reason": "Highlights the link between circadian rhythm changes and dementia risk, but echoes existing epidemiological findings without detailing a new molecular pathway.",
+      "angle": "How circadian disruptions act as an early warning sign for cognitive decline",
+      "mode": "agent"
+    },
+    "4beb7db4553c66734f4a54c9": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "observational link",
+      "reason": "Recaps the association between circadian rhythm disruption and higher dementia risk without introducing a distinct physiological mechanism.",
+      "angle": "Unraveling the connection between circadian dysregulation and dementia vulnerability",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "c86e54666a7bd0ceb5dac455",
+    "de893d8da551ae0a6dafd473"
+  ],
+  "held_back": [
+    "023b0454170cec38cbc6d76b",
+    "c1af39fac5e2bc2cb09ecb6e",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "f89e8a853c8143bbdea1aa59",
+    "7885530a286246ee9456058d",
+    "4beb7db4553c66734f4a54c9"
+  ],
+  "mode": "agent"
+}
