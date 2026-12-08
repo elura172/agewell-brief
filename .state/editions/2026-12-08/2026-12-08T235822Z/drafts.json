@@ -1,0 +1,32 @@
+[
+  {
+    "article_id": "85af23c3870b087aed9e608f",
+    "content_type": "signal",
+    "headline": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice",
+    "dek": "Daily dosing with *Clostridium cochlearium* remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice.",
+    "bullets": [
+      "Oral CC2316 supplementation prevented excessive weight gain and fat accumulation in high-fat diet-fed mice.",
+      "Treatment increased microbial diversity and enriched key short-chain fatty acid-producing bacterial families in the gut.",
+      "In silico metagenomic analysis revealed expanded enzymatic pathways for synthesizing beneficial butyrate and propionate metabolites."
+    ],
+    "caveat": "This study evaluated male C57BL/6 mice over 16 weeks, so the observed metabolic effects cannot be generalized to human clinical applications.",
+    "sections": [],
+    "paragraphs": [
+      "To trace how specific gut microbes shield cells against metabolic decay, researchers fed male mice a high-fat diet alongside daily oral doses of *Clostridium cochlearium* CC2316 for 16 weeks. The bacterial therapy curtailed body weight gain and fat deposition while keeping cellular glucose uptake and insulin signaling intact. Ribosomal RNA sequencing showed that CC2316 restored species richness in the gut lumen and shifted the balance between major phyla, dropping the Firmicutes-to-Bacteroidetes ratio from 4.91 to 3.54. Computer modeling of functional gene networks revealed a surge in catalytic machinery, specifically boosting enzymes such as acetate CoA-transferase and butyrate kinase. These molecular assembly lines drive the final synthesis of butyrate and propionate, small fatty acid molecules that dock onto host cell receptors to tune bioenergetic balance.",
+      "These findings highlight the potential of anaerobic commensals as targeted living therapeutics, yet critical boundaries remain. The metabolic network maps relied on predictive bioinformatic algorithms rather than direct shotgun DNA sequencing of the whole community, and gas chromatography recorded fatty acid pools inside the intestinal tube rather than their direct docking at tissue receptors. Furthermore, because the trial was limited to male C57BL/6 mice housed in sterile laboratory cages, these cellular responses cannot be assumed to occur in human metabolic disease."
+    ],
+    "autoresearch_antecedents": [
+      {
+        "scientist": "Douglas C. Wallace",
+        "year": "2005",
+        "discovery": "Demonstrated that metabolic flexibility and obesity resistance rely on mitochondrial oxidative capacity, providing the bioenergetic framework that explains how microbial short-chain fatty acids rescue cellular energy balance in diet-induced metabolic disease."
+      },
+      {
+        "scientist": "Jeffrey I. Gordon",
+        "year": "2004",
+        "discovery": "Established that the gut microbiota is an active environmental regulator of host energy harvest and adiposity, directly anticipating the targeted use of specific bacterial strains like Clostridium cochlearium to reverse high-fat diet phenotypes."
+      }
+    ],
+    "evidence_position": "emerging"
+  }
+]

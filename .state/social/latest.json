@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-08T08:24:50.875995+00:00",
+  "generated_at": "2026-12-08T23:59:20.391684+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886",
-      "url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
-      "category": "brain health",
+      "article": "2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3",
+      "url": "https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/",
+      "category": "gut health",
       "trend": null,
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
+      "source_url": "https://www.mdpi.com/2072-6643/18/24/4128",
       "content_record": {
-        "article_id": "2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886",
-        "article_url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
-        "title": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
-        "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
-        "editorial_body": "A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. The stratum radiatum of the hippocampal CA1 region contains few glycinergic nerve fibers, yet intense synaptic activity causes rapid surges in extracellular glycine. Combining multiphoton optical imaging with electrophysiological recordings in mouse tissue, researchers uncovered how astrocytes produce this chemical signal. When neurons fire rapidly, their released glutamate floods into neighboring astrocytes via sodium-dependent uptake transporters. This influx depolarizes the astrocytic membrane and alters intracellular ion gradients, forcing glycine transporter 1 (GlyT1) to run in reverse. Instead of vacuuming glycine out of the extracellular space, astrocytic GlyT1 pumps glycine into the synaptic cleft. Deleting GlyT1 specifically within astrocytes blocked this activity-dependent glycine surge and disrupted normal long-term potentiation, a cellular benchmark for memory formation. This alteration was mediated through inhibitory glycine receptors (GlyRs). These findings redefine astrocytes as active drivers of cognitive computation rather than passive metabolic supporters. When researchers deleted astrocytic GlyT1, mice exhibited impaired object-location memory alongside exaggerated synaptic potentiation that disappeared under GlyR blockade. This demonstrates that dynamic astrocytic glycine release acts as a precise brake, stabilizing neural circuitry during rapid learning. However, these insights originate from genetically manipulated mouse models and isolated brain slices. Future work must determine whether human astrocytes employ an identical reverse-transport mechanism, how aging alters astrocytic membrane ion gradients, and whether targeting astrocytic GlyT1 can safely restore cognitive flexibility without disturbing broad inhibitory signaling across the brain. Astrocytes reverse GlyT1 transport direction during heavy neuronal activity, pumping glycine directly into the extracellular synaptic space. Astrocyte-specific GlyT1 deletion in mice alters synaptic long-term potentiation by preventing normal inhibitory glycine receptor activation. Mice lacking astrocytic GlyT1 display impaired spatial memory performance during standard object-location behavior tests. Reported from Activity-dependent glycine release from astrocytes controls hippocampal synaptic plasticity and spatial memory (bioRxiv neuroscience, genetics, physiology)."
+        "article_id": "2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3",
+        "article_url": "https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/",
+        "title": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice",
+        "category": "gut health",
+        "source_url": "https://www.mdpi.com/2072-6643/18/24/4128",
+        "editorial_body": "Daily dosing with Clostridium cochlearium remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice. To trace how specific gut microbes shield cells against metabolic decay, researchers fed male mice a high-fat diet alongside daily oral doses of Clostridium cochlearium CC2316 for 16 weeks. The bacterial therapy curtailed body weight gain and fat deposition while keeping cellular glucose uptake and insulin signaling intact. Ribosomal RNA sequencing showed that CC2316 restored species richness in the gut lumen and shifted the balance between major phyla, dropping the Firmicutes-to-Bacteroidetes ratio from 4.91 to 3.54. Computer modeling of functional gene networks revealed a surge in catalytic machinery, specifically boosting enzymes such as acetate CoA-transferase and butyrate kinase. These molecular assembly lines drive the final synthesis of butyrate and propionate, small fatty acid molecules that dock onto host cell receptors to tune bioenergetic balance. These findings highlight the potential of anaerobic commensals as targeted living therapeutics, yet critical boundaries remain. The metabolic network maps relied on predictive bioinformatic algorithms rather than direct shotgun DNA sequencing of the whole community, and gas chromatography recorded fatty acid pools inside the intestinal tube rather than their direct docking at tissue receptors. Furthermore, because the trial was limited to male C57BL/6 mice housed in sterile laboratory cages, these cellular responses cannot be assumed to occur in human metabolic disease. Oral CC2316 supplementation prevented excessive weight gain and fat accumulation in high-fat diet-fed mice. Treatment increased microbial diversity and enriched key short-chain fatty acid-producing bacterial families in the gut. In silico metagenomic analysis revealed expanded enzymatic pathways for synthesizing beneficial butyrate and propionate metabolites. Reported from Nutrients, Vol. 18, Pages 4128: Gut Microbiota Modulation and SCFA Fermentation Pathways Potentially Involve Anti-Obesity Effects of Clostridium cochlearium CC2316 in Diet-Induced Obese Mice (MDPI Nutrients (Polyphenols & Clinical Nutrition))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
-        "article_url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
+        "subject": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice",
+        "article_url": "https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
+        "script": "From Agewell Brief: Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice. Daily dosing with Clostridium cochlearium remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.mdpi.com/2072-6643/18/24/4128",
         "trend": null,
         "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
+        "highlight_color": "#6E9B77",
         "stroke_color": "#181A1B",
         "stroke_width": 2,
         "font_size": 46,
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity\n\nA study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/"
+        "title": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice\n\nDaily dosing with *Clostridium cochlearium* remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/"
       },
       "tiktok": {
-        "hook": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
-        "script": "From Agewell Brief: Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
+        "hook": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice",
+        "script": "From Agewell Brief: Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice. Daily dosing with Clostridium cochlearium remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
-        "description": "From Agewell Brief: Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice",
+        "description": "From Agewell Brief: Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice. Daily dosing with Clostridium cochlearium remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }

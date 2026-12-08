@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "meta_analysis_standard_intervention",
+      "reason": "Meta-analysis evaluating creatine plus resistance training in older adults. While it addresses functional translation (sit-to-stand), creatine combined with weight training for sarcopenia is well-trodden territory without a novel molecular or biophysical mechanism revealed.",
+      "angle": "Evaluating functional vs strength translation of creatine in sarcopenia",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Observational reporting connecting low physical activity, poor sleep, and circadian disruption to double dementia risk. Highly familiar broad correlation lacking novel biochemical or physiological pathways.",
+      "angle": "Dual impact of movement and circadian disruption on cognitive decline risk",
+      "mode": "agent"
+    },
+    "c6fbaa2c444b6dbd799bc155": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "missing_abstract",
+      "reason": "Title-only listing from Nature Aging without abstract details to verify specific protein targets or molecular mechanisms.",
+      "angle": "Proteomic markers associated with cognitive resilience in Alzheimer's disease",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_biology",
+      "reason": "Agricultural/botanical toxicity study investigating microplastics and cadmium in cucumber seedlings. Out of scope for human healthspan and aging.",
+      "angle": "Tissue-specific co-accumulation of microplastics and heavy metals in crop plants",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "aquaculture_ecotoxicology",
+      "reason": "Ecotoxicology study on microplastic aging and antibiotic bioaccumulation in marine medaka (fish). Irrelevant to human aging biology.",
+      "angle": "Impact of aged polyethylene microplastics on antibiotic bioaccumulation in marine fish",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "missing_abstract",
+      "reason": "Title-only entry examining masticatory performance and disability/mortality risk. Lacks concrete mechanism and abstract details.",
+      "angle": "Masticatory function as a functional predictor in older adults with dementia",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "standard_meta_analysis",
+      "reason": "Meta-analysis on music therapy for schizophrenia-spectrum disorders. Standard clinical therapy review without biological aging mechanisms.",
+      "angle": "Clinical efficacy of music-based interventions across symptom domains in schizophrenia",
+      "mode": "agent"
+    },
+    "88d9f68ba100d2d9ee6ad532": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "unexpected_longevity_effect",
+      "reason": "Investigates long-term dietary administration of fenbendazole (an anthelmintic compound) extending late-life survival in C57BL/6 mice, alongside exploratory histological profiling of RAGE, NRF2, and LC3B tissue markers.",
+      "angle": "How long-term fenbendazole exposure alters late-life murine survival and redox signaling markers",
+      "mode": "agent"
+    },
+    "85af23c3870b087aed9e608f": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "specific_microbial_mechanism",
+      "reason": "Identifies a specific gut commensal strain (Clostridium cochlearium CC2316) that attenuates diet-induced obesity by shifting the Firmicutes-to-Bacteroidetes ratio and enhancing short-chain fatty acid (butyrate) fermentation pathways.",
+      "angle": "Clostridium cochlearium CC2316 as a targeted SCFA-producing commensal against diet-induced metabolic dysfunction",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "88d9f68ba100d2d9ee6ad532",
+    "85af23c3870b087aed9e608f"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "c6fbaa2c444b6dbd799bc155",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f"
+  ],
+  "mode": "agent"
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "85af23c3870b087aed9e608f",
+    "study_type": "Animal study (in vivo mouse model)",
+    "key_claims": [
+      "Supplementation with Clostridium cochlearium CC2316 significantly attenuated body weight gain and fat mass accumulation in mice fed a high-fat diet for 16 weeks.",
+      "CC2316 supplementation improved glucose tolerance and insulin sensitivity in the diet-induced obese mice.",
+      "Treatment altered gut microbial structure by increasing alpha-diversity, modifying beta-diversity, and lowering the Firmicutes-to-Bacteroidetes ratio.",
+      "Sequencing and metagenomic functional predictions indicated enrichment of SCFA-producing bacterial families and an expanded genomic capacity for butyrate biosynthesis."
+    ],
+    "limitations": [
+      "The study was conducted exclusively on male C57BL/6 mice, so findings cannot be directly generalized to humans.",
+      "Metagenomic functional profiling relied on in silico PICRUSt2 predictions rather than direct shotgun metagenomic sequencing.",
+      "The findings do not evaluate surrogate DNA methylation clock scores or measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "what_not_to_say": [
+      "Do not claim that Clostridium cochlearium CC2316 is a proven weight-loss or diabetes treatment for humans.",
+      "Do not state that CC2316 improves joint health, tissue-specific botanical responses, anti-inflammatory markers, or mucosal barrier functions not directly evaluated.",
+      "Do not cite DNA methylation clocks or claim anti-aging and longevity benefits based on surrogate biological age markers."
+    ],
+    "confidence": "high"
+  }
+]

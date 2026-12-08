@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "85af23c3870b087aed9e608f",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "2cd8729bdce3f913",
+        "source": "Dr. Robert O. Becker (1985) — The Body Electric: Electromagnetism and the Foundation of Life",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 24
+      },
+      {
+        "source_id": "c282f56688b23539",
+        "source": "Dr. Vlail Kaznacheev (1976) — The Cytopathic Mirror Effect & Optical Intercellular Transfer",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 22
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]
