@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "incremental clinical synthesis",
+      "reason": "Creatine plus resistance training is a heavily researched combination; synthesizing sit-to-stand metrics across 8 RCTs offers incremental clinical precision but lacks a fresh biological mechanism or surprising physical finding.",
+      "angle": "Why muscle strength gains from creatine fail to consistently translate into functional mobility improvements like sit-to-stand speed.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Correlating low activity and poor sleep with doubled dementia risk is broad, routine epidemiology lacking specific underlying pathway analysis or novel mechanistic discovery.",
+      "angle": "How actigraphy tracking of combined physical inactivity and sleep fragmentation predicts dementia progression.",
+      "mode": "agent"
+    },
+    "257acf8799a2c4234c676801": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "biophysical mechanism",
+      "reason": "Differentiates pre-consumption food fermentation peptides/postbiotics from post-consumption gut microbial metabolites, detailing specific direct neuroprotective pathways targeting mitochondrial dysfunction and neuroinflammation.",
+      "angle": "Beyond the gut microbiome: How food fermentation peptides cross metabolic barriers to directly protect neuronal mitochondria.",
+      "mode": "agent"
+    },
+    "2ad4c5590cf429cc2e12be87": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "demographic literature review",
+      "reason": "Focuses on food allergies and maternal hemostasis in pregnancy without relevance to aging, healthspan, or gerontology.",
+      "angle": "Evaluating maternal coagulation risk factors in immune-mediated food allergies.",
+      "mode": "agent"
+    },
+    "4634373cebfe51960a55637c": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "frontier technology / biological investigation",
+      "reason": "Presents rigorous empirical tracking of dietary microRNA bio-availability from cooked mammalian muscle tissue through gastrointestinal digestion to systemic organ absorption in vivo.",
+      "angle": "Do dietary microRNAs survive cooking and digestion? In vivo tracking reveals the real bio-availability of beef-derived miRNAs.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Correlating chewing ability (masticatory performance) with mortality or functional disability in older adults is a well-established association without a distinct new biological mechanism provided in the text.",
+      "angle": "Masticatory performance as an indicator of physiological reserve and systemic decline in older adults.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural / botanical toxicity",
+      "reason": "Examines microplastic and heavy metal co-exposure in cucumber seedlings, falling directly into the agricultural/botanical exclusion zone with no human aging relevance.",
+      "angle": "LA-ICP-MS imaging reveals synergistic uptake of microplastics and cadmium in plant tissues.",
+      "mode": "agent"
+    },
+    "155dfdd6a7d45116d18c28dc": {
+      "score": 75,
+      "decision": "commission",
+      "novelty_type": "biomarker trajectory / molecular signature",
+      "reason": "Utilizes longitudinal multi-fluid proteomics (CSF and plasma) to pinpoint molecular signatures specifically tied to cognitive resilience trajectories in Alzheimer's pathology.",
+      "angle": "Proteomic maps of cognitive resilience: Identifying fluid biomarkers that protect memory despite Alzheimer's pathology.",
+      "mode": "agent"
+    },
+    "7885530a286246ee9456058d": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Re-announcement of the established link between circadian rhythm alterations and dementia risk; lacks actionable biological detail or fresh therapeutic angles.",
+      "angle": "Circadian rhythm disruptions as early clinical markers for neurodegenerative disease.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "257acf8799a2c4234c676801",
+    "4634373cebfe51960a55637c",
+    "155dfdd6a7d45116d18c28dc"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "2ad4c5590cf429cc2e12be87",
+    "8dfea6330bdc6300c7e2f9a4",
+    "9404da098bb029ddba1c98c8",
+    "7885530a286246ee9456058d"
+  ],
+  "mode": "agent"
+}
