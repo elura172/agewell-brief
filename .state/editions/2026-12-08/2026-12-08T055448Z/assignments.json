@@ -1,0 +1,16 @@
+{
+  "edition_angle": "Exploring the biophysical convergence of biological aging clocks, circadian disruption, and cellular rhythmicity.",
+  "assignments": [
+    {
+      "article_id": "155dfdd6a7d45116d18c28dc",
+      "role": "lead",
+      "angle": "Investigating cerebrospinal fluid and plasma proteomics to uncover molecular signatures driving memory resilience trajectories in Alzheimer’s disease.",
+      "confidence": 0.95,
+      "reason": "Directly sourced from Nature Aging with primary molecular and proteomic data, fitting our physiological and biophysical mechanism criteria."
+    }
+  ],
+  "held_back": [
+    "Articles relying purely on observational epidemiology regarding sleep duration without testing cellular mechanisms."
+  ],
+  "mode": "agent"
+}

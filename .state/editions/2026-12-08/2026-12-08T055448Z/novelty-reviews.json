@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "clinical trial meta-analysis",
+      "reason": "Evaluates a well-known supplement (creatine) combined with resistance training on physical function in older adults. While clinically useful, it lacks a striking novel mechanistic leap or unexpected biophysical discovery.",
+      "angle": "Beyond muscle mass: exactly how creatine supplementation alters lower-limb physical function thresholds in older adults.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Rehashes broad observational links between poor sleep, reduced mobility, and elevated dementia risk without drilling down into a novel subcellular or physiological pathway.",
+      "angle": "Circadian coupling breakdown as an early diagnostic indicator for neurodegenerative vulnerability.",
+      "mode": "agent"
+    },
+    "2ad4c5590cf429cc2e12be87": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "maternal hemostasis review",
+      "reason": "Focuses on maternal hemostasis and pregnancy-related thrombosis-bleeding balance, which falls outside core human aging and healthspan mechanisms.",
+      "angle": "Navigating allergic and food-related disorders in obstetric risk assessment.",
+      "mode": "agent"
+    },
+    "4634373cebfe51960a55637c": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "animal model dietary miRNA",
+      "reason": "An animal model study investigating the uptake of beef-derived microRNAs and gut microbiome responses. Falls short of direct mammalian lifespan or aging translation.",
+      "angle": "Cross-species gene regulation: Do dietary bovine microRNAs survive digestion to impact host physiology?",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "epidemiological cohort study",
+      "reason": "Abstract is empty, but the title points to an observational cohort study linking masticatory performance to functional disability and death in older adults. Purely observational epidemiology without a detailed cellular mechanism.",
+      "angle": "Masticatory mechanics as a silent sentinel for functional decline in aging.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "psychosocial meta-analysis",
+      "reason": "Systematic review of music therapy on schizophrenia-spectrum disorders. Highly clinical and psychological, but lacks a molecular or physiological aging mechanism.",
+      "angle": "Nonverbal neural entrainment: how music-based interventions alter symptom domains in psychiatric cohorts.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "environmental toxicology",
+      "reason": "Examines microplastics and cadmium co-exposure in cucumber seedlings. Purely agricultural and environmental toxicology with zero relevance to human aging.",
+      "angle": "LA-ICP-MS imaging reveals microplastic-metal synergies in plant vascular tissues.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "review reprint",
+      "reason": "Older reference regarding circadian and sleep rhythm dysfunction in early Alzheimer's disease. Highly overlapping with broader established literature.",
+      "angle": "Mapping the timing of circadian collapse in early-stage neurodegeneration.",
+      "mode": "agent"
+    },
+    "155dfdd6a7d45116d18c28dc": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "proteomic profiling",
+      "reason": "Examines CSF and plasma proteomics for memory resilience trajectories in Alzheimer's disease. Promising clinical proteomics, but lacks a fully isolated, actionable molecular or biophysical mechanism in this brief snippet.",
+      "angle": "Beyond pathology: plasma proteomic signatures that define true cognitive resilience in aging brains.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "2ad4c5590cf429cc2e12be87",
+    "4634373cebfe51960a55637c",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "155dfdd6a7d45116d18c28dc"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
