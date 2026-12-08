@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08T05:57:06.505473+00:00",
+  "generated_at": "2026-12-08T08:24:50.875995+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6",
-      "url": "https://agewellbrief.com/brief/2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6/",
+      "article": "2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886",
+      "url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
       "category": "brain health",
       "trend": null,
-      "source_url": "https://www.nature.com/articles/s43587-026-01267-z",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
       "content_record": {
-        "article_id": "2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6",
-        "article_url": "https://agewellbrief.com/brief/2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6/",
-        "title": "Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's",
+        "article_id": "2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886",
+        "article_url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
+        "title": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
         "category": "brain health",
-        "source_url": "https://www.nature.com/articles/s43587-026-01267-z",
-        "editorial_body": "Profiling thousands of cerebrospinal fluid proteins revealed structural and metabolic networks that separate cognitive stability from memory loss in mild cognitive impairment. To clarify why some individuals preserve memory while others suffer cognitive decline despite equivalent Alzheimer's pathology, researchers tracked 375 people with mild cognitive impairment over a decade. Screening more than 6,000 cerebrospinal fluid proteins, the team isolated 15 key signaling molecules that mapped directly onto contrasting memory trajectories. These protein signatures remained consistent across alternative clinical definitions and distinct pathological stages. Even after adjusting for amyloid-beta aggregation, phosphorylated tau, and APOE4 gene carrier status, several protein associations persisted, demonstrating that memory resilience relies on cellular mechanisms distinct from canonical Alzheimer's pathology. Single-cell mapping revealed that these trajectory-linked proteins concentrate within inhibitory GABAergic neurons and star-shaped astrocytes. Proteins tied to memory resilience clustered around mitochondrial energy production and cellular balance, whereas those driving memory loss localized to cytoskeletal scaffolds and disintegrating axon fibers. These molecular signatures were subsequently validated across four independent cerebrospinal fluid and blood plasma cohorts, pointing to circulating systemic markers of brain resilience. While these proteomic screens identify candidate molecular targets for future mechanistic trials, the study design remains observational. Fluid biomarker correlations do not establish direct causal interventions for human cognitive rescue, nor do they evaluate specific botanical, anti-inflammatory, joint, enzymatic, or mucosal compounds. Longitudinal tracking of 375 individuals identified 15 cerebrospinal fluid proteins tied to divergent memory trajectories. Trajectory-linked proteins clustered heavily within inhibitory GABAergic neurons and supporting astrocytes. Sustained memory aligned with metabolic and homeostatic pathways, whereas rapid decline tracked cytoskeletal collapse and neuroaxonal decay. Reported from Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease (Nature Aging)."
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
+        "editorial_body": "A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. The stratum radiatum of the hippocampal CA1 region contains few glycinergic nerve fibers, yet intense synaptic activity causes rapid surges in extracellular glycine. Combining multiphoton optical imaging with electrophysiological recordings in mouse tissue, researchers uncovered how astrocytes produce this chemical signal. When neurons fire rapidly, their released glutamate floods into neighboring astrocytes via sodium-dependent uptake transporters. This influx depolarizes the astrocytic membrane and alters intracellular ion gradients, forcing glycine transporter 1 (GlyT1) to run in reverse. Instead of vacuuming glycine out of the extracellular space, astrocytic GlyT1 pumps glycine into the synaptic cleft. Deleting GlyT1 specifically within astrocytes blocked this activity-dependent glycine surge and disrupted normal long-term potentiation, a cellular benchmark for memory formation. This alteration was mediated through inhibitory glycine receptors (GlyRs). These findings redefine astrocytes as active drivers of cognitive computation rather than passive metabolic supporters. When researchers deleted astrocytic GlyT1, mice exhibited impaired object-location memory alongside exaggerated synaptic potentiation that disappeared under GlyR blockade. This demonstrates that dynamic astrocytic glycine release acts as a precise brake, stabilizing neural circuitry during rapid learning. However, these insights originate from genetically manipulated mouse models and isolated brain slices. Future work must determine whether human astrocytes employ an identical reverse-transport mechanism, how aging alters astrocytic membrane ion gradients, and whether targeting astrocytic GlyT1 can safely restore cognitive flexibility without disturbing broad inhibitory signaling across the brain. Astrocytes reverse GlyT1 transport direction during heavy neuronal activity, pumping glycine directly into the extracellular synaptic space. Astrocyte-specific GlyT1 deletion in mice alters synaptic long-term potentiation by preventing normal inhibitory glycine receptor activation. Mice lacking astrocytic GlyT1 display impaired spatial memory performance during standard object-location behavior tests. Reported from Activity-dependent glycine release from astrocytes controls hippocampal synaptic plasticity and spatial memory (bioRxiv neuroscience, genetics, physiology)."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's",
-        "article_url": "https://agewellbrief.com/brief/2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6/",
+        "subject": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
+        "article_url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's. Profiling thousands of cerebrospinal fluid proteins revealed structural and metabolic networks that separate cognitive stability from memory loss in mild cognitive impairment. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.nature.com/articles/s43587-026-01267-z",
+        "script": "From Agewell Brief: Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
         "trend": null,
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's\n\nProfiling thousands of cerebrospinal fluid proteins revealed structural and metabolic networks that separate cognitive stability from memory loss in mild cognitive impairment.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6/"
+        "title": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity\n\nA study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/"
       },
       "tiktok": {
-        "hook": "Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's",
-        "script": "From Agewell Brief: Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's. Profiling thousands of cerebrospinal fluid proteins revealed structural and metabolic networks that separate cognitive stability from memory loss in mild cognitive impairment. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6/",
+        "hook": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
+        "script": "From Agewell Brief: Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's",
-        "description": "From Agewell Brief: Fluid Proteomics Uncover Cellular Networks Driving Memory Resilience in Alzheimer's. Profiling thousands of cerebrospinal fluid proteins revealed structural and metabolic networks that separate cognitive stability from memory loss in mild cognitive impairment. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-08-fluid-proteomics-uncover-cellular-networks-driving-memory-resilience-i-155dfdd6/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity",
+        "description": "From Agewell Brief: Astrocytes Reverse Transporters to Direct Memory-Forming Synaptic Plasticity. A study reveals how star-shaped brain cells swap their transport direction during intense neural activity, releasing glycine to tune spatial memory and synaptic strength. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-08-astrocytes-reverse-transporters-to-direct-memory-forming-synaptic-plas-f3935886/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }

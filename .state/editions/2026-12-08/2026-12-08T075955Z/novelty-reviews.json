@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "incremental meta-analysis",
+      "reason": "Evaluates creatine plus resistance training in older adults, focusing on sit-to-stand metrics. While practical, combining creatine with lifting in older adults is well-studied, and meta-analyses synthesizing functional tests without exploring new biochemical pathways lack sufficient reader-stop novelty.",
+      "angle": "Re-evaluating creatine: Does muscle hypertrophy from supplementation actually translate into functional mobility improvements in older adults?",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Reports that low activity and poor sleep correlate with double the dementia risk. Lacks a specific underlying cellular or biological mechanism and reinforces already well-known observational links between circadian disruption and neurodegeneration.",
+      "angle": "Tracking physical inactivity and sleep fragmentation as combined early clinical indicators of dementia risk.",
+      "mode": "agent"
+    },
+    "2ad4c5590cf429cc2e12be87": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "out of scope",
+      "reason": "Focuses on maternal hemostasis, pregnancy-induced anaphylaxis, and obstetrical hemorrhage risk from food allergies. Irrelevant to healthy aging, gerontology, or adult longevity.",
+      "angle": "Evaluating hemostatic shifts and allergic risk factors during pregnancy.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty abstract / observational association",
+      "reason": "The abstract is missing, and masticatory performance correlations with mortality or disability represent generic observational epidemiology without mechanistic depth.",
+      "angle": "Investigating chewing efficiency as a surrogate physical marker for frailty and functional decline in older adults.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "generic intervention review",
+      "reason": "A meta-analysis on music therapy for schizophrenia spectrum disorders. Highly heterogeneous psychosocial outcomes without a novel biological mechanism, low relevance to aging biology.",
+      "angle": "Evaluating music-based non-pharmacological interventions for negative symptoms in psychiatric spectrum disorders.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural toxicology",
+      "reason": "Studies microplastics and heavy metal uptake in cucumber seedlings. Directly violates the criteria to hold back agricultural and plant-production studies.",
+      "angle": "Spatial imaging of microplastic and heavy metal co-contamination in crop tissue.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "historical literature reference",
+      "reason": "Represents a paper published in 2023 without abstract details provided in the feed. The topic of early-stage Alzheimer's sleep disruption is well-covered.",
+      "angle": "Identifying early circadian markers before cognitive symptom onset in Alzheimer's progression.",
+      "mode": "agent"
+    },
+    "e0b149bde6342b3bf95be3eb": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "biophysical mechanism",
+      "reason": "Provides a specific astroglial mechanism: drug exposure reactivates adult astrocytic mGluR5 signaling in the nucleus accumbens shell, driving calcium dynamics and circuit remodeling. Demonstrates how non-neuronal cells dynamically regulate synaptic rewiring in addiction.",
+      "angle": "Reactivating developmental receptors: How adult astrocytes leverage mGluR5 to physically reshape neural circuits.",
+      "mode": "agent"
+    },
+    "f39358863319ef0da8e85517": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "physiological mechanism",
+      "reason": "Identifies a non-canonical biological pathway: hippocampal astrocytes release glycine by reversing GlyT1 transporter activity during high synaptic load, modulating NMDA/glycine receptors to enhance long-term potentiation and spatial memory.",
+      "angle": "Transporter reversal: How activity-dependent astrocytic glycine release governs hippocampal plasticity.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "e0b149bde6342b3bf95be3eb",
+    "f39358863319ef0da8e85517"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "2ad4c5590cf429cc2e12be87",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
