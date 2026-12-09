@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "c6fbaa2c444b6dbd799bc155",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "e2434f27bc5b5a4f",
+        "source": "Dr. Albert Szent-Györgyi (1968) — Bioelectronics & Submolecular Biology",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 3
+      },
+      {
+        "source_id": "50ff5aaa9ba9eb69",
+        "source": "Dr. Michael Levin (2012) — The Bioelectric Morphogenetic Code & Anatomical Homeostasis",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 3
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]

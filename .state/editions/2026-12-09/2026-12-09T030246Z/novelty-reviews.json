@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "systematic_review",
+      "reason": "This meta-analysis examines creatine plus resistance training in older adults, but it primarily reviews existing clinical trials on functional measures like sit-to-stand performance without detailing a novel biophysical or molecular mechanism.",
+      "angle": "Why creatine's muscular gains fail to reliably translate into functional mobility improvements in older adults",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Lacks a specific cellular or biophysical mechanism. It reports broad epidemiological associations between low physical activity, poor sleep, and doubled dementia risk, which recycled insights from existing circadian literature.",
+      "angle": "The dual-risk impact of physical inactivity and sleep disruption on cognitive decline",
+      "mode": "agent"
+    },
+    "c6fbaa2c444b6dbd799bc155": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "specific_finding",
+      "reason": "Investigates longitudinal proteomic markers specifically driving memory resilience in Alzheimer's disease, offering concrete biological targets beyond generic pathology.",
+      "angle": "Proteomic signatures of cognitive resilience: Identifying the specific proteins that protect memory against Alzheimer's pathology",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_toxicology",
+      "reason": "Focuses on microplastics and cadmium toxicity in cucumber seedlings. It has no direct biological or clinical relevance to human healthspan or aging science.",
+      "angle": "Bioaccumulation imaging of microplastics and heavy metals in agricultural crops",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquaculture_toxicology",
+      "reason": "Focuses on microplastic aging and antibiotic bioaccumulation in marine medaka fish, which falls directly under environmental/fisheries toxicology and lacks human aging relevance.",
+      "angle": "How microplastic degradation alters antibiotic absorption in marine ecosystems",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational_cohort",
+      "reason": "Observational study associating masticatory (chewing) performance with functional disability and mortality risk, lacking a clear biological or cellular mechanism.",
+      "angle": "Masticatory efficiency as a functional marker for decline in dementia cohorts",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 28,
+      "decision": "hold",
+      "novelty_type": "systematic_review",
+      "reason": "A broad systematic review of music therapy for schizophrenia-spectrum disorders. Lacks concrete molecular, biophysical, or physiological pathway mechanisms.",
+      "angle": "Evaluating clinical heterogeneity in non-pharmacological music interventions for psychosis",
+      "mode": "agent"
+    },
+    "88d9f68ba100d2d9ee6ad532": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "unusual_finding",
+      "reason": "Explores long-term dietary repurposing of the anthelmintic compound fenbendazole for late-life survival in mice, reporting alterations in RAGE, NRF2, and autophagy marker LC3B.",
+      "angle": "Off-target longevity: Does long-term fenbendazole alter late-life survival via NRF2 and autophagic pathways?",
+      "mode": "agent"
+    },
+    "a1dfc91bc2fa9c687be3f756": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "molecular_mechanism",
+      "reason": "Identifies a specific biochemical pathway disruption in COPD—downregulation of glutaredoxin-1 (GLRX1) and altered protein S-glutathionylation (PSSG) regulated by NRF2 in pulmonary epithelial cells.",
+      "angle": "Targeting GLRX1 and protein S-glutathionylation: A key NRF2-driven redox checkpoint in lung tissue aging and COPD",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "c6fbaa2c444b6dbd799bc155",
+    "88d9f68ba100d2d9ee6ad532",
+    "a1dfc91bc2fa9c687be3f756"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f"
+  ],
+  "mode": "agent"
+}

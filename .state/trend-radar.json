@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:58:22.078798+00:00",
+  "generated_at": "2026-12-09T03:02:45.556608+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
     {
@@ -189,6 +189,38 @@
       ]
     },
     {
+      "topic": "alzheimer before body clock disruptions loss memory occur years",
+      "headline": "What Our Body Clocks May Say About Our Alzheimer’s Risk - Fisher Center for Alzheimer's Research Foundation",
+      "category": "sleep health",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Fisher Center for Alzheimer's Research Foundation",
+        "WashU Medicine"
+      ],
+      "newest": "2026-01-14T08:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEFEei1UNEFRM1RuZnJUaE81VTJidTlLMm9iU3JsbUpYV3hkQnhLM3psOWZPRDRocFI0V09NZ0kzcmVSTE1IMUpGUGFNeXF6dFN0NjcyM0d6ejJ0TkpjVWJuTUFkUjJ5cUFHRXRyYzV1d3gyd0lSMzhNUG1ZWHlsTXh4aFo3NUdEbW5pQlkydng0OGhQdHRJ?oc=5",
+          "source": "WashU Medicine",
+          "published": "Sat, 05 Oct 2024 09:18:09 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        },
+        {
+          "title": "What Our Body Clocks May Say About Our Alzheimer’s Risk - Fisher Center for Alzheimer's Research Foundation",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1p2THhnTTY0WDZkSXBGZHdCdGpaclJnb0dCdkFxZ0dCUGRlMEltMnNVMlRZRkNLRXlVSzNBaV81emNwUzh0RlR5THZlSE9GZXZoSjFZN1QzcTlMYXVHcDhNaVd2MmRFVmxUeVczaGR3WHNncElmRTQ0Z3dJRXRSNzNrUGRERlR4NDJBWEw5NlZRdmVydy1nOVYxZUNlYW8?oc=5",
+          "source": "Fisher Center for Alzheimer's Research Foundation",
+          "published": "Wed, 14 Jan 2026 08:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
       "topic": "2023 acta alzheimer circadian disease dysfunction early physiologica rhythms rigat sleep stages",
       "headline": "Timing the decline: Cellular circadian rhythms and Alzheimer’s disease - PNAS",
       "category": "sleep health",
@@ -221,24 +253,56 @@
       ]
     },
     {
-      "topic": "backed daily four improve minute mobility science strength that workout",
-      "headline": "The science-backed four-minute daily workout that can improve strength and mobility - The Independent",
+      "topic": "based binghamton evidence falls help intervention prevent program researchers",
+      "headline": "Binghamton researchers help older adults prevent falls with an evidence-based intervention program - Binghamton University",
+      "category": "mobility",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Binghamton University",
+        "The National Council on Aging (NCOA)"
+      ],
+      "newest": "2026-11-10T08:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Binghamton researchers help older adults prevent falls with an evidence-based intervention program - Binghamton University",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTU0wTWY3M3FrTUxJZWFWUjl6MkxBNGEyVlRJWmJrZXk4MjFJUVRLQngtaEd6X1pCN0dHbkFmNkVGaEFMa09Ia1o1ZXZ0RW5vQzRfRVpiLXNrLWs2ZkxmcXpiV3RSNlZZbmExcmVhcmZHZmU3Uzg2VHZCbGpDRV9BVWRHOWRrenljc3FiOFkyVVJmWVFDZ3hkTUtLTTg0OEhZRksxWWQ0ZTFJcF9hZ19zNG9lT2FURDRVRGVYQU9POHB1cWNhaVJHQU85bmpnY3BrUXI5S093NUJuOHV3?oc=5",
+          "source": "Binghamton University",
+          "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        },
+        {
+          "title": "Evidence-Based Falls Prevention Programs for Older Adults - The National Council on Aging (NCOA)",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQYV9Ybk9xRDJ4TlBtelg4WW9uVGUzVkdjVzV0eXFNRlkyRDcxTlBwQjFlWElzR0ZxRUxHSzZkUUl6Qm4yRjh1Y1dIX2YtWWx3WjdvcVVoazdQX0dMRHM3R1AxQVFzeVAxVlptQWFWeFF5WkxrVWNLemZn?oc=5",
+          "source": "The National Council on Aging (NCOA)",
+          "published": "Mon, 22 Jun 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        }
+      ]
+    },
+    {
+      "topic": "balance daily four improves minute strength workout",
+      "headline": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
       "category": "mobility",
       "score": 14.0,
       "mention_count": 2,
       "source_count": 2,
       "sources": [
         "The Brighter Side of News",
-        "The Independent"
+        "The Pennsylvania State University"
       ],
-      "newest": "2026-11-11T08:00:00+00:00",
+      "newest": "2026-06-26T07:00:00+00:00",
       "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
       "items": [
         {
-          "title": "The science-backed four-minute daily workout that can improve strength and mobility - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVdGTzBXd0UyeEVvTWxlZEVka0lkRTJRVlFIU1BIRWtHRVZKSXVTaUdRazV0UFQ5WFY3ZWdfTi1mQUZ6UEItOU51ZHY2TC1CSnVJTkNWeU5lWGNXQ1k1QnBtM0RrTE4wa2doQU9lYlJwOHBXNWRUNTdFNzd3TGZiMmNqWkI2RVlBVXpkOHczUXItNGtyUG44WnlKMGplQlJFU0NNcHZB?oc=5",
-          "source": "The Independent",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "title": "Four-minute daily workout improves strength, balance in older adults - The Pennsylvania State University",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE9lUDlWTF84VWdfVHV6c0NjSi1BbnhKZTBIeE9xdDg0MUx1ZEw5QXRneWE5SGpMenUxaW44czhrNGhNNFRJZFNTNElfWC00R1NqMVpqWFRtUk95Q0ZVbnRwSGkzem5ibnFfU0g0ZVFGOFU4aG1tV3hLbDZ4RU1KM0JRS3VpQ2lrZ3c4blZXc3drN19vcDZ6S3p5RWo1QWt6NG1Oak1mZw?oc=5",
+          "source": "The Pennsylvania State University",
+          "published": "Tue, 09 Jun 2026 07:00:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         },
@@ -247,6 +311,38 @@
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalJwcnluNFYxNWctSXQzdGMzdGVpUzVlc0NaS3hWUThQUnhCWVlObGxhWmpNVUwyel92M01BekJEWDRVdXFtR1lYaHVLQmFBbmJfNUR6cHVtclAxY2RMeGRQWmprRUJXRHIxV0VlMnhFcDBoMEhqQWNGSG5tZzRoYmIyS2dMZHZUSGhrSXpOWDV4OXRNMVoxUkptVElueDRBM0hmTURfM0VVcjNUT2Zr?oc=5",
           "source": "The Brighter Side of News",
           "published": "Fri, 26 Jun 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        }
+      ]
+    },
+    {
+      "topic": "balance body dynamic effects functional mobility stability strength trunk understanding whole",
+      "headline": "Trunk stability emerges as stronger balance marker than hip strength in older adults - Medical Xpress",
+      "category": "mobility",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Medical Xpress",
+        "Nature"
+      ],
+      "newest": "2026-07-28T07:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Understanding the effects of aging on whole-body dynamic balance, trunk stability, functional mobility, and hip strength - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiblFvZ0ZrWEpicVRLU0tsSGMzdmQwOTJrWV9UUnJNb1dfTjlJWkVfLXpZelVLX2xXWS1XajhwMUtSc1ZXYUVLbVRjWFZnTWhyWWVhTlpieXlQUUJpb2Q4?oc=5",
+          "source": "Nature",
+          "published": "Tue, 20 Jan 2026 08:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        },
+        {
+          "title": "Trunk stability emerges as stronger balance marker than hip strength in older adults - Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzNVQ0Y4VnNrY3hiZ3ZYSmhoWmtjSmZVNzlfOXJEZ0pFd09JQW1PY1M2SWxERXRsQkxNTU9MYUxtUGhMZkt2ZWV5TFVGS0NobEhxeTJlM2NpQ2xCTU5IeXFsQ0Z6NEhOSUxoME1ZYWZjb2F0clhfRExVQ3EzamQ3MWZLemJabW9DYnY4?oc=5",
+          "source": "Medical Xpress",
+          "published": "Tue, 28 Jul 2026 07:00:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         }
@@ -416,7 +512,7 @@
       "topic": "brain during flow fluid healthy reduced show sleep",
       "headline": "Healthy older adults show reduced brain fluid flow during sleep - Bioengineer.org",
       "category": "general wellness",
-      "score": 11.79,
+      "score": 11.47,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
@@ -439,7 +535,7 @@
       "topic": "alter cerebral indicates insulin intake peanut regular responsiveness",
       "headline": "Study Indicates Regular Peanut Intake Could Alter Cerebral Insulin Responsiveness in Older Adults - The Well News",
       "category": "general wellness",
-      "score": 11.32,
+      "score": 11.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
@@ -552,10 +648,72 @@
       ]
     },
     {
+      "topic": "balance cedars exercises mobility seniors sinai strength",
+      "headline": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
+      "category": "mobility",
+      "score": 11.0,
+      "mention_count": 2,
+      "source_count": 1,
+      "sources": [
+        "Fit&Well"
+      ],
+      "newest": "2026-10-13T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVJqOHVNWGk0ejMwZTFYNHoxTFNmQmhMejA5U2lXTEtVQ1RMZ1c3NWE1Mlo5V0ZyWFlpZVc1YUs0b2Y4X3dFY0ZZZ0NOY0VMUkk4X3FMekozNkwybjlJNEV1SjkzNWY0ZDJQd21ZSFV0Si1QWVVJNmowOHUtVWJxdDZ6MVE5LXpXb3phVXFQVEM4U1pRdGpVN1hCa01odDRVYWV3VEdGWHhkLV8xY1MyYUJQRQ?oc=5",
+          "source": "",
+          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        },
+        {
+          "title": "A trainer who specializes in working with seniors shares a “simple and safe” daily workout to improve balance, strength and mobility at home - Fit&Well",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeDVWMktfU3N6WEpJYzNBQ29kMW1SeDl3Q0VIcHN5ZGJoUUZ3bE1ibFczUHpUN19HU1FjczJSQUZxenhJR0VrRzExRTBKQlRZa1N6NmhxS2dCSGpIVmR2MDQ0dDFtd0x3Tkh4cnkwMFJlWjhocWFoVl90OEhsbHJwWXNCbDlZYW02enlsMXYwWjY1VWJraUNGV19qZnRpZUROcFozNElDSHRzZUcxd2JkMTU5d1lnd2IwQVFHY3piZnBUQ183YUZBOHNvUWJwYXNuNThoQVF2dld3SWx5SEU4N3FFNVUxeElRMzl6YTh2TEZid1ZIMEZqX0kyOVl0eElLWG1QRm0tZk5wYXBuYXZXRGphVm9Pdw?oc=5",
+          "source": "Fit&Well",
+          "published": "Thu, 05 Mar 2026 08:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        }
+      ]
+    },
+    {
+      "topic": "astaxanthin brain evidence human medical news skin vision",
+      "headline": "Astaxanthin Research Advances Evidence on Aging and Health - Mexico Business News",
+      "category": "general wellness",
+      "score": 11.0,
+      "mention_count": 2,
+      "source_count": 1,
+      "sources": [
+        "Mexico Business News"
+      ],
+      "newest": "2026-01-05T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Astaxanthin and Human Health: Evidence on Skin, Vision, Brain, and Aging - News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaURBSnZocEVKSzJMRUM1Y3laMzBvREpzbmlnQ1NFWk9GN0t0NkN3ZlVJeVY2bGw2VFBZRFVzd21kX2hnbE1NcnhoQkVhcHo5dnAxVmhCMmZTcWIwbks3Rk5ySm9HV3Qzc3Z2Y0c4MURwTU5pZGVXdS1kOVlhZGJkTGZRcmw3TmZab1EwX3NydF9MM3J5U2w0eWJhSTFySXZLSTNaclB4UU56WmQ4TWc?oc=5",
+          "source": "",
+          "published": "Sun, 04 Jan 2026 08:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        },
+        {
+          "title": "Astaxanthin Research Advances Evidence on Aging and Health - Mexico Business News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjBDV3BQUjVnc3RRWkdlVEh6NEpSMHNWenlPTUZKclFhc0R4MFJXXzRDVXNDUDVEZnhHa3dLOFpqV3NvUTdURldBTmw0Y3ZzeVJ0dldtY3gxNW5aMnJvbHp6QUlHTWRMQU5acUd3YUdSN3pGOEdURzR5Q1NxRTVoaFY1dkV3RGdGeHZzNGRNeHh5RTZuWVEtUXRwSQ?oc=5",
+          "source": "Mexico Business News",
+          "published": "Mon, 05 Jan 2026 08:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
       "topic": "healthy hsrc standard supports times",
       "headline": "HSRC supports healthy aging - Times-Standard",
       "category": "general wellness",
-      "score": 7.71,
+      "score": 7.39,
       "mention_count": 1,
       "source_count": 0,
       "sources": [],
@@ -987,29 +1145,6 @@
       ]
     },
     {
-      "topic": "alzheimer before body clock disruptions loss memory occur years",
-      "headline": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "WashU Medicine"
-      ],
-      "newest": "2024-10-05T09:18:09+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEFEei1UNEFRM1RuZnJUaE81VTJidTlLMm9iU3JsbUpYV3hkQnhLM3psOWZPRDRocFI0V09NZ0kzcmVSTE1IMUpGUGFNeXF6dFN0NjcyM0d6ejJ0TkpjVWJuTUFkUjJ5cUFHRXRyYzV1d3gyd0lSMzhNUG1ZWHlsTXh4aFo3NUdEbW5pQlkydng0OGhQdHRJ?oc=5",
-          "source": "WashU Medicine",
-          "published": "Sat, 05 Oct 2024 09:18:09 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "better boost dementia lighting mood patients sleep",
       "headline": "Better lighting can boost sleep, mood in dementia patients - ASU News",
       "category": "sleep health",
@@ -1171,29 +1306,6 @@
       ]
     },
     {
-      "topic": "abdominal aged associations between chinese diabetes dynapenic middle obesity",
-      "headline": "Associations between dynapenic abdominal obesity and diabetes in middle aged and older Chinese - Nature",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Nature"
-      ],
-      "newest": "2025-08-27T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Associations between dynapenic abdominal obesity and diabetes in middle aged and older Chinese - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zaEkzS3c3RUI3RkdvdHVsRUVJOHFZcnl6WmR6SDdiREpHaXVERHVrRmd4Zzd3M0J5ejdDSnNKcGx6eUFVTEhUS3V6cUNWUDNYencwYm04ZzliM0ZqMW9z?oc=5",
-          "source": "Nature",
-          "published": "Wed, 27 Aug 2025 07:00:00 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "find itself ozempic scientists slow",
       "headline": "Scientists find Ozempic may slow aging itself - Science Daily",
       "category": "metabolic health",
@@ -1211,6 +1323,29 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94WFFxbEJpWXBrMHdMVE1VYWMzaVNINVVWYUdfUW1meHFHajQtdzZKaWo4ZGdUbEJnRlpXNUZyeGtSZ3poaDNUenIzbmZhYlNfUjV6RU9mNEhELUFJOXJ3NzA1U3hhTUtCMnJ4LVo1WQ?oc=5",
           "source": "Science Daily",
           "published": "Sat, 12 Sep 2026 07:00:00 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "abdominal aged associations between chinese diabetes dynapenic middle obesity",
+      "headline": "Associations between dynapenic abdominal obesity and diabetes in middle aged and older Chinese - Nature",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Nature"
+      ],
+      "newest": "2025-08-27T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Associations between dynapenic abdominal obesity and diabetes in middle aged and older Chinese - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zaEkzS3c3RUI3RkdvdHVsRUVJOHFZcnl6WmR6SDdiREpHaXVERHVrRmd4Zzd3M0J5ejdDSnNKcGx6eUFVTEhUS3V6cUNWUDNYencwYm04ZzliM0ZqMW9z?oc=5",
+          "source": "Nature",
+          "published": "Wed, 27 Aug 2025 07:00:00 GMT",
           "seed": "metabolic health",
           "category": "metabolic health"
         }
@@ -1286,29 +1421,6 @@
       ]
     },
     {
-      "topic": "based binghamton evidence falls help intervention prevent program researchers",
-      "headline": "Binghamton researchers help older adults prevent falls with an evidence-based intervention program - Binghamton University",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Binghamton University"
-      ],
-      "newest": "2026-11-11T05:02:27+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Binghamton researchers help older adults prevent falls with an evidence-based intervention program - Binghamton University",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTU0wTWY3M3FrTUxJZWFWUjl6MkxBNGEyVlRJWmJrZXk4MjFJUVRLQngtaEd6X1pCN0dHbkFmNkVGaEFMa09Ia1o1ZXZ0RW5vQzRfRVpiLXNrLWs2ZkxmcXpiV3RSNlZZbmExcmVhcmZHZmU3Uzg2VHZCbGpDRV9BVWRHOWRrenljc3FiOFkyVVJmWVFDZ3hkTUtLTTg0OEhZRksxWWQ0ZTFJcF9hZ19zNG9lT2FURDRVRGVYQU9POHB1cWNhaVJHQU85bmpnY3BrUXI5S093NUJuOHV3?oc=5",
-          "source": "Binghamton University",
-          "published": "Wed, 11 Nov 2026 05:02:27 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
       "topic": "dramatically improve just minutes strength",
       "headline": "Just 4 minutes a day can dramatically improve strength after 65 - Science Daily",
       "category": "mobility",
@@ -1326,29 +1438,6 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOeGZ0UUJOR0hLVmhlTFpWakZjemtVVV9XNFptc25UdkhiU2Zacms5Mmtva1ppbm9xWng2cG9kWDlxWFhEZzcwaV9QNm43LUl2YjJIdzVJVmd2eVZtWGljUzRFRm5BN0JwdmlCRS1sMA?oc=5",
           "source": "Science Daily",
           "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "approach healthy mobility strength stronger training",
-      "headline": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Times Colonist"
-      ],
-      "newest": "2026-11-20T15:20:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjBKTVhfd3dBWTFqTk5zNWMzemZNanYzekNtdnVhTTdJMHlvdGNHZzhkMkVkT2ljMXlHT2FhWXVBX1B0dDZlT0lCMjAzUDJWZDhPMlV4Qk9qZ2M0Tm1henhqajByZ3M3eGJISmRkOVY2SU1zc1BLcHY0bkhmMnZpRXpQbnBCcVhsRUlCb0FB?oc=5",
-          "source": "Times Colonist",
-          "published": "Fri, 20 Nov 2026 15:20:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         }
@@ -1378,92 +1467,23 @@
       ]
     },
     {
-      "topic": "balance emerges marker stability strength stronger than trunk",
-      "headline": "Trunk stability emerges as stronger balance marker than hip strength in older adults - Medical Xpress",
+      "topic": "approach healthy mobility strength stronger training",
+      "headline": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
       "category": "mobility",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Medical Xpress"
+        "Times Colonist"
       ],
-      "newest": "2026-07-28T07:00:00+00:00",
+      "newest": "2026-11-20T15:20:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Trunk stability emerges as stronger balance marker than hip strength in older adults - Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzNVQ0Y4VnNrY3hiZ3ZYSmhoWmtjSmZVNzlfOXJEZ0pFd09JQW1PY1M2SWxERXRsQkxNTU9MYUxtUGhMZkt2ZWV5TFVGS0NobEhxeTJlM2NpQ2xCTU5IeXFsQ0Z6NEhOSUxoME1ZYWZjb2F0clhfRExVQ3EzamQ3MWZLemJabW9DYnY4?oc=5",
-          "source": "Medical Xpress",
-          "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "balance better building buoy classes mobility strength",
-      "headline": "Building Better Balance classes buoy strength, mobility - SteamboatToday.com",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "SteamboatToday.com"
-      ],
-      "newest": "2026-08-17T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Building Better Balance classes buoy strength, mobility - SteamboatToday.com",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUdTU1hmY25pb1RxamN3d0pjZzlDSlpRUnJFZWFuZHI1Z2sybHpLZU45M3FMWWhPclUtOF9mRGF2Q0ZTM1psTW42VEMwVFRZamw5eFpNVXdSRlBTOFU0TVB0YTVfTzVkT2dHd3VOX2VSMTRKYVpyOXkxQmdneUZkSjV3ZGo4STRYTkNMZmVMSUJFcTlULWc?oc=5",
-          "source": "SteamboatToday.com",
-          "published": "Mon, 17 Aug 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "balance build minute mobility squat strength this",
-      "headline": "This One-Minute Squat Can Build Balance, Strength, And Mobility As You Age - AOL.com",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "AOL.com"
-      ],
-      "newest": "2026-08-07T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "This One-Minute Squat Can Build Balance, Strength, And Mobility As You Age - AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lOTVzMGdPbEM3OHNGZk0wWG1hby1QUWhiZVE4alc0aHoyMmZyejZzMy1VV3pORTVoNDlOQjN2YWdsUjlfQ0hQX3F4d3UzY3dWUUZFUkFQTW44WUdTQXNyU2hlcVlyX1lDcmQ2cTNUajlicC0wcUFPOXZrQmpHWkU?oc=5",
-          "source": "AOL.com",
-          "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "balance exercises help stay steady strong",
-      "headline": "9 Balance Exercises To Help You Stay Strong and Steady at Any Age - Health.com",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health.com"
-      ],
-      "newest": "2026-07-09T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "9 Balance Exercises To Help You Stay Strong and Steady at Any Age - Health.com",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlhEVUl2eUlmalJzbl9yTzQxd2ItLS1tOC1Nb3p3SF96QmdHZG5SZHI2U3YzMm9fSjAyOGQxbS0wUVhPZzJXMFFLNEI0c3Nza3JIYWF5RFpZSTFveXVzUXRRVEVNc0FMRUNuT2pGN2hZZ0JSYmlXUnU0VHZxQzlrUTVB?oc=5",
-          "source": "Health.com",
-          "published": "Thu, 09 Jul 2026 07:00:00 GMT",
+          "title": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjBKTVhfd3dBWTFqTk5zNWMzemZNanYzekNtdnVhTTdJMHlvdGNHZzhkMkVkT2ljMXlHT2FhWXVBX1B0dDZlT0lCMjAzUDJWZDhPMlV4Qk9qZ2M0Tm1henhqajByZ3M3eGJISmRkOVY2SU1zc1BLcHY0bkhmMnZpRXpQbnBCcVhsRUlCb0FB?oc=5",
+          "source": "Times Colonist",
+          "published": "Fri, 20 Nov 2026 15:20:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         }
@@ -1700,29 +1720,6 @@
       ]
     },
     {
-      "topic": "benefits gelatin more nutrition",
-      "headline": "Gelatin: Benefits, Nutrition, and More - Verywell Health",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Verywell Health"
-      ],
-      "newest": "2026-11-03T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Gelatin: Benefits, Nutrition, and More - Verywell Health",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XVnpDSFlLbDlodGJMbjl6U1M2VS1BdW4wVFF5OVlBb2QyeDhTYjF6RUp5TTJSemdfbUsxMEdWUzVhYU1uUGtkMUY3WWJkWDJmeGhPX3dCeHZ2OHJkZUVLOW5MdWhxVXZJUFhkM294VWx2ellMNy1aV0JR?oc=5",
-          "source": "Verywell Health",
-          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "benefits concerns peptides potential safety they",
       "headline": "Peptides: What they are, potential benefits, and safety concerns - Harvard Health",
       "category": "general wellness",
@@ -1740,29 +1737,6 @@
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjM5LTZpVmJUY0stQm5kUkZrTGJocE1iMU03ekJ3NUdwRGlXS085QkVXTW9LaEU5czNLWS03VXNPaVA1emxMQVdjSzRIM0pYaHZYTzFGckJkSEZHOWNiYW5QVzMxMmpQRllqZ19GRmtMUUZUdmNxWUN3ZHlTa1ZKVEMydkxHWERZNU1iLTVkYjFQbk12d0xtbm5DQ0FuSS1ac0hGY1pFckE5ZnpoZloyQjdjcUtPdXB0QkE?oc=5",
           "source": "Harvard Health",
           "published": "Tue, 07 Jul 2026 07:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "benefits explained methylated multivitamins possible",
-      "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health.com"
-      ],
-      "newest": "2026-08-20T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
-          "source": "Health.com",
-          "published": "Thu, 20 Aug 2026 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1792,23 +1766,69 @@
       ]
     },
     {
-      "topic": "beneficial common dietary money supplements these vitamins waste",
-      "headline": "Dietary supplements: Are these 14 common vitamins and supplements beneficial or a waste of money? - UCHealth",
+      "topic": "axis brain cognitive creatine exercise impact muscle narrative physical review supplementation",
+      "headline": "Creatine supplementation and exercise in aging: a narrative review of the muscle–brain axis and its impact on cognitive and physical health - Frontiers",
       "category": "general wellness",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "UCHealth"
+        "Frontiers"
       ],
-      "newest": "2025-06-15T07:00:00+00:00",
+      "newest": "2026-01-11T08:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Dietary supplements: Are these 14 common vitamins and supplements beneficial or a waste of money? - UCHealth",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnF4eVJDWDI4eEdicHp2UG5xTjBkV2Q4SFM4VWN2bHFKRElybUluemhXRFNSeml0ZEk4Wkd4a1lfQ3NyYURhb2luTDhqLUJPVmtXQ0lIZ0tXRVUzaWdEdzU5VHlDZEdLWTN0WXRGTnlJdXBJQkRNdndQRUdNZENvMndMcXRPTGs2QjctdVdmcXZoYU82Z1E?oc=5",
-          "source": "UCHealth",
-          "published": "Sun, 15 Jun 2025 07:00:00 GMT",
+          "title": "Creatine supplementation and exercise in aging: a narrative review of the muscle–brain axis and its impact on cognitive and physical health - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0t1Z3YtbGNtV2s3VTdhUjVzQllsUjhmLXpyNzZsR3FWZUROZFRUQUpnSFRwX3hWNEhhUGNXVjB6d0R6OEMzSGpQeUpTXzl5UzdhUkI5UnR4UndEYTJ3UmhWTmlSSnFaT3FtWkdjNEhrcTA4UnBDSWJ5TW9VRzVSTXhFN1pGU3drTXh6NTNDOA?oc=5",
+          "source": "Frontiers",
+          "published": "Sun, 11 Jan 2026 08:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "down really slow supplements they",
+      "headline": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Cleveland Clinic Health Essentials"
+      ],
+      "newest": "2026-02-26T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jenNOaU5KNXVpb3EwUXdDVlVlYzhZeTBOV1hCNGQ1RzA5Uk5KVC1PWndCdTZEc2h0OVN4dFU5VzNoQTd1OHBuaWJJZGJhX1RZZUVia2hRVXVQdVBzaFE?oc=5",
+          "source": "Cleveland Clinic Health Essentials",
+          "published": "Thu, 26 Feb 2026 08:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "benefits explained methylated multivitamins possible",
+      "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Health.com"
+      ],
+      "newest": "2026-08-20T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
+          "source": "Health.com",
+          "published": "Thu, 20 Aug 2026 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1838,46 +1858,23 @@
       ]
     },
     {
-      "topic": "axis brain cognitive creatine exercise impact muscle narrative physical review supplementation",
-      "headline": "Creatine supplementation and exercise in aging: a narrative review of the muscle–brain axis and its impact on cognitive and physical health - Frontiers",
+      "topic": "beneficial common dietary money supplements these vitamins waste",
+      "headline": "Dietary supplements: Are these 14 common vitamins and supplements beneficial or a waste of money? - UCHealth",
       "category": "general wellness",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Frontiers"
+        "UCHealth"
       ],
-      "newest": "2026-01-11T08:00:00+00:00",
+      "newest": "2025-06-15T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Creatine supplementation and exercise in aging: a narrative review of the muscle–brain axis and its impact on cognitive and physical health - Frontiers",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0t1Z3YtbGNtV2s3VTdhUjVzQllsUjhmLXpyNzZsR3FWZUROZFRUQUpnSFRwX3hWNEhhUGNXVjB6d0R6OEMzSGpQeUpTXzl5UzdhUkI5UnR4UndEYTJ3UmhWTmlSSnFaT3FtWkdjNEhrcTA4UnBDSWJ5TW9VRzVSTXhFN1pGU3drTXh6NTNDOA?oc=5",
-          "source": "Frontiers",
-          "published": "Sun, 11 Jan 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "anti know seniors should supplements",
-      "headline": "What Seniors Should Know About Anti-Aging Supplements - Banner Health",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Banner Health"
-      ],
-      "newest": "2025-07-10T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "What Seniors Should Know About Anti-Aging Supplements - Banner Health",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFhpOWpuZGVpVkFqQkJTaVl3Y2M2cUo0X0tRSTNWOXh2Mnp5S0VhSEdCb0E1ODFKYTB2SUVYOENQbk5aODBscUlqQmxmVWJxd0lvSXo1cE1Deko2Qnh2M3NEYTV1bUt3X3FtOFBYVnRuc29RNEhzb0NJaWFHNXJVQm83bmNEYXM3X002TVYyUldKelJOS19oMEs0MjBUdDIzVWpqY2VFQnUxSk0?oc=5",
-          "source": "Banner Health",
-          "published": "Thu, 10 Jul 2025 07:00:00 GMT",
+          "title": "Dietary supplements: Are these 14 common vitamins and supplements beneficial or a waste of money? - UCHealth",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnF4eVJDWDI4eEdicHp2UG5xTjBkV2Q4SFM4VWN2bHFKRElybUluemhXRFNSeml0ZEk4Wkd4a1lfQ3NyYURhb2luTDhqLUJPVmtXQ0lIZ0tXRVUzaWdEdzU5VHlDZEdLWTN0WXRGTnlJdXBJQkRNdndQRUdNZENvMndMcXRPTGs2QjctdVdmcXZoYU82Z1E?oc=5",
+          "source": "UCHealth",
+          "published": "Sun, 15 Jun 2025 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -2108,29 +2105,6 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RUm1XRHpobDBjZFd0R1dBcnp4ZTJ5b3lXZTBZTWxQMmF0dUR2WU9MOTRtaEZFVjk3UUJveTdZSUZyYkpISnhRQWxrUFk1UUdpVFNxaFNWOHNvaDUyVXFj?oc=5",
           "source": "Nature",
           "published": "Thu, 04 Jun 2026 07:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
-      "topic": "body clock dementia early warning weak",
-      "headline": "A weak body clock may be an early warning for dementia - Science Daily",
-      "category": "brain health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Science Daily"
-      ],
-      "newest": "2026-01-03T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "A weak body clock may be an early warning for dementia - Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PbWttb3VWVkxtQ2lhZlgtMEtGT2J6S0FLc19FbHAwTlhTX0N6RVROV0U5bVBRaHQ4UXFFVGR5NDQ1WkxGS3FIQ0c4aWViSXNzRW1kSk9wWXg0a29lVkl0MFQ2Zm4wd3Q3SHhOSmRLYw?oc=5",
-          "source": "Science Daily",
-          "published": "Sat, 03 Jan 2026 08:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
         }
@@ -2413,29 +2387,6 @@
       ]
     },
     {
-      "topic": "medicine meets policy precision reimagined",
-      "headline": "Aging, Reimagined: Precision Medicine Meets Policy - Mintz",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Mintz"
-      ],
-      "newest": "2026-10-26T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Aging, Reimagined: Precision Medicine Meets Policy - Mintz",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjhoSEFlbFJoQmE1TEFGR0g5ZVhETHZVZXJJMUxZUlZlYU9aTEtyV05NV0lLR3duM1dHSVdtNFVZUGJZZC1ldWFCRmtFdkZ1WGRlQXdkZ294dmZYUGZxSlZ0bFRuVERvMW9xcndqMC1VVjVuX2pNNlZ2Vm1OV0lhVlVJcUJFcHpNbWZ1aVNOdUlkQXRNbmRvcGcteFBlcDhKOHFPM2NzNFZxbHZ3Q05UVmZCNA?oc=5",
-          "source": "Mintz",
-          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "cover does drugs like loss medicare ozempic weight zepbound",
       "headline": "Does Medicare Cover GLP-1 Weight Loss Drugs Like Ozempic and Zepbound? - US News Health",
       "category": "metabolic health",
@@ -2459,23 +2410,23 @@
       ]
     },
     {
-      "topic": "active biological clinical first human ingredient ozempic slow trial",
-      "headline": "Ozempic's Active Ingredient May Slow Biological Aging, First Human Clinical Trial Finds - Medical Daily",
+      "topic": "medicine meets policy precision reimagined",
+      "headline": "Aging, Reimagined: Precision Medicine Meets Policy - Mintz",
       "category": "metabolic health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Medical Daily"
+        "Mintz"
       ],
-      "newest": "2026-07-15T07:00:00+00:00",
+      "newest": "2026-10-26T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Ozempic's Active Ingredient May Slow Biological Aging, First Human Clinical Trial Finds - Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMFlyT2JKUnRVNkhoZkRpOGpFNWpTZGJtUlBfbGE2cEVOeERzdnF3WmdNelcxODBucUxYaEFPS1M3ZEZrREZIaHk4YUxKT2VjRlhRN19nSU9pczFwQ1d2RTItSDlJSVFXWjlOVzNvVnhlYTFHSHl5bzNGZlRkNmozOE9tR1hDNklCQS1FUk9LWU15d240MXNn?oc=5",
-          "source": "Medical Daily",
-          "published": "Wed, 15 Jul 2026 07:00:00 GMT",
+          "title": "Aging, Reimagined: Precision Medicine Meets Policy - Mintz",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjhoSEFlbFJoQmE1TEFGR0g5ZVhETHZVZXJJMUxZUlZlYU9aTEtyV05NV0lLR3duM1dHSVdtNFVZUGJZZC1ldWFCRmtFdkZ1WGRlQXdkZ294dmZYUGZxSlZ0bFRuVERvMW9xcndqMC1VVjVuX2pNNlZ2Vm1OV0lhVlVJcUJFcHpNbWZ1aVNOdUlkQXRNbmRvcGcteFBlcDhKOHFPM2NzNFZxbHZ3Q05UVmZCNA?oc=5",
+          "source": "Mintz",
+          "published": "Mon, 26 Oct 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2505,23 +2456,23 @@
       ]
     },
     {
-      "topic": "extension healthy human life longevity shift valuing",
-      "headline": "The Longevity Shift: Valuing The Extension Of Healthy Human Life - Ark Invest",
+      "topic": "clocks data makers ozempic patients prove report slower unreviewed zepbound",
+      "headline": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
       "category": "metabolic health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Ark Invest"
+        "Medical Daily"
       ],
-      "newest": "2026-05-20T07:00:00+00:00",
+      "newest": "2026-10-08T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "The Longevity Shift: Valuing The Extension Of Healthy Human Life - Ark Invest",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRDJqUzVERGNsdXhNY3U5c1cwM09ORU9XbV82U3lXZGVqY2VYb1N6bXFuZ1ZQX0h0eHVfWjh4LWxPcE9Lam9SYVhrczNMbmZqZWNQS3NfV2JKbTRSekpEcGNfT3lBMkM4NVBjV3NMMjNOaVR0VTBpSWZiek1ZOS1NSHVKLUZzVUtvZzRvUE1HMVR3MkxGbUdIZ1RhMTM4bzFmdDhJUnhVVzI3RVd5dVU5dVFqcmhNSjg?oc=5",
-          "source": "Ark Invest",
-          "published": "Wed, 20 May 2026 07:00:00 GMT",
+          "title": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWdRemw2QjhWUTIwcDdFZy1vZC1SV0FWUEdtTThJUllqMERSdU1jNk1KQ195MXBZWHBVRmQ4NHQ1RlJNNTZJUXIxTGNLWUU0WVQ0T2tUazJSWFFkLVVGVXBJZTcxdmdQMnphTFFCZEl4QjFpdnEweWVwb3hGVU5YVFl0N19xeGs?oc=5",
+          "source": "Medical Daily",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2551,75 +2502,6 @@
       ]
     },
     {
-      "topic": "drug facts medicare negotiation price",
-      "headline": "Key Facts About Medicare Drug Price Negotiation - KFF",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "KFF"
-      ],
-      "newest": "2026-03-11T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Key Facts About Medicare Drug Price Negotiation - KFF",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnptdnZFdFZRVWhWVDdMVHNhY19EU1hya0stZ2dDbHZoZnJNWExlSGF5bks2ejVsRjU2LXZpTW1sb0wtWFBWTG4zVXowc0tvd0NvcTVibU12R1JFVGs3MUhYeG4wX3J0dmg0WjNfQTV6NkxBVHQxTndyTEdnRHctMklHUQ?oc=5",
-          "source": "KFF",
-          "published": "Wed, 11 Mar 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "associations between healthy lifestyle multimorbidity socioeconomic status",
-      "headline": "Associations Between Socioeconomic Status, Healthy Lifestyle, and Multimorbidity in the US - AJMC",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "AJMC"
-      ],
-      "newest": "2026-06-05T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Associations Between Socioeconomic Status, Healthy Lifestyle, and Multimorbidity in the US - AJMC",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjBWUDFzOHNGRUJVOGhSQjVvZUJMYlk5Z0tVYWlIY2dJR0xBWXhsRFV4ampQa2JzY3l5V2g3d1dwVU02WElJZFR2VExIdjdDSndkM2V1aW5vcDBBYjkySjFfOW5wQllvWDBRMFU2QkxJbm1tYWYzWWhvUkI5ZVhuWnRGVUF1TExfMTQ4Z2lXWnFOME56dFBlVEUxMVVxYm4tZjkwZkZJSkdLOEtTdnJ0Q2hsS1Y?oc=5",
-          "source": "AJMC",
-          "published": "Fri, 05 Jun 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "causing chemicals faster forever",
-      "headline": "'Forever Chemicals' Causing Faster Aging For Men in Their 50s, Study Finds - Healthline",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Healthline"
-      ],
-      "newest": "2026-03-04T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "'Forever Chemicals' Causing Faster Aging For Men in Their 50s, Study Finds - Healthline",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzRzUjc5VnQwb1dGWThzSnY5dmJrV2ZBNDNfSGMtTjh0by1vT0NRYVBqbVltbkRlaUlla2NXSEpKVEI1UnVsU1NuRTJzSE1NaHNEMVVIOHItQmZEYksxUGZBNUZHaG1LTS1fdkhBdWlaQTRrc0VVTlp4MnlNWG8wakFEaTVRQmxPRldmcA?oc=5",
-          "source": "Healthline",
-          "published": "Wed, 04 Mar 2026 08:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "2026 biohacks habits healthy matter more proven survey than that",
       "headline": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - US News Health",
       "category": "metabolic health",
@@ -2637,6 +2519,98 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2lTQXhFVC1kTnBFZUduX3RSUFdrWHhfWVYwcVJheHVyYkFhdHVVTTNOYWlLSUlzUktNODcwRm04a05kUkducUc2c1NuZUliUWloSzhkOXBRdW5QWjhhS0VJWEhKUWFuM1lJd2tEZVVlQVZWVWtfUXl6X3NtUkdLYzFwS1hTQnU4eDNZV2JGeUdjd29aSlNzNzNjLVR0c2wwczR1LXVlQ3VlcDdlYWRsaWVaUV9BM3c?oc=5",
           "source": "US News Health",
           "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "active biological clinical first human ingredient ozempic slow trial",
+      "headline": "Ozempic's Active Ingredient May Slow Biological Aging, First Human Clinical Trial Finds - Medical Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Daily"
+      ],
+      "newest": "2026-07-15T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Ozempic's Active Ingredient May Slow Biological Aging, First Human Clinical Trial Finds - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMFlyT2JKUnRVNkhoZkRpOGpFNWpTZGJtUlBfbGE2cEVOeERzdnF3WmdNelcxODBucUxYaEFPS1M3ZEZrREZIaHk4YUxKT2VjRlhRN19nSU9pczFwQ1d2RTItSDlJSVFXWjlOVzNvVnhlYTFHSHl5bzNGZlRkNmozOE9tR1hDNklCQS1FUk9LWU15d240MXNn?oc=5",
+          "source": "Medical Daily",
+          "published": "Wed, 15 Jul 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "americans drugs experts medicare millions safety specific standards starting under without",
+      "headline": "Millions of Older Americans Are Starting GLP-1 Drugs Under Medicare Without Age-Specific Safety Standards, Experts Say - Medical Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Daily"
+      ],
+      "newest": "2026-07-24T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Millions of Older Americans Are Starting GLP-1 Drugs Under Medicare Without Age-Specific Safety Standards, Experts Say - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NLVWJrMEoyNUtZQlRoR2ZPbTVOWlltTS1iamswc1ZUaWVGV3Nhak5mWHA0eHJINW9mbFVVRzZsaTNhM0NEN3NVLVp0ZDFaNmlvNGROdk5sQ05NS2tGZzFieUItLVAzTkZIY2M0bkdnQ2VISjJJbzczMTQtMkd5anczQldkVWJqLWNrY3YwX0dJR0FvTGpKOXRGeC1DSHhxOC03UmZLbm44V0I1WUw4?oc=5",
+          "source": "Medical Daily",
+          "published": "Fri, 24 Jul 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "extension healthy human life longevity shift valuing",
+      "headline": "The Longevity Shift: Valuing The Extension Of Healthy Human Life - Ark Invest",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Ark Invest"
+      ],
+      "newest": "2026-05-20T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "The Longevity Shift: Valuing The Extension Of Healthy Human Life - Ark Invest",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRDJqUzVERGNsdXhNY3U5c1cwM09ORU9XbV82U3lXZGVqY2VYb1N6bXFuZ1ZQX0h0eHVfWjh4LWxPcE9Lam9SYVhrczNMbmZqZWNQS3NfV2JKbTRSekpEcGNfT3lBMkM4NVBjV3NMMjNOaVR0VTBpSWZiek1ZOS1NSHVKLUZzVUtvZzRvUE1HMVR3MkxGbUdIZ1RhMTM4bzFmdDhJUnhVVzI3RVd5dVU5dVFqcmhNSjg?oc=5",
+          "source": "Ark Invest",
+          "published": "Wed, 20 May 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "drug facts medicare negotiation price",
+      "headline": "Key Facts About Medicare Drug Price Negotiation - KFF",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "KFF"
+      ],
+      "newest": "2026-03-11T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Key Facts About Medicare Drug Price Negotiation - KFF",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnptdnZFdFZRVWhWVDdMVHNhY19EU1hya0stZ2dDbHZoZnJNWExlSGF5bks2ejVsRjU2LXZpTW1sb0wtWFBWTG4zVXowc0tvd0NvcTVibU12R1JFVGs3MUhYeG4wX3J0dmg0WjNfQTV6NkxBVHQxTndyTEdnRHctMklHUQ?oc=5",
+          "source": "KFF",
+          "published": "Wed, 11 Mar 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2706,27 +2680,6 @@
       ]
     },
     {
-      "topic": "balance cedars exercises mobility seniors sinai strength",
-      "headline": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
-      "category": "mobility",
-      "score": 4.0,
-      "mention_count": 1,
-      "source_count": 0,
-      "sources": [],
-      "newest": "2026-10-13T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVJqOHVNWGk0ejMwZTFYNHoxTFNmQmhMejA5U2lXTEtVQ1RMZ1c3NWE1Mlo5V0ZyWFlpZVc1YUs0b2Y4X3dFY0ZZZ0NOY0VMUkk4X3FMekozNkwybjlJNEV1SjkzNWY0ZDJQd21ZSFV0Si1QWVVJNmowOHUtVWJxdDZ6MVE5LXpXb3phVXFQVEM4U1pRdGpVN1hCa01odDRVYWV3VEdGWHhkLV8xY1MyYUJQRQ?oc=5",
-          "source": "",
-          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
       "topic": "balance longevity medical more move news than think well",
       "headline": "How well you balance and move may say more about longevity than you think - News-Medical",
       "category": "mobility",
@@ -2744,27 +2697,6 @@
           "published": "Tue, 11 Aug 2026 07:00:00 GMT",
           "seed": "mobility",
           "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "astaxanthin brain evidence human medical news skin vision",
-      "headline": "Astaxanthin and Human Health: Evidence on Skin, Vision, Brain, and Aging - News-Medical",
-      "category": "general wellness",
-      "score": 4.0,
-      "mention_count": 1,
-      "source_count": 0,
-      "sources": [],
-      "newest": "2026-01-04T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Astaxanthin and Human Health: Evidence on Skin, Vision, Brain, and Aging - News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaURBSnZocEVKSzJMRUM1Y3laMzBvREpzbmlnQ1NFWk9GN0t0NkN3ZlVJeVY2bGw2VFBZRFVzd21kX2hnbE1NcnhoQkVhcHo5dnAxVmhCMmZTcWIwbks3Rk5ySm9HV3Qzc3Z2Y0c4MURwTU5pZGVXdS1kOVlhZGJkTGZRcmw3TmZab1EwX3NydF9MM3J5U2w0eWJhSTFySXZLSTNaclB4UU56WmQ4TWc?oc=5",
-          "source": "",
-          "published": "Sun, 04 Jan 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
         }
       ]
     }
