@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "Meta-analysis evaluating creatine plus resistance training in older adults. While relevant, combining creatine with resistance training for sarcopenia and physical function is a well-established intervention with low conceptual novelty.",
+      "angle": "Evaluating whether intramuscular creatine loading translates into functional performance gains like sit-to-stand speed in older adults.",
+      "mode": "agent"
+    },
+    "80a29523cc53a4f64c17a305": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "biophysical_finding",
+      "reason": "Directly challenges the widely held myelin-breakdown model of Alzheimer's disease by showing that white-matter microstructural changes across the AD spectrum do not selectively target long-range axonal connections.",
+      "angle": "Rethinking axonal vulnerability: Diffusion MRI refutes the long-standing hypothesis that Alzheimer's selectively degrades long-range white matter tracts first.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Observational correlation between low physical activity, poor sleep, and dementia risk. Lacks a specific cellular or biophysical mechanism.",
+      "angle": "The compound impact of poor sleep efficiency and physical inactivity on late-life cognitive decline.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "Broad meta-analysis of music therapy in schizophrenia-spectrum disorders without a focus on neurobiological mechanisms of aging.",
+      "angle": "Mapping the clinical efficacy of nonverbal auditory interventions on schizophrenia outcomes.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_toxicology",
+      "reason": "Ecotoxicology study on microplastics and cadmium in cucumber seedlings. Excluded due to plant/agricultural focus with no relevance to human healthspan.",
+      "angle": "LA-ICP-MS imaging of microplastic and heavy metal co-exposure in plant vascular networks.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquaculture_toxicology",
+      "reason": "Aquatic toxicology study examining microplastics and antibiotic bioaccumulation in marine fish. Excluded due to environmental/aquaculture focus.",
+      "angle": "How microplastic aging alters antibiotic bioaccumulation dynamics in marine medaka gut tissues.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Observational cohort study linking masticatory performance to mortality/disability. Missing explicit biophysical pathway testing.",
+      "angle": "Masticatory dysfunction as a peripheral indicator of frailty and functional decline in dementia.",
+      "mode": "agent"
+    },
+    "88d9f68ba100d2d9ee6ad532": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "unexpected_preclinical_finding",
+      "reason": "Unexpected finding where off-target, long-term dietary fenbendazole administration increased late-life survival and altered redox markers (NRF2, RAGE, LC3B) in aging mice.",
+      "angle": "Repurposing antihelminthics: How long-term dietary fenbendazole unexpectedly extended late-life mouse survival and altered tissue proteostasis.",
+      "mode": "agent"
+    },
+    "a1dfc91bc2fa9c687be3f756": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "molecular_mechanism",
+      "reason": "Identifies a specific molecular lesion in COPD: reduced Glutaredoxin-1 (GLRX1) expression and activity linked to impaired NRF2 signaling in specific alveolar/secretory cell populations.",
+      "angle": "Breakdown of thiol protection: How loss of GLRX1 deglutathionylation activity impairs epithelial redox regulation in aging COPD lungs.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "80a29523cc53a4f64c17a305",
+    "88d9f68ba100d2d9ee6ad532",
+    "a1dfc91bc2fa9c687be3f756"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "985d724ae838aa7ddccac75f",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4"
+  ],
+  "mode": "agent"
+}
