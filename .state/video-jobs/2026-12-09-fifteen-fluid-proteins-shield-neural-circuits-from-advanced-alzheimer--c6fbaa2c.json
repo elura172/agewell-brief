@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Fifteen Fluid Proteins Shield Neural Circuits From Advanced Alzheimer's Pathology. By pairing multi-year cognitive tracking with cerebrospinal fluid and plasma proteomics, researchers isolated fifteen specific molecular factors linked to preserved memory despite heavy amyloid and tau burdens. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.nature.com/articles/s43587-026-01278-w",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 14
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",

@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T23:59:21.176866+00:00",
+  "generated_at": "2026-12-09T21:11:19.498635+00:00",
   "article": {
     "article": "2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3",
     "url": "https://agewellbrief.com/brief/2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3/",
     "category": "gut health",
-    "trend": null,
+    "trend": {
+      "rank": 2,
+      "reader_visits": 13
+    },
     "source_url": "https://www.mdpi.com/2072-6643/18/24/4128",
     "content_record": {
       "article_id": "2026-12-08-gut-bacterium-clostridium-cochlearium-halts-weight-gain-and-insulin-re-85af23c3",
@@ -23,7 +26,10 @@
       "voice_name": "en-US-AvaNeural",
       "script": "From Agewell Brief: Gut Bacterium *Clostridium Cochlearium* Halts Weight Gain and Insulin Resistance in Mice. Daily dosing with Clostridium cochlearium remodeled the gut microbiome, boosted short-chain fatty acid pathways, and prevented diet-induced weight gain and insulin resistance in mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
       "source_url": "https://www.mdpi.com/2072-6643/18/24/4128",
-      "trend": null,
+      "trend": {
+        "rank": 2,
+        "reader_visits": 13
+      },
       "text_fore_color": "#FAF6EE",
       "highlight_color": "#6E9B77",
       "stroke_color": "#181A1B",
