@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T19:16:03.574655+00:00",
+  "generated_at": "2026-12-10T22:55:05.706766+00:00",
   "article": {
     "article": "2026-12-03-magnetoencephalography-reveals-how-aging-redistributes-whole-brain-act-2b8874bf",
     "url": "https://agewellbrief.com/brief/2026-12-03-magnetoencephalography-reveals-how-aging-redistributes-whole-brain-act-2b8874bf/",
     "category": "brain health",
-    "trend": null,
+    "trend": {
+      "rank": 5,
+      "reader_visits": 7
+    },
     "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770832v1?rss=1",
     "content_record": {
       "article_id": "2026-12-03-magnetoencephalography-reveals-how-aging-redistributes-whole-brain-act-2b8874bf",
@@ -23,7 +26,10 @@
       "voice_name": "en-US-AvaNeural",
       "script": "From Agewell Brief: Magnetoencephalography reveals how aging redistributes whole brain activity during auditory recognition. When older and younger adults perform the same auditory memory tasks, magnetoencephalography recordings reveal that healthy aging shifts neural activity across broader spatial and temporal patterns. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770832v1?rss=1",
-      "trend": null,
+      "trend": {
+        "rank": 5,
+        "reader_visits": 7
+      },
       "text_fore_color": "#FAF6EE",
       "highlight_color": "#C98B3B",
       "stroke_color": "#181A1B",

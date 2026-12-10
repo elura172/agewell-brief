@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Magnetoencephalography reveals how aging redistributes whole brain activity during auditory recognition. When older and younger adults perform the same auditory memory tasks, magnetoencephalography recordings reveal that healthy aging shifts neural activity across broader spatial and temporal patterns. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770832v1?rss=1",
-  "trend": null,
+  "trend": {
+    "rank": 5,
+    "reader_visits": 7
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
