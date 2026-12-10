@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "c86e54666a7bd0ceb5dac455": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "Mechanism / Botanical",
+      "reason": "Evaluates Schisandra chinensis polysaccharides in standard D-galactose-induced aging models. While it mentions standard markers (p53, p21, ROS, SA-beta-gal), it relies on a standard chemically induced aging screen without presenting a paradigm-shifting novel biological mechanism or clinical translation.",
+      "angle": "How botanical polysaccharides clear cellular ROS and reduce p53/p16 expression in D-galactose model systems.",
+      "mode": "agent"
+    },
+    "d1808309226e8d3d89aa3234": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "Review",
+      "reason": "A broad narrative review covering the well-traveled gut-bone axis and standard dietary interventions (butyrate, prebiotics, probiotics). Lacks primary experimental novel findings.",
+      "angle": "Reviewing gut microbial metabolites and postbiotics in postmenopausal bone density preservation.",
+      "mode": "agent"
+    },
+    "1051ff627348a0440beb3829": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "Meta-analysis",
+      "reason": "A meta-analysis evaluating creatine supplementation plus resistance training on physical function (sit-to-stand performance) in older adults. The combination of creatine and resistance training is well-established in gerontological literature.",
+      "angle": "Translating muscle mass gains from creatine and lifting into functional movement outcomes in older age.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Observational Health Report",
+      "reason": "Reports on the statistical correlation between low physical activity, poor sleep, and increased dementia risk. Lacks concrete cellular or biophysical mechanisms and relies on generic lifestyle correlation.",
+      "angle": "The compounding risk of poor sleep hygiene and sedentary behavior on neurodegenerative risk.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "Empty Abstract",
+      "reason": "The candidate entry lacks abstract text or sufficient mechanistic data to evaluate.",
+      "angle": "Assessing objective masticatory function in age-related cognitive decline.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "Meta-analysis",
+      "reason": "A broad meta-analysis on music therapy for schizophrenia-spectrum disorders. Out of scope for cellular aging, healthspan mechanisms, or direct biophysical interventions.",
+      "angle": "Evaluating non-pharmacological adjunct therapies for psychosocial outcomes in psychosis.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "Duplicate / Minimal Data",
+      "reason": "Contains no abstract text beyond a repeated title from 2023 regarding circadian dysfunction in early Alzheimer's disease.",
+      "angle": "Circadian rhythm breakdown as an early diagnostic marker for neurodegenerative pathology.",
+      "mode": "agent"
+    },
+    "0643a8eb9dc3cf0392ace163": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Clinical Observational Cohort",
+      "reason": "A retrospective cohort study evaluating a clinical screening index (GNRI) and hospitalization risk in peritoneal dialysis patients, yielding null main findings (no association).",
+      "angle": "Why standard nutritional risk indices may fail to predict acute hospitalization in older dialysis patients.",
+      "mode": "agent"
+    },
+    "e3965b7d982937d70c900ee5": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "Minimal Data",
+      "reason": "Generic news entry citation lacking detailed biological methods or abstract body.",
+      "angle": "Linking circadian disruption to physical frailty metrics in the elderly.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "c86e54666a7bd0ceb5dac455",
+    "d1808309226e8d3d89aa3234",
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "39c6dc6485c5ad778cf80f35",
+    "0643a8eb9dc3cf0392ace163",
+    "e3965b7d982937d70c900ee5"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
