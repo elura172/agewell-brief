@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "meta-analysis of familiar intervention",
+      "reason": "Creatine plus resistance training is a heavily covered, standard strategy for muscle health in older adults. Evaluating whether adaptations translate into sit-to-stand functional outcomes is incrementally helpful, but meta-analyses summarizing existing small RCTs lack a fresh biological mechanism or breakthrough angle.",
+      "angle": "How creatine supplementation combined with resistance training impacts functional sit-to-stand performance in older adults.",
+      "mode": "agent"
+    },
+    "e06d52582f6954659807734a": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "genetic screen & novel longevity pathway",
+      "reason": "This study leverages the short-lived African killifish model to execute the largest vertebrate longevity genetic screen to date, identifying six neuropeptide genes regulating lifespan. It isolates Neuromedin U loss-of-function as a major driver of lifespan extension via systemic metabolic, growth, and neuro-inflammatory rewiring.",
+      "angle": "Silencing the neuropeptide Neuromedin U extends vertebrate lifespan and preserves youthful behavior in African killifish by remodeling inflammatory and metabolic signaling.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational lifestyle association",
+      "reason": "Repetitive observational findings linking poor sleep, low physical activity, and disrupted circadian rhythms with dementia risk. Lacks a granular biophysical or physiological mechanism to distinguish it from extensive existing literature on sleep and brain aging.",
+      "angle": "Why the combination of low physical activity and poor sleep quality dramatically escalates clinical dementia risk in seniors.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural / plant toxicology",
+      "reason": "Focuses strictly on environmental toxicology in cucumber seedlings (hydroponic exposure to PET/PS microplastics and cadmium). Fits the rule to hold back plant-production, agricultural, and non-human healthspan studies.",
+      "angle": "LA-ICP-MS imaging reveals how microplastics and cadmium synergistically impair plant physiology.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "aquaculture / marine toxicology",
+      "reason": "Focuses on environmental microplastic aging and antibiotic accumulation in marine fish (medaka). Falls directly under the hold rule for aquaculture, fisheries, and non-human eco-toxicology.",
+      "angle": "Environmental aging of polyethylene microplastics exacerbates antibiotic bioaccumulation in marine fish.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational cohort / incomplete data",
+      "reason": "The record provides no summary or detailed mechanistic findings, only an observational title linking masticatory performance (chewing ability) to functional disability or death. Lacks the requisite physiological specificity to score higher.",
+      "angle": "Evaluating objective chewing performance as a predictive marker for functional decline and mortality in older adults.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "broad systematic review",
+      "reason": "A broad meta-analysis assessing music therapy as an adjunctive psychosocial intervention for schizophrenia spectrum disorders. While clinically relevant, it lacks a molecular or concrete physiological aging mechanism.",
+      "angle": "Evaluating the clinical efficacy of music-based interventions across psychiatric and functional domains in schizophrenia.",
+      "mode": "agent"
+    },
+    "a9567099810413600b399148": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "methodological literature review",
+      "reason": "A broad narrative review examining emerging biomarkers in sweat, saliva, and blood (exerkines, microRNAs, metabolomics). It correctly notes that most candidates lack clinical validation, making it more of a methodological overview than a distinct new discovery.",
+      "angle": "Separating biomarker hype from reality in exercise science and sports nutrition.",
+      "mode": "agent"
+    },
+    "a1dfc91bc2fa9c687be3f756": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "specific molecular mechanism & human tissue pathology",
+      "reason": "Identifies a distinct redox signaling breakdown in human COPD lung tissue: loss of Glutaredoxin 1 (GLRX1) protein and catalytic activity correlates directly with impaired lung function. Single-cell sequencing maps this down to depleted GLRX1 in secretory/alveolar type 2 cells driven by reduced NRF2 activity.",
+      "angle": "How NRF2 pathway suppression depletes Glutaredoxin 1 and disrupts protein thiol protection in human COPD lung tissue.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "e06d52582f6954659807734a",
+    "a1dfc91bc2fa9c687be3f756"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "a9567099810413600b399148"
+  ],
+  "mode": "agent"
+}

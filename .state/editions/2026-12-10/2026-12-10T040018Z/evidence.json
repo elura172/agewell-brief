@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "a1dfc91bc2fa9c687be3f756",
+    "study_type": "Human lung tissue study and cell culture experiment",
+    "key_claims": [
+      "Lung tissue from patients with COPD showed lower glutaredoxin-1 (GLRX1) protein levels and GLRX activity compared to control subjects, both of which correlated positively with lung function.",
+      "Protein S-glutathionylation (PSSG) levels were elevated in COPD lung tissue, though PSSG did not correlate with lung function, GLRX1 expression, or GLRX activity.",
+      "Single-cell RNA-sequencing data showed a lower proportion of GLRX1-expressing secretory and alveolar type 2 cells in COPD lungs, as well as reduced NRF2 activity in interstitial macrophages.",
+      "In bronchial epithelial cells, NRF2 overexpression or activation using sulforaphane or resveratrol increased GLRX1 expression, while NRF2 knockdown decreased it."
+    ],
+    "limitations": [
+      "The human sample size was small, consisting of only 8 controls and 20 COPD patients.",
+      "The study relied in part on re-analyzing a publicly available single-cell RNA-sequencing dataset.",
+      "Cell-culture findings involving sulforaphane and resveratrol do not directly demonstrate clinical treatment efficacy or therapeutic outcomes in human COPD patients."
+    ],
+    "what_not_to_say": [
+      "Do not claim that sulforaphane, resveratrol, or NRF2 activators cure, prevent, or treat COPD in humans.",
+      "Do not state definitively that impaired NRF2-GLRX1 signaling causes COPD.",
+      "Do not extrapolate cellular or lung tissue biochemical changes directly to clinical patient outcomes without further clinical trials."
+    ],
+    "confidence": "moderate"
+  }
+]
