@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1051ff627348a0440beb3829": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "incremental_systematic_review",
+      "reason": "Evaluates creatine plus resistance training in middle-aged and older adults. While it looks at functional physical performance rather than muscle mass alone, resistance training with creatine is a widely covered, familiar intervention lacking a novel biophysical mechanism here.",
+      "angle": "Does creatine actually translate into functional mobility gains in older adults, or just muscle volume?",
+      "mode": "agent"
+    },
+    "e06d52582f6954659807734a": {
+      "score": 85,
+      "decision": "commission",
+      "novelty_type": "novel_genetic_screen",
+      "reason": "Reports the largest systematic genetic screen for vertebrate longevity to date using African killifish. Pinpoints six conserved neuropeptides regulating lifespan and identifies Neuromedin U loss as a major driver of youthfulness, metabolic reprogramming, and lifespan extension.",
+      "angle": "How mutating the conserved neuropeptide Neuromedin U rewires systemic metabolism and inflammation to slow vertebrate aging.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Correlates low physical activity and poor sleep with doubled dementia risk. Lacks a specific molecular or physiological mechanistic test; fits broad observational associations that are heavily covered.",
+      "angle": "The combined lifestyle impact of circadian disruption and sedentary habits on cognitive decline risk.",
+      "mode": "agent"
+    },
+    "a9567099810413600b399148": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "methodological_review",
+      "reason": "A broad critical review of emerging exercise and sports nutrition biomarkers across sweat, blood, and omics. Useful field critique, but primarily highlights that current claims are overstated without presenting a breakthrough discovery.",
+      "angle": "Why most novel sports nutrition and recovery biomarkers are not yet ready for prime time.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_environmental_toxicology",
+      "reason": "Focuses on microplastic and heavy metal co-exposure toxicity in cucumber seedlings. Falls under plant/crop biology rules with no direct relevance to human aging or healthspan biology.",
+      "angle": "Tissue-specific imaging reveals how irregular microplastics alter heavy metal uptake in agricultural crops.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "aquaculture_environmental_toxicology",
+      "reason": "Examines aged microplastics and antibiotic bioaccumulation in marine fish (medaka). Applies strictly to ecotoxicology/marine biology rather than human physiological aging.",
+      "angle": "How microplastic degradation in marine environments accelerates antibiotic accumulation in fish tissue.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_cohort",
+      "reason": "Empty abstract payload provided, but title points to an observational cohort linking chewing performance to functional disability/death. Lacks granular biophysical mechanism data in the text.",
+      "angle": "Masticatory function as a functional biomarker for disability and mortality risk in aging.",
+      "mode": "agent"
+    },
+    "985d724ae838aa7ddccac75f": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "Systematic review on music therapy for schizophrenia-spectrum disorders. Focuses on psychosocial adjunctive care without exploring cellular or neurobiological mechanistic pathways.",
+      "angle": "Evaluating the clinical efficacy of non-pharmacological music interventions in psychiatric rehabilitation.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled_topic",
+      "reason": "Contains no substantive summary details (title-only citation from 2023). Circadian and sleep dysfunction in early Alzheimer's disease is an established topic already covered in recent newsletter entries.",
+      "angle": "Early sleep-wake cycle disruption as a diagnostic hallmark of neurodegenerative onset.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "e06d52582f6954659807734a"
+  ],
+  "held_back": [
+    "1051ff627348a0440beb3829",
+    "d912f17a7ff6249399d4087c",
+    "a9567099810413600b399148",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "985d724ae838aa7ddccac75f",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}

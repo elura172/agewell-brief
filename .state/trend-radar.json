@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:00:18.050545+00:00",
+  "generated_at": "2026-12-10T07:14:53.342464+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
     {
@@ -40,6 +40,47 @@
           "published": "Mon, 05 Jan 2026 08:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "balance daily four improves minute strength workout",
+      "headline": "The science-backed four-minute daily workout that can improve strength and mobility - The Independent",
+      "category": "mobility",
+      "score": 21.0,
+      "mention_count": 3,
+      "source_count": 3,
+      "sources": [
+        "The Brighter Side of News",
+        "The Independent",
+        "The Pennsylvania State University"
+      ],
+      "newest": "2026-11-11T08:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Four-minute daily workout improves strength, balance in older adults - The Pennsylvania State University",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE9lUDlWTF84VWdfVHV6c0NjSi1BbnhKZTBIeE9xdDg0MUx1ZEw5QXRneWE5SGpMenUxaW44czhrNGhNNFRJZFNTNElfWC00R1NqMVpqWFRtUk95Q0ZVbnRwSGkzem5ibnFfU0g0ZVFGOFU4aG1tV3hLbDZ4RU1KM0JRS3VpQ2lrZ3c4blZXc3drN19vcDZ6S3p5RWo1QWt6NG1Oak1mZw?oc=5",
+          "source": "The Pennsylvania State University",
+          "published": "Tue, 09 Jun 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        },
+        {
+          "title": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalJwcnluNFYxNWctSXQzdGMzdGVpUzVlc0NaS3hWUThQUnhCWVlObGxhWmpNVUwyel92M01BekJEWDRVdXFtR1lYaHVLQmFBbmJfNUR6cHVtclAxY2RMeGRQWmprRUJXRHIxV0VlMnhFcDBoMEhqQWNGSG5tZzRoYmIyS2dMZHZUSGhrSXpOWDV4OXRNMVoxUkptVElueDRBM0hmTURfM0VVcjNUT2Zr?oc=5",
+          "source": "The Brighter Side of News",
+          "published": "Fri, 26 Jun 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        },
+        {
+          "title": "The science-backed four-minute daily workout that can improve strength and mobility - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVdGTzBXd0UyeEVvTWxlZEVka0lkRTJRVlFIU1BIRWtHRVZKSXVTaUdRazV0UFQ5WFY3ZWdfTi1mQUZ6UEItOU51ZHY2TC1CSnVJTkNWeU5lWGNXQ1k1QnBtM0RrTE4wa2doQU9lYlJwOHBXNWRUNTdFNzd3TGZiMmNqWkI2RVlBVXpkOHczUXItNGtyUG44WnlKMGplQlJFU0NNcHZB?oc=5",
+          "source": "The Independent",
+          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
         }
       ]
     },
@@ -229,38 +270,6 @@
       ]
     },
     {
-      "topic": "balance daily four improves minute strength workout",
-      "headline": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
-      "category": "mobility",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "The Brighter Side of News",
-        "The Pennsylvania State University"
-      ],
-      "newest": "2026-06-26T07:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "Four-minute daily workout improves strength, balance in older adults - The Pennsylvania State University",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE9lUDlWTF84VWdfVHV6c0NjSi1BbnhKZTBIeE9xdDg0MUx1ZEw5QXRneWE5SGpMenUxaW44czhrNGhNNFRJZFNTNElfWC00R1NqMVpqWFRtUk95Q0ZVbnRwSGkzem5ibnFfU0g0ZVFGOFU4aG1tV3hLbDZ4RU1KM0JRS3VpQ2lrZ3c4blZXc3drN19vcDZ6S3p5RWo1QWt6NG1Oak1mZw?oc=5",
-          "source": "The Pennsylvania State University",
-          "published": "Tue, 09 Jun 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        },
-        {
-          "title": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalJwcnluNFYxNWctSXQzdGMzdGVpUzVlc0NaS3hWUThQUnhCWVlObGxhWmpNVUwyel92M01BekJEWDRVdXFtR1lYaHVLQmFBbmJfNUR6cHVtclAxY2RMeGRQWmprRUJXRHIxV0VlMnhFcDBoMEhqQWNGSG5tZzRoYmIyS2dMZHZUSGhrSXpOWDV4OXRNMVoxUkptVElueDRBM0hmTURfM0VVcjNUT2Zr?oc=5",
-          "source": "The Brighter Side of News",
-          "published": "Fri, 26 Jun 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
       "topic": "based binghamton evidence falls help intervention prevent program researchers",
       "headline": "Binghamton researchers help older adults prevent falls with an evidence-based intervention program - Binghamton University",
       "category": "mobility",
@@ -287,38 +296,6 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQYV9Ybk9xRDJ4TlBtelg4WW9uVGUzVkdjVzV0eXFNRlkyRDcxTlBwQjFlWElzR0ZxRUxHSzZkUUl6Qm4yRjh1Y1dIX2YtWWx3WjdvcVVoazdQX0dMRHM3R1AxQVFzeVAxVlptQWFWeFF5WkxrVWNLemZn?oc=5",
           "source": "The National Council on Aging (NCOA)",
           "published": "Mon, 22 Jun 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "balance body dynamic effects functional mobility stability strength trunk understanding whole",
-      "headline": "Trunk stability emerges as stronger balance marker than hip strength in older adults - Medical Xpress",
-      "category": "mobility",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Medical Xpress",
-        "Nature"
-      ],
-      "newest": "2026-07-28T07:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "Understanding the effects of aging on whole-body dynamic balance, trunk stability, functional mobility, and hip strength - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiblFvZ0ZrWEpicVRLU0tsSGMzdmQwOTJrWV9UUnJNb1dfTjlJWkVfLXpZelVLX2xXWS1XajhwMUtSc1ZXYUVLbVRjWFZnTWhyWWVhTlpieXlQUUJpb2Q4?oc=5",
-          "source": "Nature",
-          "published": "Tue, 20 Jan 2026 08:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        },
-        {
-          "title": "Trunk stability emerges as stronger balance marker than hip strength in older adults - Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzNVQ0Y4VnNrY3hiZ3ZYSmhoWmtjSmZVNzlfOXJEZ0pFd09JQW1PY1M2SWxERXRsQkxNTU9MYUxtUGhMZkt2ZWV5TFVGS0NobEhxeTJlM2NpQ2xCTU5IeXFsQ0Z6NEhOSUxoME1ZYWZjb2F0clhfRExVQ3EzamQ3MWZLemJabW9DYnY4?oc=5",
-          "source": "Medical Xpress",
-          "published": "Tue, 28 Jul 2026 07:00:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         }
@@ -1437,6 +1414,29 @@
       ]
     },
     {
+      "topic": "balance body dynamic effects functional mobility stability strength trunk understanding whole",
+      "headline": "Understanding the effects of aging on whole-body dynamic balance, trunk stability, functional mobility, and hip strength - Nature",
+      "category": "mobility",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Nature"
+      ],
+      "newest": "2026-01-20T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Understanding the effects of aging on whole-body dynamic balance, trunk stability, functional mobility, and hip strength - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiblFvZ0ZrWEpicVRLU0tsSGMzdmQwOTJrWV9UUnJNb1dfTjlJWkVfLXpZelVLX2xXWS1XajhwMUtSc1ZXYUVLbVRjWFZnTWhyWWVhTlpieXlQUUJpb2Q4?oc=5",
+          "source": "Nature",
+          "published": "Tue, 20 Jan 2026 08:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        }
+      ]
+    },
+    {
       "topic": "doctors factors many mobility other tell tests there",
       "headline": "Mobility tests can tell doctors a lot about how you’re aging, but there are many other factors - AP News",
       "category": "mobility",
@@ -1575,29 +1575,6 @@
       ]
     },
     {
-      "topic": "amazon chewy owners recalled sold supplements warns",
-      "headline": "FDA Warns Pet Owners About Recalled Dog Supplements Sold on Amazon and Chewy - Good Housekeeping",
-      "category": "consumer safety",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Good Housekeeping"
-      ],
-      "newest": "2026-09-10T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "FDA Warns Pet Owners About Recalled Dog Supplements Sold on Amazon and Chewy - Good Housekeeping",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaU9jc1lhNWw1Wl9aUDhpSzNWclJXbk53TnFTdVFESDBUZ1VIRG1FZ3dscnI4ck5oYmw3elF3cExtbGlJRTJkN1AwYzRvY3N2WHVRZFVwLWNwYlo5Y19iaHhxOVlxNC1LNVZEN1pNUC1GLV84SGF2dmxlS1J1bWk4d043Xy1JaGJ0NG5hcm5B?oc=5",
-          "source": "Good Housekeeping",
-          "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        }
-      ]
-    },
-    {
       "topic": "cardiovascular potential powder problems recall supplement warns",
       "headline": "Supplement Powder Recall: FDA Warns of Potential ‘Cardiovascular Problems’ - The Healthy",
       "category": "consumer safety",
@@ -1667,6 +1644,29 @@
       ]
     },
     {
+      "topic": "herbal just nationwide recall supplements updated",
+      "headline": "The FDA Just Updated a Nationwide Recall of 2 Herbal Supplements - The Healthy",
+      "category": "consumer safety",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Healthy"
+      ],
+      "newest": "2026-05-04T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "The FDA Just Updated a Nationwide Recall of 2 Herbal Supplements - The Healthy",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ib2pDOGlQTG41d3JUdm4tNzRPZFRMQWNqdGhBd2dVU1NIQXpVVUNkT0taTENyUTMwM1JnRU1RRUdURXBDTFlDWGZKM3pfdG10SnltclVPNDlUeU9RRUdJY3d2UlJVb2d0Ml9UTmRjczQ2WE9YQ3VF?oc=5",
+          "source": "The Healthy",
+          "published": "Mon, 04 May 2026 07:00:00 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        }
+      ]
+    },
+    {
       "topic": "actually growth hair that vitamins worth",
       "headline": "Hair Growth Vitamins That Are Actually Worth It - The National Council on Aging (NCOA)",
       "category": "general wellness",
@@ -1684,52 +1684,6 @@
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RcDFzVmlhNE5PcGJTejZkZzN2ZVR6R2tNVmFJTGxUWGdjdElYTldQMHVseERyWGRPMHNxNHp4Z1VfdEwzOGhhZ3RLVWxEbnFIcmctS0FpcjYxMXlWMVo4LW53RmN4cFVWNnpTM1QtNWVyWU5nMEQ0LWJQVUtMZw?oc=5",
           "source": "The National Council on Aging (NCOA)",
           "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "benefits concerns peptides potential safety they",
-      "headline": "Peptides: What they are, potential benefits, and safety concerns - Harvard Health",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Harvard Health"
-      ],
-      "newest": "2026-07-07T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Peptides: What they are, potential benefits, and safety concerns - Harvard Health",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjM5LTZpVmJUY0stQm5kUkZrTGJocE1iMU03ekJ3NUdwRGlXS085QkVXTW9LaEU5czNLWS03VXNPaVA1emxMQVdjSzRIM0pYaHZYTzFGckJkSEZHOWNiYW5QVzMxMmpQRllqZ19GRmtMUUZUdmNxWUN3ZHlTa1ZKVEMydkxHWERZNU1iLTVkYjFQbk12d0xtbm5DQ0FuSS1ac0hGY1pFckE5ZnpoZloyQjdjcUtPdXB0QkE?oc=5",
-          "source": "Harvard Health",
-          "published": "Tue, 07 Jul 2026 07:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "benefits explained methylated multivitamins possible",
-      "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health.com"
-      ],
-      "newest": "2026-08-20T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
-          "source": "Health.com",
-          "published": "Thu, 20 Aug 2026 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1759,8 +1713,31 @@
       ]
     },
     {
-      "topic": "benefits gelatin more nutrition",
-      "headline": "Gelatin: Benefits, Nutrition, and More - Verywell Health",
+      "topic": "benefits concerns peptides potential safety they",
+      "headline": "Peptides: What they are, potential benefits, and safety concerns - Harvard Health",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Harvard Health"
+      ],
+      "newest": "2026-07-07T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Peptides: What they are, potential benefits, and safety concerns - Harvard Health",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjM5LTZpVmJUY0stQm5kUkZrTGJocE1iMU03ekJ3NUdwRGlXS085QkVXTW9LaEU5czNLWS03VXNPaVA1emxMQVdjSzRIM0pYaHZYTzFGckJkSEZHOWNiYW5QVzMxMmpQRllqZ19GRmtMUUZUdmNxWUN3ZHlTa1ZKVEMydkxHWERZNU1iLTVkYjFQbk12d0xtbm5DQ0FuSS1ac0hGY1pFckE5ZnpoZloyQjdjcUtPdXB0QkE?oc=5",
+          "source": "Harvard Health",
+          "published": "Tue, 07 Jul 2026 07:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "dietitian dioxide evidence explains food nutritionist registered safe silicon",
+      "headline": "Is Silicon Dioxide Safe in Food? A Registered Dietitian Nutritionist Explains the Evidence - Verywell Health",
       "category": "general wellness",
       "score": 7.0,
       "mention_count": 1,
@@ -1768,14 +1745,14 @@
       "sources": [
         "Verywell Health"
       ],
-      "newest": "2026-11-03T08:00:00+00:00",
+      "newest": "2026-07-03T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Gelatin: Benefits, Nutrition, and More - Verywell Health",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XVnpDSFlLbDlodGJMbjl6U1M2VS1BdW4wVFF5OVlBb2QyeDhTYjF6RUp5TTJSemdfbUsxMEdWUzVhYU1uUGtkMUY3WWJkWDJmeGhPX3dCeHZ2OHJkZUVLOW5MdWhxVXZJUFhkM294VWx2ellMNy1aV0JR?oc=5",
+          "title": "Is Silicon Dioxide Safe in Food? A Registered Dietitian Nutritionist Explains the Evidence - Verywell Health",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUWhQMk5LVGpPVUphS2FnQ0dsVTMzblNJYXZ5SG9GeVNwazc0V19RVDFKN1pvamZ4V3E3bzZWVGVTUXZ5OUVYRUNadU1iUm5kSVhDNGJUMWdVY3dUcE8zVUxSejA?oc=5",
           "source": "Verywell Health",
-          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "published": "Fri, 03 Jul 2026 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1805,6 +1782,29 @@
       ]
     },
     {
+      "topic": "benefits explained methylated multivitamins possible",
+      "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Health.com"
+      ],
+      "newest": "2026-08-20T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
+          "source": "Health.com",
+          "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
       "topic": "down really slow supplements they",
       "headline": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
       "category": "general wellness",
@@ -1828,29 +1828,6 @@
       ]
     },
     {
-      "topic": "busting clarity five myths search supplements worth",
-      "headline": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Stanford Medicine"
-      ],
-      "newest": "2025-12-09T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYllzTm9kT3lKS3hKMGdJMWlyem5FMEloeUJtdDkzOXM0LXRwemNRX0Y0N0d3Z2dYNFBmVFVoT0hGTWJoVUgxQnlyZmxKU3VVOHo2S3VwUUhuUXJsZXNyaktlZlktUjVPajkxWmNaX1ZDTHRjR0E3dHR6dnhZSFIweGc5dU8xSVlydFE0SFlNX3hudw?oc=5",
-          "source": "Stanford Medicine",
-          "published": "Tue, 09 Dec 2025 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "beneficial common dietary money supplements these vitamins waste",
       "headline": "Dietary supplements: Are these 14 common vitamins and supplements beneficial or a waste of money? - UCHealth",
       "category": "general wellness",
@@ -1868,6 +1845,29 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnF4eVJDWDI4eEdicHp2UG5xTjBkV2Q4SFM4VWN2bHFKRElybUluemhXRFNSeml0ZEk4Wkd4a1lfQ3NyYURhb2luTDhqLUJPVmtXQ0lIZ0tXRVUzaWdEdzU5VHlDZEdLWTN0WXRGTnlJdXBJQkRNdndQRUdNZENvMndMcXRPTGs2QjctdVdmcXZoYU82Z1E?oc=5",
           "source": "UCHealth",
           "published": "Sun, 15 Jun 2025 07:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "busting clarity five myths search supplements worth",
+      "headline": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Stanford Medicine"
+      ],
+      "newest": "2025-12-09T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYllzTm9kT3lKS3hKMGdJMWlyem5FMEloeUJtdDkzOXM0LXRwemNRX0Y0N0d3Z2dYNFBmVFVoT0hGTWJoVUgxQnlyZmxKU3VVOHo2S3VwUUhuUXJsZXNyaktlZlktUjVPajkxWmNaX1ZDTHRjR0E3dHR6dnhZSFIweGc5dU8xSVlydFE0SFlNX3hudw?oc=5",
+          "source": "Stanford Medicine",
+          "published": "Tue, 09 Dec 2025 08:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -2426,52 +2426,6 @@
       ]
     },
     {
-      "topic": "alzheimer clues daily dogs dose drugs high hits loss medicare offer record show signs slowing support weight",
-      "headline": "Daily Dose: Medicare-for-All support hits record high, weight-loss drugs show signs of slowing aging and dogs offer new clues to Alzheimer's - 9News",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "9News"
-      ],
-      "newest": "2026-10-13T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Daily Dose: Medicare-for-All support hits record high, weight-loss drugs show signs of slowing aging and dogs offer new clues to Alzheimer's - 9News",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbk9CeHFzOGRXeGh2QlRDWVJRVlBLNUl6a3ZrLUdfWHJENTdMMFpoQ215aEJCVFFzYnFuTEhvSDNOZHZSeWpZT29RbS02MWN3MzVYTFJnSzAtTDIxLWhYVE5oU2kwM1lqcnd1eDV5RDRGNmNveDZONlJVZFh6Vm5CaUFaSHRETTgxbk5xWEl3WFUyd0pIRHB5c2xtM0w1UWxvWW5lRURXNG5MYk5YajNZY19ld0xNanJ5NXI1SnYxX1VCRUtEMGVFZHp3V0NCOEprZFYyUXRtbHpxbHBmMTZ6bHhrWnRqX3AtT0tVRS02RlNlY3VfY2ZXQnJ2ODZldElXNkFobFVKWGtwVzZHRkVyWlY0eGlCZw?oc=5",
-          "source": "9News",
-          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "clocks data makers ozempic patients prove report slower unreviewed zepbound",
-      "headline": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Medical Daily"
-      ],
-      "newest": "2026-10-08T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWdRemw2QjhWUTIwcDdFZy1vZC1SV0FWUEdtTThJUllqMERSdU1jNk1KQ195MXBZWHBVRmQ4NHQ1RlJNNTZJUXIxTGNLWUU0WVQ0T2tUazJSWFFkLVVGVXBJZTcxdmdQMnphTFFCZEl4QjFpdnEweWVwb3hGVU5YVFl0N19xeGs?oc=5",
-          "source": "Medical Daily",
-          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "2026 biohacks habits healthy matter more proven survey than that",
       "headline": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - US News Health",
       "category": "metabolic health",
@@ -2489,6 +2443,29 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2lTQXhFVC1kTnBFZUduX3RSUFdrWHhfWVYwcVJheHVyYkFhdHVVTTNOYWlLSUlzUktNODcwRm04a05kUkducUc2c1NuZUliUWloSzhkOXBRdW5QWjhhS0VJWEhKUWFuM1lJd2tEZVVlQVZWVWtfUXl6X3NtUkdLYzFwS1hTQnU4eDNZV2JGeUdjd29aSlNzNzNjLVR0c2wwczR1LXVlQ3VlcDdlYWRsaWVaUV9BM3c?oc=5",
           "source": "US News Health",
           "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "alzheimer clues daily dogs dose drugs high hits loss medicare offer record show signs slowing support weight",
+      "headline": "Daily Dose: Medicare-for-All support hits record high, weight-loss drugs show signs of slowing aging and dogs offer new clues to Alzheimer's - 9News",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "9News"
+      ],
+      "newest": "2026-10-13T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Daily Dose: Medicare-for-All support hits record high, weight-loss drugs show signs of slowing aging and dogs offer new clues to Alzheimer's - 9News",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbk9CeHFzOGRXeGh2QlRDWVJRVlBLNUl6a3ZrLUdfWHJENTdMMFpoQ215aEJCVFFzYnFuTEhvSDNOZHZSeWpZT29RbS02MWN3MzVYTFJnSzAtTDIxLWhYVE5oU2kwM1lqcnd1eDV5RDRGNmNveDZONlJVZFh6Vm5CaUFaSHRETTgxbk5xWEl3WFUyd0pIRHB5c2xtM0w1UWxvWW5lRURXNG5MYk5YajNZY19ld0xNanJ5NXI1SnYxX1VCRUtEMGVFZHp3V0NCOEprZFYyUXRtbHpxbHBmMTZ6bHhrWnRqX3AtT0tVRS02RlNlY3VfY2ZXQnJ2ODZldElXNkFobFVKWGtwVzZHRkVyWlY0eGlCZw?oc=5",
+          "source": "9News",
+          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2535,6 +2512,29 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRDJqUzVERGNsdXhNY3U5c1cwM09ORU9XbV82U3lXZGVqY2VYb1N6bXFuZ1ZQX0h0eHVfWjh4LWxPcE9Lam9SYVhrczNMbmZqZWNQS3NfV2JKbTRSekpEcGNfT3lBMkM4NVBjV3NMMjNOaVR0VTBpSWZiek1ZOS1NSHVKLUZzVUtvZzRvUE1HMVR3MkxGbUdIZ1RhMTM4bzFmdDhJUnhVVzI3RVd5dVU5dVFqcmhNSjg?oc=5",
           "source": "Ark Invest",
           "published": "Wed, 20 May 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "clocks data makers ozempic patients prove report slower unreviewed zepbound",
+      "headline": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Daily"
+      ],
+      "newest": "2026-10-08T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWdRemw2QjhWUTIwcDdFZy1vZC1SV0FWUEdtTThJUllqMERSdU1jNk1KQ195MXBZWHBVRmQ4NHQ1RlJNNTZJUXIxTGNLWUU0WVQ0T2tUazJSWFFkLVVGVXBJZTcxdmdQMnphTFFCZEl4QjFpdnEweWVwb3hGVU5YVFl0N19xeGs?oc=5",
+          "source": "Medical Daily",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2613,7 +2613,7 @@
       "topic": "healthy hsrc standard supports times",
       "headline": "HSRC supports healthy aging - Times-Standard",
       "category": "general wellness",
-      "score": 4.79,
+      "score": 4.45,
       "mention_count": 1,
       "source_count": 0,
       "sources": [],
