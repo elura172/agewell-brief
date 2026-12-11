@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "6014f759de7f8e54b66d26c5": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "Broad systematic review summarizing well-established dietary patterns (Mediterranean, DASH, MIND). Lacks a granular, novel biophysical or molecular mechanism and represents incremental synthesis of existing literature.",
+      "angle": "Why clinical trial design in nutritional cognitive research struggles to establish direct physiological causality.",
+      "mode": "agent"
+    },
+    "16844842a959ec009d243b36": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "narrative_review",
+      "reason": "General narrative review on protein nutrition and muscle aging. While it touches on anabolic resistance, it presents broad clinical advice rather than a specific new biological discovery.",
+      "angle": "Overcoming anabolic resistance: exact intracellular amino acid thresholds required to stimulate muscle protein synthesis in older adults.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Observational correlation between movement, sleep disruption, and dementia risk. Lacks a concrete, tested biological pathway to explain the observed statistical risk.",
+      "angle": "How actigraphy-measured circadian fragmentation impacts glymphatic clearance rates in older adults.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural_plant_biology",
+      "reason": "Focuses on microplastics and heavy metal toxicity in cucumber seedlings. Irrelevant to human aging, longevity, or clinical gerontology.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquaculture_environmental_ecotoxicology",
+      "reason": "Focuses on microplastic degradation and antibiotic bioaccumulation in marine fish (medaka). Irrelevant to human healthy aging or longevity.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Empty abstract provided in metadata. Title indicates an observational association between masticatory performance and disability/mortality without mechanism.",
+      "angle": "Trigeminal neural feedback and masticatory biomechanics in preserving cognitive reserve.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "clinical_case_report",
+      "reason": "Single-patient case report detailing severe hypernatremia in Alzheimer's disease. Demonstrates acute physiological crisis management rather than a novel aging mechanism.",
+      "angle": "Impaired osmoregulation and thirst signaling in advanced neurodegeneration: clinical red flags.",
+      "mode": "agent"
+    },
+    "68f4970404255d4bc39bb72c": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "microbiota_gut_brain_axis_mapping",
+      "reason": "Comprehensive mapping of neuroactive metabolites (SCFAs, GABA, tryptophan-derived indoles) generated during kombucha polyphenol biotransformation and their specific interactions with the gut-brain axis.",
+      "angle": "Fermentation biotransformation: How microbially derived tea polyphenol metabolites cross gut barriers to influence neurobehavioral pathways.",
+      "mode": "agent"
+    },
+    "7f9366a0d77bfebd54fb67eb": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "computer_science_ai",
+      "reason": "Computer science paper focusing on prompt optimization (APO) for large language models. Completely out of scope for biological aging and health.",
+      "angle": "None.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "68f4970404255d4bc39bb72c"
+  ],
+  "held_back": [
+    "6014f759de7f8e54b66d26c5",
+    "16844842a959ec009d243b36",
+    "d912f17a7ff6249399d4087c",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "b547f23a10cfee24fb9cc8ef",
+    "7f9366a0d77bfebd54fb67eb"
+  ],
+  "mode": "agent"
+}

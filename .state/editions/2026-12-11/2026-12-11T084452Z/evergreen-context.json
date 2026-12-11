@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "68f4970404255d4bc39bb72c",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "669f3413522efc26",
+        "source": "Dr. Roeland van Wijk (2014) — Light in Shaping Life: Biophotonics in Human Bio-Assessment",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 20
+      },
+      {
+        "source_id": "0ab8467caacde078",
+        "source": "Dr. Mae-Wan Ho (1993) — The Rainbow and the Worm: The Physics of Organisms & Living Rainbow H2O",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 19
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]
