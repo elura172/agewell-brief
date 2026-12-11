@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "16844842a959ec009d243b36",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "f6e42c8ae3c5b457",
+        "source": "Dr. Douglas C. Wallace (2005) — A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 34
+      },
+      {
+        "source_id": "c7c3927f5f0a450a",
+        "source": "Dr. Erwin Schrödinger (1944) — What Is Life? The Physical Aspect of the Living Cell",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 27
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "6014f759de7f8e54b66d26c5": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "systematic_review",
+      "reason": "This is a broad systematic review summarizing heterogeneous prospective cohorts and trials on established dietary patterns (Mediterranean, DASH, MIND). It lacks a single novel cellular mechanism or breakthrough finding, offering incremental synthesis rather than new primary biological insights.",
+      "angle": "Comparing how specific components of Mediterranean vs. MIND diets differentially impact distinct cognitive domains.",
+      "mode": "agent"
+    },
+    "16844842a959ec009d243b36": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "narrative_review",
+      "reason": "A high-level narrative review summarizing known concepts in protein nutrition, resistance exercise, and anabolic resistance in sarcopenia. Lacks fresh primary experimental data or a novel biophysical discovery.",
+      "angle": "Overcoming anabolic resistance: How precision timing and amino acid quality alter skeletal muscle proteostasis in older adults.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Observational reporting linking low physical activity and poor sleep to double the dementia risk. While relevant, it lacks specific cellular or physiological pathway resolution, fitting the pattern of routine epidemiological correlations.",
+      "angle": "The circadian-dementia axis: How sleep fragmentation and sedentary behavior accelerate neurodegenerative pathology.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "case_report",
+      "reason": "A single-patient case report detailing severe hypernatremia complicated by Alzheimer's disease. Highly specific clinical management scenario without broad biological or mechanistic novelty for healthy aging.",
+      "angle": "Electrolyte vulnerability in advanced dementia: Why blunted thirst signaling leads to catastrophic hypernatremia.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "livestock_aquaculture_study",
+      "reason": "Agricultural livestock study examining dietary resveratrol supplementation in Tibetan sheep. Restricted under rules holding back animal production, livestock, and commercial agriculture research.",
+      "angle": "Modulating ruminant gut microbial networks and mucosal tight junctions through polyphenol supplementation.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant_biology_environmental_toxicology",
+      "reason": "Environmental toxicity study investigating microplastics and cadmium co-exposure in cucumber seedlings. Contains zero human biology, aging, or healthspan relevance.",
+      "angle": "LA-ICP-MS imaging reveals tissue-specific accumulation patterns of microplastics and heavy metals in botanical models.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "marine_ecotoxicology",
+      "reason": "Marine biology study on microplastic aging and ciprofloxacin accumulation in medaka fish. Irrelevant to human longevity or geroscience.",
+      "angle": "Environmental aging of polyethylene microplastics amplifies antibiotic bioaccumulation in aquatic organisms.",
+      "mode": "agent"
+    },
+    "7f9366a0d77bfebd54fb67eb": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "computer_science_ai",
+      "reason": "Pure artificial intelligence/machine learning paper detailing prompt optimization (MEMO framework) for large language models. Completely outside the scope of biological aging and healthspan.",
+      "angle": "Leveraging memory-guided error momentum to reduce optimization noise in long-context AI reasoning.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty_text_observational",
+      "reason": "The candidate entry lacks abstract or summary text entirely, presenting only a title regarding masticatory performance and disability/mortality risk. Lacks clear biological mechanism detail.",
+      "angle": "Masticatory efficiency as a functional biomarker for mortality and cognitive decline in older adults.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "6014f759de7f8e54b66d26c5",
+    "16844842a959ec009d243b36",
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "7f9366a0d77bfebd54fb67eb",
+    "8dfea6330bdc6300c7e2f9a4"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
