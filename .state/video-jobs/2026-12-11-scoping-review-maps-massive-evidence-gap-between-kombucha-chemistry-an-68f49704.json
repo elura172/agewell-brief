@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function. A comprehensive mapping of fermented tea research exposes a stark divide between popular gut-brain claims and verified human neurobiology. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.mdpi.com/2072-6643/18/24/4165",
-  "trend": null,
+  "trend": {
+    "rank": 2,
+    "reader_visits": 45
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#6E9B77",
   "stroke_color": "#181A1B",

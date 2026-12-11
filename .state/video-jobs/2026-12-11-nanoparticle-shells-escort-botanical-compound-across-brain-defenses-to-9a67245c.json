@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Nanoparticle Shells Escort Botanical Compound Across Brain Defenses to Preserve Aging Memory. Encapsulating tenuifolin in synthetic polymer spheres helped the plant compound bypass metabolic barriers, calming microglial inflammation and protecting hippocampal synapses in aging mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.mdpi.com/2072-6643/18/24/4161",
-  "trend": null,
+  "trend": {
+    "rank": 4,
+    "reader_visits": 26
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
