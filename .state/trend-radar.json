@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-10T11:00:28.192405+00:00",
+  "generated_at": "2026-12-11T06:29:18.018954+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
     {
       "topic": "circadian disturbances frailty risk",
       "headline": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
       "category": "sleep health",
-      "score": 21.0,
-      "mention_count": 3,
-      "source_count": 3,
+      "score": 28.0,
+      "mention_count": 4,
+      "source_count": 4,
       "sources": [
+        "Frontiers",
         "Inside Precision Medicine",
         "Nature",
         "UT Southwestern"
@@ -22,6 +23,14 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMXpUYlRGc3lSNmF5LVYzS0p2UDJlckJIY0NTOW85Z2tnWlRseUJPcWo3eFhhRGdjM2oyRFVHZWxPY3ppZVlQLU9lYk9FbzJpdVQzSjdvMGpHRkpCdGdN?oc=5",
           "source": "Nature",
           "published": "Thu, 16 Nov 2023 08:00:00 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        },
+        {
+          "title": "Research advances in the study of sleep disorders, circadian rhythm disturbances and Alzheimer’s disease - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnRteFkyQzM2S2FRUVVGN1RWSmdYVy1jZ3hpcmI3dXY1anNCZFdKdGFNZncyOUtqZ2NEOWpIVmNaeUJ2a2M2ZTNvZUFPNWVLTGhRTF9SdXhRd211MmhzUHc4Y3lacWhTSXBkNzFaQ0pULU5xZmRJd29fbmV5aFNMWWJzbzZ0ZnNRNXFQcnJ1VzVtMEFEeEFqUUVfUQ?oc=5",
+          "source": "Frontiers",
+          "published": "Tue, 16 Aug 2022 07:00:00 GMT",
           "seed": "sleep health",
           "category": "sleep health"
         },
@@ -40,6 +49,54 @@
           "published": "Mon, 05 Jan 2026 08:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "1909 2026 advisory against consumption daily dietary food kirkland minerals multi product public purchase signature supplement unregistered vitamins warning",
+      "headline": "FDA Advisory No.2026-1909 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Product “KIRKLAND SIGNATURE Daily Multi Vitamins & Minerals Dietary Supplement” - https://www.fda.gov.ph/",
+      "category": "consumer safety",
+      "score": 24.71,
+      "mention_count": 4,
+      "source_count": 2,
+      "sources": [
+        "Pharmacy Times",
+        "https://www.fda.gov.ph/"
+      ],
+      "newest": "2026-12-10T08:30:11+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "FDA Advisory No.2026-1909 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Product “KIRKLAND SIGNATURE Daily Multi Vitamins & Minerals Dietary Supplement” - https://www.fda.gov.ph/",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNS1QxRnh0Ym9wV0wzTl83UmFFcnM2UTU5aUFBa2tLZUNsNHcxN0E4NmtxRjNSWWZPV01UVWR1MzZBVnllT21EdlNKek9hQkZJa2ozRFVIaXI4dU5ZeVEtNXBXc29YajBTTkktdnBTdEtOOEhWSzBBX0RnOVZZRzhHT2d2UkJPWEI3N2NmOFZleGgyWkhOaW4tbHVCSDRiYmhLdjRYVWx4bWVzd1N5ejZycmlKTFJLN2RiMmFHb290Ny1FYnQ5RHNWV2JZRVBPRm5neWRSZGhYT2Y4WURWd3NyR1dJZ0FxOUtyQi1zS1NEaUJ1aGcyaldLOGtZSmdnbFowclBWeVJPREZrT2lWMGotbHk0S2NWdHBySVRLM0gwVjdlM3ZBX09QcVhvSUJqMmhZcjdN?oc=5",
+          "source": "https://www.fda.gov.ph/",
+          "published": "Thu, 10 Dec 2026 08:30:11 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        },
+        {
+          "title": "FDA May Relax Dietary Supplement Warning Label Rules: Implications for Public Health - Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2pTd2g1QVVnTVVrYjRSLUV1ZVBiVU1PeG52dGdFNVk2REE3QzJCUTZSazRPX3o0NjFEa2hCZ3p4X2wwWXhadk9VTl91NktobmdPVi1tTy1WODJvUVVNR2dNT01yaDEtT1dkNnFQLVQ5ejdjNWtNRmRZNURfelJ2a0k4NE1vWG9POGZNWUhZa05kcVlNWGt1cWRjbWk2UFR3Wm04SmZ1WmI5UHM3dk9qaVpLMW93bjFNTXc?oc=5",
+          "source": "Pharmacy Times",
+          "published": "Fri, 02 Jan 2026 08:00:00 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        },
+        {
+          "title": "FDA Advisory No.2026-1814 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Product/ Food Supplement “L’S GOVIPOLA INTEGRATED FARM Oatmeal Cookies” - https://www.fda.gov.ph/",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPYWxQWG9KT3NzY0UwMUtoWXd5MFpSSDU0ckJTNTN6SVVKWTZNSlc3dHViZHVsSVAwNnR6aEJrclZYTFNIR1dZaVo5OUpjT3hjLWpVZkdaZlpYS3FId19tN0Z2eVlhNWtBYzEtZnU1VEI4V3BWZ1RqT2RSSnUtTHB3eXNSZ0dMVTh3U3JOdGg1a3dydTRmd1dmeEJqZE9QVzhRUFBiR3d2a1JpcmNudDRJTXNpMjloTXJ2RjZIQTNhTEdUOUJWRXItQzRsS2JRR0tvM0NNMDcyVFo3TkN6S3hqNHlzanhWbFpGV09JWGx4VHhLRU9OZEJSUkdyLW1NOVNhMnlHRTV0ekNOR1BrMUpqUkxnWHJ0QmF3akhscE9aOWRvRzlXWFdKZw?oc=5",
+          "source": "https://www.fda.gov.ph/",
+          "published": "Mon, 23 Nov 2026 03:02:09 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        },
+        {
+          "title": "FDA Advisory No.2026-1445 || Public Health Warning Against the Purchase and Consumption of the Unregistered Dietary Supplement “HONEST GLOW THE HAPPY BARLEY Dietary Supplement” - Food and Drug Administration - https://www.fda.gov.ph/",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdGZFak5tTXhTSk1RSm1MOHdGa0xMblFuSGJqck94dnJyN2xsRXRQVXhVekdDOTZOSk40Y0dkVm11SWtpREZ5elVua2NiUXpZUi1obW1QRmNSTlhnc3BXX0dqdDFZRk55WEQwajFIODNTeExEcXpuTzZXYzFfT0hJZEYwM0VpdUUwekFfRE54ZUt4STg5bTRUVk1tc0tnWnM0ckhOTGcwdGxOejJrYWx2bTI1OUJEMC1YVDFDblEyM0tTeG9kTlc0Qnk1eVFYYVRUWnk2SnZSZEJRcGNHTkYwc2IyT1BXOWozdDBxTndRd3ZzbDhKZVJKWHdNbEtnbXNBaDF0TFBVRFBDOWlJTkRNdFI0TFRZYmxTUHpnY1pBbG8?oc=5",
+          "source": "https://www.fda.gov.ph/",
+          "published": "Wed, 07 Oct 2026 01:55:38 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
         }
       ]
     },
@@ -85,47 +142,6 @@
       ]
     },
     {
-      "topic": "biological help hours night sleeping slow want your",
-      "headline": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
-      "category": "sleep health",
-      "score": 21.0,
-      "mention_count": 3,
-      "source_count": 3,
-      "sources": [
-        "Healthline",
-        "ScienceAlert",
-        "Verywell Health"
-      ],
-      "newest": "2026-06-07T07:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "Want to Slow Your Biological Aging? Sleeping 6.4 to 7.8 Hours a Night May Help - Healthline",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0pDLUg1UHFrYk9DanE2bTBNM0tpRGFFYW51NVdtaGtiWk1feGZ5a1hZNkNEcS12ZU5Ddm5lQTMyMUNkWndYV2V0RkM0dlVXZWl0Y0k4VVRZVmFuWGwwTF9NQzN6dGwxaUFXV1NqV2tWeXk5bGtxSzJSdHp2bldoR2NPUXg0WmRicEUyNmdvbkxtSGZmR2YwWA?oc=5",
-          "source": "Healthline",
-          "published": "Sat, 16 May 2026 07:00:00 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
-        },
-        {
-          "title": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45RFNpSXJ4bENSUjhPaFAwUlR4eGxZVGpZYlBKN29nVUtfT3JUS3hBTWFLcVpwZC0tVE04RmRPaVZnejZyQ1VKajdGR0Q5Rk9DcTl3WmE0M3pQUlMxZkVVcmhrVXRRYkhnTjZWbE5ubzN2dw?oc=5",
-          "source": "Verywell Health",
-          "published": "Sun, 07 Jun 2026 07:00:00 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
-        },
-        {
-          "title": "Your Daily Rhythms May Help Slow Biological Aging, Study Suggests - ScienceAlert",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjdmZzR3eVJISThQSTNDSHNVMDFuLUpsbDFMWnFOcnU4Z2ZTcWpfWHNWTl9WMTdXXzY3NW1KNll5ZkZVX3NpU2o3WmtLWE5TWHlkdFJ1TGtheWpXQXJjSVF0blNNZThJVF9KYWFTekIzbDZqUHhvWU13MER1YXN5VVZyeG5FOWhOUEJNWEFlczZlTkhRZF9Lbg?oc=5",
-          "source": "ScienceAlert",
-          "published": "Thu, 21 May 2026 07:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
       "topic": "affect brain circadian disrupted might rhythm",
       "headline": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
       "category": "sleep health",
@@ -162,6 +178,46 @@
           "published": "Fri, 17 Apr 2026 07:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "benefits beyond cedars loss sinai today weight",
+      "headline": "TODAY.com: GLP-1 Health Benefits May Go ‘Far Beyond’ Weight Loss - Cedars-Sinai",
+      "category": "metabolic health",
+      "score": 18.0,
+      "mention_count": 3,
+      "source_count": 2,
+      "sources": [
+        "AAMC",
+        "Medical News Today"
+      ],
+      "newest": "2026-09-10T07:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "TODAY.com: GLP-1 Health Benefits May Go ‘Far Beyond’ Weight Loss - Cedars-Sinai",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXotZDJqTTdxaWdTM2U2TlNnZnJfRER2alBOWWJ2Qkc4ME1kZy1QSC1uOUYwYUpHbVhGY0JCamJCYjhuRjBMNkt0LTl2Y3VsLXptakJybURoVnVNNGdyWmM1UDdjNXNjZ0Y0bnYyM3ZrYWhjdWh3akVyOGk3T2tuMl9lNEF3UFJtb1FEdFZZZ25xTDZRUTF2akNMUXM4SjR6?oc=5",
+          "source": "",
+          "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        },
+        {
+          "title": "Semaglutide and aging: New study finds benefits beyond weight loss - Medical News Today",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1ZqUkFvVU9oem40S19KaWh0Rm4tdXBocThqbDhmcDJ3N1ZZMVhCaEVHSnpWT3ZZYUFCdm94anprZGN2cDRhakJRM2lORzlSVi01VldpRFZJbEF0LW9YZTBuWGxXY05ONzEzcFZmekxCZm1EcTFxWXJTdmJEMm5EczVIVjBHc0hZaVpqTlB4dkJQSHloTFQ3ZVFn?oc=5",
+          "source": "Medical News Today",
+          "published": "Tue, 09 Jun 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        },
+        {
+          "title": "Are GLP-1 weight-loss drugs safe for older adults? - AAMC",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9udGc5dUIyZjUxX19FZThPYjZ4dktqd2pNbHpUano0dUh6dEdpQkZDanVqVlBhclZuOVdpYkVsdXRBVGFhdE8wb19URC1ERlJqREFOWWFrTWVwWHRmUnNIekNYVnp4cnVMcHZROUlzakRCcTRSbWVlOGR4QQ?oc=5",
+          "source": "AAMC",
+          "published": "Tue, 02 Dec 2025 08:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
         }
       ]
     },
@@ -230,6 +286,38 @@
       ]
     },
     {
+      "topic": "balance daily four improves minute strength workout",
+      "headline": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
+      "category": "mobility",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "The Brighter Side of News",
+        "The Pennsylvania State University"
+      ],
+      "newest": "2026-06-26T07:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Four-minute daily workout improves strength, balance in older adults - The Pennsylvania State University",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE9lUDlWTF84VWdfVHV6c0NjSi1BbnhKZTBIeE9xdDg0MUx1ZEw5QXRneWE5SGpMenUxaW44czhrNGhNNFRJZFNTNElfWC00R1NqMVpqWFRtUk95Q0ZVbnRwSGkzem5ibnFfU0g0ZVFGOFU4aG1tV3hLbDZ4RU1KM0JRS3VpQ2lrZ3c4blZXc3drN19vcDZ6S3p5RWo1QWt6NG1Oak1mZw?oc=5",
+          "source": "The Pennsylvania State University",
+          "published": "Tue, 09 Jun 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        },
+        {
+          "title": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalJwcnluNFYxNWctSXQzdGMzdGVpUzVlc0NaS3hWUThQUnhCWVlObGxhWmpNVUwyel92M01BekJEWDRVdXFtR1lYaHVLQmFBbmJfNUR6cHVtclAxY2RMeGRQWmprRUJXRHIxV0VlMnhFcDBoMEhqQWNGSG5tZzRoYmIyS2dMZHZUSGhrSXpOWDV4OXRNMVoxUkptVElueDRBM0hmTURfM0VVcjNUT2Zr?oc=5",
+          "source": "The Brighter Side of News",
+          "published": "Fri, 26 Jun 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        }
+      ]
+    },
+    {
       "topic": "based binghamton evidence falls help intervention prevent program researchers",
       "headline": "Binghamton researchers help older adults prevent falls with an evidence-based intervention program - Binghamton University",
       "category": "mobility",
@@ -262,111 +350,15 @@
       ]
     },
     {
-      "topic": "backed daily four improve minute mobility science strength that workout",
-      "headline": "The science-backed four-minute daily workout that can improve strength and mobility - The Independent",
-      "category": "mobility",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "The Brighter Side of News",
-        "The Independent"
-      ],
-      "newest": "2026-11-11T08:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "The science-backed four-minute daily workout that can improve strength and mobility - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVdGTzBXd0UyeEVvTWxlZEVka0lkRTJRVlFIU1BIRWtHRVZKSXVTaUdRazV0UFQ5WFY3ZWdfTi1mQUZ6UEItOU51ZHY2TC1CSnVJTkNWeU5lWGNXQ1k1QnBtM0RrTE4wa2doQU9lYlJwOHBXNWRUNTdFNzd3TGZiMmNqWkI2RVlBVXpkOHczUXItNGtyUG44WnlKMGplQlJFU0NNcHZB?oc=5",
-          "source": "The Independent",
-          "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        },
-        {
-          "title": "Four-minute daily exercise boosts strength and mobility in older adults - The Brighter Side of News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalJwcnluNFYxNWctSXQzdGMzdGVpUzVlc0NaS3hWUThQUnhCWVlObGxhWmpNVUwyel92M01BekJEWDRVdXFtR1lYaHVLQmFBbmJfNUR6cHVtclAxY2RMeGRQWmprRUJXRHIxV0VlMnhFcDBoMEhqQWNGSG5tZzRoYmIyS2dMZHZUSGhrSXpOWDV4OXRNMVoxUkptVElueDRBM0hmTURfM0VVcjNUT2Zr?oc=5",
-          "source": "The Brighter Side of News",
-          "published": "Fri, 26 Jun 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "claims companies dietary drug issues letters supplement warning",
-      "headline": "FDA Advisory No.2026-1445 || Public Health Warning Against the Purchase and Consumption of the Unregistered Dietary Supplement “HONEST GLOW THE HAPPY BARLEY Dietary Supplement” - Food and Drug Administration - https://www.fda.gov.ph/",
-      "category": "consumer safety",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Legal 500",
-        "https://www.fda.gov.ph/"
-      ],
-      "newest": "2026-10-07T01:55:38+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "FDA Issues Warning Letters To 7 Dietary Supplement Companies For Drug Claims - Legal 500",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSGpONG9fZ1U1bW5RM191eUtHTjJTXzJ1ZE81QTZndFh5bUdlbjhQcVJhMUgzWHpfbExSdWhuYWNSa1FlQm5VVFotdXZnSFdKYzY1REpqdm54dGVBWlN0YWZRNEpLWVlwcGhMZmVzSTN3YUVMdHI5VzZxckJKMVRCeDk3S3dfdFh6YVBwTHNUQ0xlbWhNR3J3WWk2akg5UTNjNEEtcmdZYjl3b0ZWd1BrWTVwckM5YUhKNUI4MEtPSkVYLWJjd2hibTZoYWxiWUZCTXpFYTFZekZNTXNtZjNIempLNkNqcXYxZlZVQlRhQWtzQjYwaExR?oc=5",
-          "source": "Legal 500",
-          "published": "Sat, 19 Sep 2026 20:05:40 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        },
-        {
-          "title": "FDA Advisory No.2026-1445 || Public Health Warning Against the Purchase and Consumption of the Unregistered Dietary Supplement “HONEST GLOW THE HAPPY BARLEY Dietary Supplement” - Food and Drug Administration - https://www.fda.gov.ph/",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdGZFak5tTXhTSk1RSm1MOHdGa0xMblFuSGJqck94dnJyN2xsRXRQVXhVekdDOTZOSk40Y0dkVm11SWtpREZ5elVua2NiUXpZUi1obW1QRmNSTlhnc3BXX0dqdDFZRk55WEQwajFIODNTeExEcXpuTzZXYzFfT0hJZEYwM0VpdUUwekFfRE54ZUt4STg5bTRUVk1tc0tnWnM0ckhOTGcwdGxOejJrYWx2bTI1OUJEMC1YVDFDblEyM0tTeG9kTlc0Qnk1eVFYYVRUWnk2SnZSZEJRcGNHTkYwc2IyT1BXOWozdDBxTndRd3ZzbDhKZVJKWHdNbEtnbXNBaDF0TFBVRFBDOWlJTkRNdFI0TFRZYmxTUHpnY1pBbG8?oc=5",
-          "source": "https://www.fda.gov.ph/",
-          "published": "Wed, 07 Oct 2026 01:55:38 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        }
-      ]
-    },
-    {
-      "topic": "dietary implications label public relax rules supplement warning",
-      "headline": "FDA May Relax Dietary Supplement Warning Label Rules: Implications for Public Health - Pharmacy Times",
-      "category": "consumer safety",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "NBC News",
-        "Pharmacy Times"
-      ],
-      "newest": "2026-01-02T08:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "FDA May Relax Dietary Supplement Warning Label Rules: Implications for Public Health - Pharmacy Times",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2pTd2g1QVVnTVVrYjRSLUV1ZVBiVU1PeG52dGdFNVk2REE3QzJCUTZSazRPX3o0NjFEa2hCZ3p4X2wwWXhadk9VTl91NktobmdPVi1tTy1WODJvUVVNR2dNT01yaDEtT1dkNnFQLVQ5ejdjNWtNRmRZNURfelJ2a0k4NE1vWG9POGZNWUhZa05kcVlNWGt1cWRjbWk2UFR3Wm04SmZ1WmI5UHM3dk9qaVpLMW93bjFNTXc?oc=5",
-          "source": "Pharmacy Times",
-          "published": "Fri, 02 Jan 2026 08:00:00 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        },
-        {
-          "title": "FDA says it may relax warning label rule for dietary supplements - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2c3M2ZSZF9YTlNvdVd4Z19nc0xETVFDbHBEMjlCYUMxLUdTQ3ZJRkhfaFl0ZTNGYTZNREJ2MEJtOC1qUjRRMDJwZjB3VmxtcWt2Yk9wRzBOMW1VU1Y4WEdsZmFMa0liVWxOWWpjaGZOX1J6VG9wME5nSWVPLWlNdHFET3RrenNPckxXQUR5cElCTHUyZzNJUDlRUm5FUF9HZ21uUA?oc=5",
-          "source": "NBC News",
-          "published": "Mon, 15 Dec 2025 08:00:00 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        }
-      ]
-    },
-    {
       "topic": "everything experts know need",
-      "headline": "What older adults need to know before taking a GLP-1 medication to lose weight - CNN",
+      "headline": "What older adults need to know before taking a GLP-1 medication to lose weight - WPSD Local 6",
       "category": "general wellness",
       "score": 14.0,
       "mention_count": 2,
       "source_count": 2,
       "sources": [
-        "CNN",
-        "Fortune"
+        "Fortune",
+        "WPSD Local 6"
       ],
       "newest": "2026-07-01T07:00:00+00:00",
       "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
@@ -380,9 +372,9 @@
           "category": "general wellness"
         },
         {
-          "title": "What older adults need to know before taking a GLP-1 medication to lose weight - CNN",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ablYyZ0lwWTByWFFEY3FyNERNR01yR1Fkb1lWeEIyV08tTTBYWkRPZnYzV0hxc2haMGFRbWNaQWtTeTBOQzFMOThtV1EtODVaQ3lxVkd4cnZiUkl6cDhEdTZMaWhITklyTnUzN0dXVFRWVlM3aFE?oc=5",
-          "source": "CNN",
+          "title": "What older adults need to know before taking a GLP-1 medication to lose weight - WPSD Local 6",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS1o1eFRtUzR4MXlIYmw3dEx5U2RWTEZjbXZlRGk0aWRXMkp4Y3M2V2N2OFJQT2xmZzJxc3otdWUzRndfRG1OM3ZrMUJKNDRfNVY2d3RYMVV0bmIwSkV5N2Q3elFpUkJ0TE1Menlsejh1T29PMGc0YVpTZV84S2ExUVdlZWR4VDcyTEFVUENrVUd4ZzdMUjRKSWRHb21XbktjVnpuc0dXRGZNcGtnYTFXZDVjaWVuTUtKT2I0bHlydmkxdktHMmFqYzVxT2tDVDZVSENqSEhKTkZmZ2tJRnk1NVE3SUdfUlVPbzlsR3dpWWJxdw?oc=5",
+          "source": "WPSD Local 6",
           "published": "Wed, 01 Jul 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
@@ -416,6 +408,38 @@
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhMUdOUnd0eEVxaW9rX1piX21TTUdON2FRX2wyYmRSWG9TZmVQTkwzY21RR2h3NTQyV2J3LXNGU3NnZU13eWREWExuZ08wZ05mLXhJdVJiQnVLS2Q2RzE5N19qNTRWbVRPNXhXSmsxbFExWWlWYk9sSw?oc=5",
           "source": "Neuroscience News",
           "published": "Wed, 13 May 2026 07:00:00 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "help hours night research shows sleeping slow",
+      "headline": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
+      "category": "sleep health",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Healthline",
+        "Verywell Health"
+      ],
+      "newest": "2026-06-07T07:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45RFNpSXJ4bENSUjhPaFAwUlR4eGxZVGpZYlBKN29nVUtfT3JUS3hBTWFLcVpwZC0tVE04RmRPaVZnejZyQ1VKajdGR0Q5Rk9DcTl3WmE0M3pQUlMxZkVVcmhrVXRRYkhnTjZWbE5ubzN2dw?oc=5",
+          "source": "Verywell Health",
+          "published": "Sun, 07 Jun 2026 07:00:00 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
+        },
+        {
+          "title": "Want to Slow Your Biological Aging? Sleeping 6.4 to 7.8 Hours a Night May Help - Healthline",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0pDLUg1UHFrYk9DanE2bTBNM0tpRGFFYW51NVdtaGtiWk1feGZ5a1hZNkNEcS12ZU5Ddm5lQTMyMUNkWndYV2V0RkM0dlVXZWl0Y0k4VVRZVmFuWGwwTF9NQzN6dGwxaUFXV1NqV2tWeXk5bGtxSzJSdHp2bldoR2NPUXg0WmRicEUyNmdvbkxtSGZmR2YwWA?oc=5",
+          "source": "Healthline",
+          "published": "Sat, 16 May 2026 07:00:00 GMT",
           "seed": "sleep and biological aging",
           "category": "sleep health"
         }
@@ -484,33 +508,33 @@
       ]
     },
     {
-      "topic": "benefits beyond cedars loss sinai today weight",
-      "headline": "TODAY.com: GLP-1 Health Benefits May Go ‘Far Beyond’ Weight Loss - Cedars-Sinai",
-      "category": "metabolic health",
+      "topic": "balance cedars exercises mobility seniors sinai strength",
+      "headline": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
+      "category": "mobility",
       "score": 11.0,
       "mention_count": 2,
       "source_count": 1,
       "sources": [
-        "Medical News Today"
+        "Fit&Well"
       ],
-      "newest": "2026-09-10T07:00:00+00:00",
+      "newest": "2026-10-13T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "TODAY.com: GLP-1 Health Benefits May Go ‘Far Beyond’ Weight Loss - Cedars-Sinai",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXotZDJqTTdxaWdTM2U2TlNnZnJfRER2alBOWWJ2Qkc4ME1kZy1QSC1uOUYwYUpHbVhGY0JCamJCYjhuRjBMNkt0LTl2Y3VsLXptakJybURoVnVNNGdyWmM1UDdjNXNjZ0Y0bnYyM3ZrYWhjdWh3akVyOGk3T2tuMl9lNEF3UFJtb1FEdFZZZ25xTDZRUTF2akNMUXM4SjR6?oc=5",
+          "title": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVJqOHVNWGk0ejMwZTFYNHoxTFNmQmhMejA5U2lXTEtVQ1RMZ1c3NWE1Mlo5V0ZyWFlpZVc1YUs0b2Y4X3dFY0ZZZ0NOY0VMUkk4X3FMekozNkwybjlJNEV1SjkzNWY0ZDJQd21ZSFV0Si1QWVVJNmowOHUtVWJxdDZ6MVE5LXpXb3phVXFQVEM4U1pRdGpVN1hCa01odDRVYWV3VEdGWHhkLV8xY1MyYUJQRQ?oc=5",
           "source": "",
-          "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
+          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
         },
         {
-          "title": "Semaglutide and aging: New study finds benefits beyond weight loss - Medical News Today",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1ZqUkFvVU9oem40S19KaWh0Rm4tdXBocThqbDhmcDJ3N1ZZMVhCaEVHSnpWT3ZZYUFCdm94anprZGN2cDRhakJRM2lORzlSVi01VldpRFZJbEF0LW9YZTBuWGxXY05ONzEzcFZmekxCZm1EcTFxWXJTdmJEMm5EczVIVjBHc0hZaVpqTlB4dkJQSHloTFQ3ZVFn?oc=5",
-          "source": "Medical News Today",
-          "published": "Tue, 09 Jun 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
+          "title": "A trainer who specializes in working with seniors shares a “simple and safe” daily workout to improve balance, strength and mobility at home - Fit&Well",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeDVWMktfU3N6WEpJYzNBQ29kMW1SeDl3Q0VIcHN5ZGJoUUZ3bE1ibFczUHpUN19HU1FjczJSQUZxenhJR0VrRzExRTBKQlRZa1N6NmhxS2dCSGpIVmR2MDQ0dDFtd0x3Tkh4cnkwMFJlWjhocWFoVl90OEhsbHJwWXNCbDlZYW02enlsMXYwWjY1VWJraUNGV19qZnRpZUROcFozNElDSHRzZUcxd2JkMTU5d1lnd2IwQVFHY3piZnBUQ183YUZBOHNvUWJwYXNuNThoQVF2dld3SWx5SEU4N3FFNVUxeElRMzl6YTh2TEZid1ZIMEZqX0kyOVl0eElLWG1QRm0tZk5wYXBuYXZXRGphVm9Pdw?oc=5",
+          "source": "Fit&Well",
+          "published": "Thu, 05 Mar 2026 08:00:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
         }
       ]
     },
@@ -572,6 +596,29 @@
           "source": "Mexico Business News",
           "published": "Mon, 05 Jan 2026 08:00:00 GMT",
           "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "healthy physical programs strengthen therapists",
+      "headline": "How Physical Therapists Can Strengthen Healthy Aging Programs - The National Council on Aging (NCOA)",
+      "category": "general wellness",
+      "score": 10.66,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The National Council on Aging (NCOA)"
+      ],
+      "newest": "2026-12-10T17:40:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "How Physical Therapists Can Strengthen Healthy Aging Programs - The National Council on Aging (NCOA)",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdG1wdFdKaGo5OXg3R0FHRmdiR3dEVUtHcGhYenl1Y2hFbVgtUjdRN3EweFFGNlNzaDZLdjNtWWF0ZEpENmNOaTVBanhueFRLVWVmWFN2d3VYMEVObHlVTld6S3ptb1N5ZmFtRmNyQWY0RkhFTXcxa3pIM1pPMW82a0ZtYXhaSTJXSllaaDM1c0QxZnp0Um9ReTFqMXhsdGhTdGlJQ0gzMG45OVJU?oc=5",
+          "source": "The National Council on Aging (NCOA)",
+          "published": "Thu, 10 Dec 2026 17:40:00 GMT",
+          "seed": "healthy aging",
           "category": "general wellness"
         }
       ]
@@ -761,29 +808,6 @@
       ]
     },
     {
-      "topic": "awards million more nutrition services strengthen than",
-      "headline": "HHS Awards More Than $3 Million to Strengthen Nutrition Services for Older Adults - HHS.gov",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "HHS.gov"
-      ],
-      "newest": "2026-11-17T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "HHS Awards More Than $3 Million to Strengthen Nutrition Services for Older Adults - HHS.gov",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzg4clRmcmhSOU1YU2p2UWQ4VUhmcHRkU05tc1ltQjNzUUxlQzI3c1ItYUpoNEduSHR3SDhndTBBcWFhSkstaTlfM2o1SllrdTNlS3lBNUdJOVl4THE3Yi1GdUJMcEg3ZDJ1ZTkyNkx0T3VXdkpvbWNQUzlZcWJ6ZEQ2eE02MGtGX3V5VFpmWnpTUQ?oc=5",
-          "source": "HHS.gov",
-          "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "blood cognitive decades elevated function levels linked memory midlife over sugar worse",
       "headline": "Elevated blood sugar levels over decades linked to worse midlife memory, cognitive function - www.heart.org",
       "category": "brain health",
@@ -830,6 +854,29 @@
       ]
     },
     {
+      "topic": "alzheimer decline fish prevent related supplements",
+      "headline": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
+      "category": "brain health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Keck Medicine of USC"
+      ],
+      "newest": "2026-06-18T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkdyLXc2aGFrSG4zRklEZHVGbWMxeXZOekwxX01uWlE4STBtY3NnQWhacU5HMUtNNk9sT292cV8wMXc3Rm1JMERNRWJqaU9xdXp1T0xwTjdGcU5hZklNR0xhanpfcElwSlJ5eTBZSkpOSTZKSlVxMmQxODhUcXItam5UajJqWDZvN0lFVGJ3R3pLMURzR3lEcUVn?oc=5",
+          "source": "Keck Medicine of USC",
+          "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "seed": "brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
       "topic": "cognitive delay dementia function help protect vitamin",
       "headline": "Can vitamin D protect cognitive function, help delay dementia? - Medical News Today",
       "category": "brain health",
@@ -870,29 +917,6 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmNsWGsxZC1tZTZ3NjZPWHJtcFpKWHdpVGpZSTBLcXF6STBhck1iZkEya2ZpMHVmQm90RU8yWGE2T2FzcXFFNzNaQnVhbWJUT2FraEVLb3htWG1sc2ZmQWJBZ0U5eEt6NXVUM19lMGFzSU5CNmRmTDdxdHg5alQ1YW1GVmpLZWtXcV9rZFNIcE5TUQ?oc=5",
           "source": "AAIC",
           "published": "Mon, 13 Jul 2026 11:00:25 GMT",
-          "seed": "brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
-      "topic": "alzheimer decline fish prevent related supplements",
-      "headline": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
-      "category": "brain health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Keck Medicine of USC"
-      ],
-      "newest": "2026-06-18T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkdyLXc2aGFrSG4zRklEZHVGbWMxeXZOekwxX01uWlE4STBtY3NnQWhacU5HMUtNNk9sT292cV8wMXc3Rm1JMERNRWJqaU9xdXp1T0xwTjdGcU5hZklNR0xhanpfcElwSlJ5eTBZSkpOSTZKSlVxMmQxODhUcXItam5UajJqWDZvN0lFVGJ3R3pLMURzR3lEcUVn?oc=5",
-          "source": "Keck Medicine of USC",
-          "published": "Thu, 18 Jun 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
         }
@@ -1060,29 +1084,6 @@
       ]
     },
     {
-      "topic": "does science sleep understanding work",
-      "headline": "How Does Sleep Work? Understanding the Science of Sleep - Sleep Foundation",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Sleep Foundation"
-      ],
-      "newest": "2026-07-21T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "How Does Sleep Work? Understanding the Science of Sleep - Sleep Foundation",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90WTAtbGg3T3pERThQYmZRd24zYWVKVFBXNTNHZ1JBazV2RlAySERxSUVKck5IWUM5amRoVDBoalV5YlpONWNVWWxSOUIxd0FuMzh0em1jUTZvOTA?oc=5",
-          "source": "Sleep Foundation",
-          "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "brain circadian clocks internal resilience rhythms shape",
       "headline": "Internal Clocks: How Circadian Rhythms Shape Brain Resilience - Simon Fraser University",
       "category": "sleep health",
@@ -1244,6 +1245,29 @@
       ]
     },
     {
+      "topic": "drugs executive explores hanmi healthy obesity potential",
+      "headline": "Hanmi executive explores obesity drugs' potential for healthy aging - Chosunbiz",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Chosunbiz"
+      ],
+      "newest": "2026-12-04T06:11:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Hanmi executive explores obesity drugs' potential for healthy aging - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnpXRzlNNmxXNUtRNzI4WFZIMGpCQzBfVGlDOUF3ZXVSYTd5UjJJTENFR1FLSnE3RFQxM1FmUWpfdFFuTm1ESEVwMjR3NU9uMWlac2VzS3lkNjFyWlQ1TGtLRzVFR2luQXMzY0hQaEc2SkZTd3E3d1dwT2hHRWFlbNIBlAFBVV95cUxPQmhnZGhmZXlMQ0xqT0FNSkFVdXZvSndjVV9HNm9iZFFKVnBVbEY2NnUzSzVsY2hKRU5kNkVNbk9KZjF1c2VLQ2Q1OF9KeWtPNFZPX2h6Q2V0Z09mbGxtdVBzZGRBNGd6RVVUMmdIVEZPSEY0UTBmVkhqNmFVTGdTWWdlWXBqdW9zMUJ5RERnRlhFSElX?oc=5",
+          "source": "Chosunbiz",
+          "published": "Fri, 04 Dec 2026 06:11:00 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
       "topic": "brain danger hidden might process speeding sugar your",
       "headline": "Hidden Brain Danger: Why Sugar Might Be Speeding Up Your Aging Process - Futura, le média qui explore le monde",
       "category": "metabolic health",
@@ -1267,6 +1291,29 @@
       ]
     },
     {
+      "topic": "cardiovascular changes glucose hyperglycemia metabolism related risk",
+      "headline": "Age-Related Changes in Glucose Metabolism, Hyperglycemia, and Cardiovascular Risk - American Heart Association Journals",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "American Heart Association Journals"
+      ],
+      "newest": "2025-12-08T19:12:45+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Age-Related Changes in Glucose Metabolism, Hyperglycemia, and Cardiovascular Risk - American Heart Association Journals",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NY2YzcFZGTU50UlFpNWk1VWlOVVNpOUo5WDZBb2s0X3YxSURpdUZwbG5ia0tzNHQtVmxRZ0I3cFJXWUxyQTJtTFVpYldGalJPSVIzeEtkaTFla0lhTFRUa0tsWlVOX1hXWXgxSlQzOUFFOUtWTjdFU3MyaVJqUQ?oc=5",
+          "source": "American Heart Association Journals",
+          "published": "Mon, 08 Dec 2025 19:12:45 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
       "topic": "2025 cell effects glucose lien lipid metabolism mice",
       "headline": "Effects of Aging on Glucose and Lipid Metabolism in Mice - Lien - 2025 - Aging Cell - Wiley Online Library",
       "category": "metabolic health",
@@ -1284,6 +1331,29 @@
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5ZDhzbzh3a21rWW53RUxkWnRpc01kTmlYVWU5dEtOSkRNOHZUeTF5SGR1YU5VcEc2NVc3VE16QkV1cHBEV2EydzNRY2R0YnBCRTYzOFpRZUkxdXotOVFXUU1hM004TGc2WEJJ?oc=5",
           "source": "Wiley Online Library",
           "published": "Fri, 27 Dec 2024 08:00:00 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "find itself ozempic scientists slow",
+      "headline": "Scientists find Ozempic may slow aging itself - Science Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Science Daily"
+      ],
+      "newest": "2026-09-12T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Scientists find Ozempic may slow aging itself - Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94WFFxbEJpWXBrMHdMVE1VYWMzaVNINVVWYUdfUW1meHFHajQtdzZKaWo4ZGdUbEJnRlpXNUZyeGtSZ3poaDNUenIzbmZhYlNfUjV6RU9mNEhELUFJOXJ3NzA1U3hhTUtCMnJ4LVo1WQ?oc=5",
+          "source": "Science Daily",
+          "published": "Sat, 12 Sep 2026 07:00:00 GMT",
           "seed": "metabolic health",
           "category": "metabolic health"
         }
@@ -1336,75 +1406,6 @@
       ]
     },
     {
-      "topic": "find itself ozempic scientists slow",
-      "headline": "Scientists find Ozempic may slow aging itself - Science Daily",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Science Daily"
-      ],
-      "newest": "2026-09-12T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Scientists find Ozempic may slow aging itself - Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94WFFxbEJpWXBrMHdMVE1VYWMzaVNINVVWYUdfUW1meHFHajQtdzZKaWo4ZGdUbEJnRlpXNUZyeGtSZ3poaDNUenIzbmZhYlNfUjV6RU9mNEhELUFJOXJ3NzA1U3hhTUtCMnJ4LVo1WQ?oc=5",
-          "source": "Science Daily",
-          "published": "Sat, 12 Sep 2026 07:00:00 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "artificial diabetes implications review sweeteners",
-      "headline": "Artificial sweeteners and their implications in diabetes: a review - Frontiers",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Frontiers"
-      ],
-      "newest": "2024-06-24T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Artificial sweeteners and their implications in diabetes: a review - Frontiers",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVdjR3hSc1hscTlJVUVUZVRXbDFRYXduYi1UXzZKYjVkQ1NlWVJsU05nd1VoekxPbFd5Z1huVVZwS1p4bDM4RDlxSXBncEZuVUJlSm1MR2Utc3Z2V01GMzFFRi10Z2dEZjZGRnB0RzRLOGFIUWthajFtU1NTSnRYREFpSGEwdVhjeHVtYUVWNA?oc=5",
-          "source": "Frontiers",
-          "published": "Mon, 24 Jun 2024 07:00:00 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "diabetes novel obesity peptide promise shows therapy treating",
-      "headline": "Novel Peptide Therapy Shows Promise for Treating Obesity, Diabetes and Aging - Johns Hopkins Medicine",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Johns Hopkins Medicine"
-      ],
-      "newest": "2023-11-21T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Novel Peptide Therapy Shows Promise for Treating Obesity, Diabetes and Aging - Johns Hopkins Medicine",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbTZxeHZLQVliZjNfZTZjU3FKVTdjTzFfWmgxVnVPLVVjWGZrWDMzTnN5OElIc2lIdTUwcTdOXzhVZXpJRXVLMk1xVUpONGE5Y2ZKRTJOOVY3eWJ3c0thLTVyYnoyQ0RaR1lPWUlZdU5IRmxCZW4wVkhSSWxkSmhCbGtoSlZXSnpHdlFJN3V2X0NKamlvdDdEOGgtVlgyWFc0SWNvdlYza1dpTlZKNUdEOWM4ZDBiRFNrd1dXbGxMdUFSNE1aR2RwSXRNR3pEbXVhaVlvenFJeXNKRzQ?oc=5",
-          "source": "Johns Hopkins Medicine",
-          "published": "Tue, 21 Nov 2023 08:00:00 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "dramatically improve just minutes strength",
       "headline": "Just 4 minutes a day can dramatically improve strength after 65 - Science Daily",
       "category": "mobility",
@@ -1428,23 +1429,23 @@
       ]
     },
     {
-      "topic": "approach healthy mobility strength stronger training",
-      "headline": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
+      "topic": "balance body dynamic effects functional mobility stability strength trunk understanding whole",
+      "headline": "Understanding the effects of aging on whole-body dynamic balance, trunk stability, functional mobility, and hip strength - Nature",
       "category": "mobility",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Times Colonist"
+        "Nature"
       ],
-      "newest": "2026-11-20T15:20:00+00:00",
+      "newest": "2026-01-20T08:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjBKTVhfd3dBWTFqTk5zNWMzemZNanYzekNtdnVhTTdJMHlvdGNHZzhkMkVkT2ljMXlHT2FhWXVBX1B0dDZlT0lCMjAzUDJWZDhPMlV4Qk9qZ2M0Tm1henhqajByZ3M3eGJISmRkOVY2SU1zc1BLcHY0bkhmMnZpRXpQbnBCcVhsRUlCb0FB?oc=5",
-          "source": "Times Colonist",
-          "published": "Fri, 20 Nov 2026 15:20:00 GMT",
+          "title": "Understanding the effects of aging on whole-body dynamic balance, trunk stability, functional mobility, and hip strength - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiblFvZ0ZrWEpicVRLU0tsSGMzdmQwOTJrWV9UUnJNb1dfTjlJWkVfLXpZelVLX2xXWS1XajhwMUtSc1ZXYUVLbVRjWFZnTWhyWWVhTlpieXlQUUJpb2Q4?oc=5",
+          "source": "Nature",
+          "published": "Tue, 20 Jan 2026 08:00:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         }
@@ -1474,6 +1475,29 @@
       ]
     },
     {
+      "topic": "approach healthy mobility strength stronger training",
+      "headline": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
+      "category": "mobility",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Times Colonist"
+      ],
+      "newest": "2026-11-20T15:20:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "A stronger approach to healthy aging with strength and mobility training - Times Colonist",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjBKTVhfd3dBWTFqTk5zNWMzemZNanYzekNtdnVhTTdJMHlvdGNHZzhkMkVkT2ljMXlHT2FhWXVBX1B0dDZlT0lCMjAzUDJWZDhPMlV4Qk9qZ2M0Tm1henhqajByZ3M3eGJISmRkOVY2SU1zc1BLcHY0bkhmMnZpRXpQbnBCcVhsRUlCb0FB?oc=5",
+          "source": "Times Colonist",
+          "published": "Fri, 20 Nov 2026 15:20:00 GMT",
+          "seed": "mobility",
+          "category": "mobility"
+        }
+      ]
+    },
+    {
       "topic": "balance better building buoy classes mobility strength",
       "headline": "Building Better Balance classes buoy strength, mobility - SteamboatToday.com",
       "category": "mobility",
@@ -1491,52 +1515,6 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUdTU1hmY25pb1RxamN3d0pjZzlDSlpRUnJFZWFuZHI1Z2sybHpLZU45M3FMWWhPclUtOF9mRGF2Q0ZTM1psTW42VEMwVFRZamw5eFpNVXdSRlBTOFU0TVB0YTVfTzVkT2dHd3VOX2VSMTRKYVpyOXkxQmdneUZkSjV3ZGo4STRYTkNMZmVMSUJFcTlULWc?oc=5",
           "source": "SteamboatToday.com",
           "published": "Mon, 17 Aug 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "balance build minute mobility squat strength this",
-      "headline": "This One-Minute Squat Can Build Balance, Strength, And Mobility As You Age - AOL.com",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "AOL.com"
-      ],
-      "newest": "2026-08-07T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "This One-Minute Squat Can Build Balance, Strength, And Mobility As You Age - AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lOTVzMGdPbEM3OHNGZk0wWG1hby1QUWhiZVE4alc0aHoyMmZyejZzMy1VV3pORTVoNDlOQjN2YWdsUjlfQ0hQX3F4d3UzY3dWUUZFUkFQTW44WUdTQXNyU2hlcVlyX1lDcmQ2cTNUajlicC0wcUFPOXZrQmpHWkU?oc=5",
-          "source": "AOL.com",
-          "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
-        }
-      ]
-    },
-    {
-      "topic": "balance exercises help stay steady strong",
-      "headline": "9 Balance Exercises To Help You Stay Strong and Steady at Any Age - Health.com",
-      "category": "mobility",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health.com"
-      ],
-      "newest": "2026-07-09T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "9 Balance Exercises To Help You Stay Strong and Steady at Any Age - Health.com",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlhEVUl2eUlmalJzbl9yTzQxd2ItLS1tOC1Nb3p3SF96QmdHZG5SZHI2U3YzMm9fSjAyOGQxbS0wUVhPZzJXMFFLNEI0c3Nza3JIYWF5RFpZSTFveXVzUXRRVEVNc0FMRUNuT2pGN2hZZ0JSYmlXUnU0VHZxQzlrUTVB?oc=5",
-          "source": "Health.com",
-          "published": "Thu, 09 Jul 2026 07:00:00 GMT",
           "seed": "mobility",
           "category": "mobility"
         }
@@ -1566,6 +1544,29 @@
       ]
     },
     {
+      "topic": "claims companies dietary drug issues letters supplement warning",
+      "headline": "FDA Issues Warning Letters To 7 Dietary Supplement Companies For Drug Claims - Legal 500",
+      "category": "consumer safety",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Legal 500"
+      ],
+      "newest": "2026-09-19T20:05:40+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "FDA Issues Warning Letters To 7 Dietary Supplement Companies For Drug Claims - Legal 500",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSGpONG9fZ1U1bW5RM191eUtHTjJTXzJ1ZE81QTZndFh5bUdlbjhQcVJhMUgzWHpfbExSdWhuYWNSa1FlQm5VVFotdXZnSFdKYzY1REpqdm54dGVBWlN0YWZRNEpLWVlwcGhMZmVzSTN3YUVMdHI5VzZxckJKMVRCeDk3S3dfdFh6YVBwTHNUQ0xlbWhNR3J3WWk2akg5UTNjNEEtcmdZYjl3b0ZWd1BrWTVwckM5YUhKNUI4MEtPSkVYLWJjd2hibTZoYWxiWUZCTXpFYTFZekZNTXNtZjNIempLNkNqcXYxZlZVQlRhQWtzQjYwaExR?oc=5",
+          "source": "Legal 500",
+          "published": "Sat, 19 Sep 2026 20:05:40 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        }
+      ]
+    },
+    {
       "topic": "hospitalizations issues like longevity over reports sepsis supplement trendy warning",
       "headline": "FDA issues warning over trendy longevity supplement after reports of sepsis-like hospitalizations - New York Post",
       "category": "consumer safety",
@@ -1583,29 +1584,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2xCdC1KUWRpMzJiZjRtZTI0YkVaWWh4SENuanR3Z0JFX1hKZ1lqLWU3M05BaUcwN3kyZ2lOSjdfOW1HSmdOYlBfSFRLeDFIamRDTVhnT29yODF2ZlZBUlBRbE9qdEpLOHEwZGV3VFJzODZqWVEydzNpRkUxeW1zdW5uc3FaTjkwVHN1VFcteW12WERzRjRxUlphQ29hYTJOTFdzbUljUXc?oc=5",
           "source": "New York Post",
           "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        }
-      ]
-    },
-    {
-      "topic": "1814 2026 advisory against consumption cookies farm food govipola integrated oatmeal product public purchase supplement unregistered warning",
-      "headline": "FDA Advisory No.2026-1814 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Product/ Food Supplement “L’S GOVIPOLA INTEGRATED FARM Oatmeal Cookies” - https://www.fda.gov.ph/",
-      "category": "consumer safety",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "https://www.fda.gov.ph/"
-      ],
-      "newest": "2026-11-23T03:02:09+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "FDA Advisory No.2026-1814 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Product/ Food Supplement “L’S GOVIPOLA INTEGRATED FARM Oatmeal Cookies” - https://www.fda.gov.ph/",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPYWxQWG9KT3NzY0UwMUtoWXd5MFpSSDU0ckJTNTN6SVVKWTZNSlc3dHViZHVsSVAwNnR6aEJrclZYTFNIR1dZaVo5OUpjT3hjLWpVZkdaZlpYS3FId19tN0Z2eVlhNWtBYzEtZnU1VEI4V3BWZ1RqT2RSSnUtTHB3eXNSZ0dMVTh3U3JOdGg1a3dydTRmd1dmeEJqZE9QVzhRUFBiR3d2a1JpcmNudDRJTXNpMjloTXJ2RjZIQTNhTEdUOUJWRXItQzRsS2JRR0tvM0NNMDcyVFo3TkN6S3hqNHlzanhWbFpGV09JWGx4VHhLRU9OZEJSUkdyLW1NOVNhMnlHRTV0ekNOR1BrMUpqUkxnWHJ0QmF3akhscE9aOWRvRzlXWFdKZw?oc=5",
-          "source": "https://www.fda.gov.ph/",
-          "published": "Mon, 23 Nov 2026 03:02:09 GMT",
           "seed": "consumer safety",
           "category": "consumer safety"
         }
@@ -1796,29 +1774,6 @@
       ]
     },
     {
-      "topic": "benefits explained methylated multivitamins possible",
-      "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health.com"
-      ],
-      "newest": "2026-08-20T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
-          "source": "Health.com",
-          "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "down really slow supplements they",
       "headline": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
       "category": "general wellness",
@@ -1842,23 +1797,23 @@
       ]
     },
     {
-      "topic": "busting clarity five myths search supplements worth",
-      "headline": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
+      "topic": "benefits explained methylated multivitamins possible",
+      "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
       "category": "general wellness",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Stanford Medicine"
+        "Health.com"
       ],
-      "newest": "2025-12-09T08:00:00+00:00",
+      "newest": "2026-08-20T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYllzTm9kT3lKS3hKMGdJMWlyem5FMEloeUJtdDkzOXM0LXRwemNRX0Y0N0d3Z2dYNFBmVFVoT0hGTWJoVUgxQnlyZmxKU3VVOHo2S3VwUUhuUXJsZXNyaktlZlktUjVPajkxWmNaX1ZDTHRjR0E3dHR6dnhZSFIweGc5dU8xSVlydFE0SFlNX3hudw?oc=5",
-          "source": "Stanford Medicine",
-          "published": "Tue, 09 Dec 2025 08:00:00 GMT",
+          "title": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
+          "source": "Health.com",
+          "published": "Thu, 20 Aug 2026 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1882,6 +1837,29 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnF4eVJDWDI4eEdicHp2UG5xTjBkV2Q4SFM4VWN2bHFKRElybUluemhXRFNSeml0ZEk4Wkd4a1lfQ3NyYURhb2luTDhqLUJPVmtXQ0lIZ0tXRVUzaWdEdzU5VHlDZEdLWTN0WXRGTnlJdXBJQkRNdndQRUdNZENvMndMcXRPTGs2QjctdVdmcXZoYU82Z1E?oc=5",
           "source": "UCHealth",
           "published": "Sun, 15 Jun 2025 07:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "busting clarity five myths search supplements worth",
+      "headline": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Stanford Medicine"
+      ],
+      "newest": "2025-12-09T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "In search of clarity on supplements: Five myths worth busting - Stanford Medicine",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYllzTm9kT3lKS3hKMGdJMWlyem5FMEloeUJtdDkzOXM0LXRwemNRX0Y0N0d3Z2dYNFBmVFVoT0hGTWJoVUgxQnlyZmxKU3VVOHo2S3VwUUhuUXJsZXNyaktlZlktUjVPajkxWmNaX1ZDTHRjR0E3dHR6dnhZSFIweGc5dU8xSVlydFE0SFlNX3hudw?oc=5",
+          "source": "Stanford Medicine",
+          "published": "Tue, 09 Dec 2025 08:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -2072,6 +2050,29 @@
       ]
     },
     {
+      "topic": "biological daily help rhythms slow suggests your",
+      "headline": "Your Daily Rhythms May Help Slow Biological Aging, Study Suggests - ScienceAlert",
+      "category": "brain health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "ScienceAlert"
+      ],
+      "newest": "2026-05-21T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Your Daily Rhythms May Help Slow Biological Aging, Study Suggests - ScienceAlert",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjdmZzR3eVJISThQSTNDSHNVMDFuLUpsbDFMWnFOcnU4Z2ZTcWpfWHNWTl9WMTdXXzY3NW1KNll5ZkZVX3NpU2o3WmtLWE5TWHlkdFJ1TGtheWpXQXJjSVF0blNNZThJVF9KYWFTekIzbDZqUHhvWU13MER1YXN5VVZyeG5FOWhOUEJNWEFlczZlTkhRZF9Lbg?oc=5",
+          "source": "ScienceAlert",
+          "published": "Thu, 21 May 2026 07:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
       "topic": "circadian differences endurance lifelong quality related runners sleep system timing young",
       "headline": "Age-related differences in circadian timing system and sleep quality in young and older lifelong endurance runners - Nature",
       "category": "brain health",
@@ -2187,29 +2188,6 @@
       ]
     },
     {
-      "topic": "amae bringing care data enterprise google improve into outcomes partners psychiatric wearable",
-      "headline": "Bringing Wearable Data Into Psychiatric Care: Amae Health Partners With Google Health Enterprise to Improve Outcomes - Psychiatric Times",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Psychiatric Times"
-      ],
-      "newest": "2026-08-04T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Bringing Wearable Data Into Psychiatric Care: Amae Health Partners With Google Health Enterprise to Improve Outcomes - Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZGU4ajdrbXJSUEhkd0NJYkdxeTJwT3VMdTlHTmNieE1IZ2JFNm9rTFMxeDlEamNrdW02Wkl6cFhqS0hMQXJ6ZjlXbEpVOUwtOWZ6TFBINU5EMzZTOWlmeGd5eS16SkkzQThTME9YQnBfNHk0dGVrcWFuLVcwVXlyd2t6cHh5RHNZODhScmh2ZzJyWGNyWkpMTWhXWmlPRUwxWVplVlk1QWhQX3RINXc0R3d6UnVMcmVFU0pkTi1aNjNXX0l1N0tqR25NeXlGQ2hxUFVmeGYxVzRhVGRXQ2VhcFVPVDMyc2V4?oc=5",
-          "source": "Psychiatric Times",
-          "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "beauty becoming frontier next sleep tech",
       "headline": "Sleep Tech Is Becoming Beauty's Next Frontier - BeautyMatter",
       "category": "sleep health",
@@ -2227,6 +2205,29 @@
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tek9YQ0RMNllPMm93R1V1ZDU5engyZ3k4LW5XMXd4Ry11TnJoWUI3YVVKanREbnlsZVJ1bXQwTzlyMmRERGRVS3B2LUdLdGl4alh1QXlCYUtRR0M4MnFVLWlPS0xDdTBMLTZDa2FkRGV5SFFNeENBXw?oc=5",
           "source": "BeautyMatter",
           "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "amae bringing care data enterprise google improve into outcomes partners psychiatric wearable",
+      "headline": "Bringing Wearable Data Into Psychiatric Care: Amae Health Partners With Google Health Enterprise to Improve Outcomes - Psychiatric Times",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Psychiatric Times"
+      ],
+      "newest": "2026-08-04T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Bringing Wearable Data Into Psychiatric Care: Amae Health Partners With Google Health Enterprise to Improve Outcomes - Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZGU4ajdrbXJSUEhkd0NJYkdxeTJwT3VMdTlHTmNieE1IZ2JFNm9rTFMxeDlEamNrdW02Wkl6cFhqS0hMQXJ6ZjlXbEpVOUwtOWZ6TFBINU5EMzZTOWlmeGd5eS16SkkzQThTME9YQnBfNHk0dGVrcWFuLVcwVXlyd2t6cHh5RHNZODhScmh2ZzJyWGNyWkpMTWhXWmlPRUwxWVplVlk1QWhQX3RINXc0R3d6UnVMcmVFU0pkTi1aNjNXX0l1N0tqR25NeXlGQ2hxUFVmeGYxVzRhVGRXQ2VhcFVPVDMyc2V4?oc=5",
+          "source": "Psychiatric Times",
+          "published": "Tue, 04 Aug 2026 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2279,29 +2280,6 @@
       ]
     },
     {
-      "topic": "better chinese digital linked medicine outcomes platform traditional",
-      "headline": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bioengineer.org"
-      ],
-      "newest": "2026-11-19T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJvWVFtOTdGQlRCWEFubkppdXdkM01tNUktbkZQWklTUl9vMDRGQ3cybU10d0psVUEwa01SYmVBdERqRzdEb2FoeDMwNGMzSzdUSU1WenowVFRMbkQtaUJPTEp0eUEwOUY3Yml6eWZfX2xsQ3JqN0JCSTNSZWNIWlRKUUpjQWg3R0hPdC14ZjZER0F5blFzLVVYOWRtdFZRaVlQLTNaRzAxenF0VWZBdUFR?oc=5",
-          "source": "Bioengineer.org",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "buds environment evolving into personalizes sleep that understands wearable",
       "headline": "Evolving into an AI wearable that understands and personalizes the sleep environment: For me buds 2 - 동아일보",
       "category": "sleep health",
@@ -2319,6 +2297,29 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDMEdycm5KN2NFbGFqcVdQNXdGRVczakdFVF9vaGlJUlpiOWY3ZjlwbV9TZWYxVTRHdnl2aFlwV3ZGRFhGNDBoSm13YTYza2x6MXpwTzJ2eE1QQi1QcmlmLWV3aUZBZw?oc=5",
           "source": "동아일보",
           "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "better chinese digital linked medicine outcomes platform traditional",
+      "headline": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bioengineer.org"
+      ],
+      "newest": "2026-11-19T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJvWVFtOTdGQlRCWEFubkppdXdkM01tNUktbkZQWklTUl9vMDRGQ3cybU10d0psVUEwa01SYmVBdERqRzdEb2FoeDMwNGMzSzdUSU1WenowVFRMbkQtaUJPTEp0eUEwOUY3Yml6eWZfX2xsQ3JqN0JCSTNSZWNIWlRKUUpjQWg3R0hPdC14ZjZER0F5blFzLVVYOWRtdFZRaVlQLTNaRzAxenF0VWZBdUFR?oc=5",
+          "source": "Bioengineer.org",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2555,52 +2556,6 @@
       ]
     },
     {
-      "topic": "care cognitive frailty impairment reframe",
-      "headline": "Cognitive Impairment, Frailty Reframe CVD Care in Older Adults - Pharmacy Times",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Pharmacy Times"
-      ],
-      "newest": "2026-08-18T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Cognitive Impairment, Frailty Reframe CVD Care in Older Adults - Pharmacy Times",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOclc3UXRBVHVfa29TQ2x2RnhpWnk1UEFPZU9TVVpLM3psQjJpbEZveFg2eVF1ZXhZVzNJQTNLeEhTRXlPVUFzc2ZSRDdIbWJzdXA0dF9ZQmZmRVJUaVdrMVJqWEstbEpSeWFLQ0xjVEFGSkNhcWNNUnhIYzlVTTQ3VThRcHpKLVktU0JfUkF0UjdXM3NvRWZfa2FPLWY?oc=5",
-          "source": "Pharmacy Times",
-          "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "drug facts medicare negotiation price",
-      "headline": "Key Facts About Medicare Drug Price Negotiation - KFF",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "KFF"
-      ],
-      "newest": "2026-03-11T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Key Facts About Medicare Drug Price Negotiation - KFF",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnptdnZFdFZRVWhWVDdMVHNhY19EU1hya0stZ2dDbHZoZnJNWExlSGF5bks2ejVsRjU2LXZpTW1sb0wtWFBWTG4zVXowc0tvd0NvcTVibU12R1JFVGs3MUhYeG4wX3J0dmg0WjNfQTV6NkxBVHQxTndyTEdnRHctMklHUQ?oc=5",
-          "source": "KFF",
-          "published": "Wed, 11 Mar 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "associations between healthy lifestyle multimorbidity socioeconomic status",
       "headline": "Associations Between Socioeconomic Status, Healthy Lifestyle, and Multimorbidity in the US - AJMC",
       "category": "metabolic health",
@@ -2618,6 +2573,29 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjBWUDFzOHNGRUJVOGhSQjVvZUJMYlk5Z0tVYWlIY2dJR0xBWXhsRFV4ampQa2JzY3l5V2g3d1dwVU02WElJZFR2VExIdjdDSndkM2V1aW5vcDBBYjkySjFfOW5wQllvWDBRMFU2QkxJbm1tYWYzWWhvUkI5ZVhuWnRGVUF1TExfMTQ4Z2lXWnFOME56dFBlVEUxMVVxYm4tZjkwZkZJSkdLOEtTdnJ0Q2hsS1Y?oc=5",
           "source": "AJMC",
           "published": "Fri, 05 Jun 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "americans drugs experts medicare millions safety specific standards starting under without",
+      "headline": "Millions of Older Americans Are Starting GLP-1 Drugs Under Medicare Without Age-Specific Safety Standards, Experts Say - Medical Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Daily"
+      ],
+      "newest": "2026-07-24T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Millions of Older Americans Are Starting GLP-1 Drugs Under Medicare Without Age-Specific Safety Standards, Experts Say - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NLVWJrMEoyNUtZQlRoR2ZPbTVOWlltTS1iamswc1ZUaWVGV3Nhak5mWHA0eHJINW9mbFVVRzZsaTNhM0NEN3NVLVp0ZDFaNmlvNGROdk5sQ05NS2tGZzFieUItLVAzTkZIY2M0bkdnQ2VISjJJbzczMTQtMkd5anczQldkVWJqLWNrY3YwX0dJR0FvTGpKOXRGeC1DSHhxOC03UmZLbm44V0I1WUw4?oc=5",
+          "source": "Medical Daily",
+          "published": "Fri, 24 Jul 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2683,27 +2661,6 @@
           "published": "Thu, 16 Apr 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
-        }
-      ]
-    },
-    {
-      "topic": "balance cedars exercises mobility seniors sinai strength",
-      "headline": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
-      "category": "mobility",
-      "score": 4.0,
-      "mention_count": 1,
-      "source_count": 0,
-      "sources": [],
-      "newest": "2026-10-13T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Balance Exercises for Seniors: Strength and Mobility - Cedars-Sinai",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVJqOHVNWGk0ejMwZTFYNHoxTFNmQmhMejA5U2lXTEtVQ1RMZ1c3NWE1Mlo5V0ZyWFlpZVc1YUs0b2Y4X3dFY0ZZZ0NOY0VMUkk4X3FMekozNkwybjlJNEV1SjkzNWY0ZDJQd21ZSFV0Si1QWVVJNmowOHUtVWJxdDZ6MVE5LXpXb3phVXFQVEM4U1pRdGpVN1hCa01odDRVYWV3VEdGWHhkLV8xY1MyYUJQRQ?oc=5",
-          "source": "",
-          "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "seed": "mobility",
-          "category": "mobility"
         }
       ]
     },

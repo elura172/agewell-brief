@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "16844842a959ec009d243b36": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "review_broad_summary",
+      "reason": "This narrative review summarizes well-established concepts regarding dietary protein, sarcopenia, and anabolic resistance in older adults without presenting new empirical data or novel mechanisms.",
+      "angle": "How anabolic resistance in aging muscle alters protein requirements.",
+      "mode": "agent"
+    },
+    "6014f759de7f8e54b66d26c5": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "systematic_review",
+      "reason": "A systematic review updating observational cohort data on familiar dietary patterns (Mediterranean, DASH, MIND) and cognitive outcomes without introducing a novel biological pathway.",
+      "angle": "Comparing Mediterranean, DASH, and MIND diets on specific cognitive domain outcomes.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Reports on the observational association between reduced movement/poor sleep and dementia risk. Lacks concrete cellular or biophysical mechanism testing.",
+      "angle": "Circadian rhythm disruption and motor activity decay as early markers of dementia risk.",
+      "mode": "agent"
+    },
+    "9a67245c0a8bf73f3294fb82": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "nanomedicine_delivery",
+      "reason": "Demonstrates a specific targeted delivery solution (mPEG-PLGA nanoparticles) to overcome low bioavailability of tenuifolin, directly validating microglial inflammatory suppression and spatial learning restoration in an aging model.",
+      "angle": "Polymer Nanoparticles Bypass Bioavailability Barriers to Suppress Microglial Inflammation in Aging Brains",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "plant_agricultural_toxicology",
+      "reason": "Focuses on toxicity in plant seedlings (cucumber) and microplastic/cadmium environmental chemistry, which lacks human aging or healthspan relevance.",
+      "angle": "Visualizing heavy metal and microplastic tissue distribution using elemental imaging.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "aquaculture_ecotoxicology",
+      "reason": "Focuses on environmental microplastics and antibiotics in marine fish (medaka), falling under environmental ecotoxicology rather than human longevity biology.",
+      "angle": "How microplastic environmental aging alters antibiotic bioaccumulation in marine life.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "epidemiological_association",
+      "reason": "Abstract is missing and topic covers broad observational association between masticatory performance and disability/death without detailed molecular mechanisms.",
+      "angle": "Masticatory function as a functional biomarker for disability risk in dementia.",
+      "mode": "agent"
+    },
+    "10717cd3c6a54ecb9d3748fc": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "methodological_review",
+      "reason": "Critical review examining time perception across various fatigue states, but concludes heterogeneity and lacks a single definitive biological breakthrough.",
+      "angle": "Disentangling internal timing mechanisms from attentional gating under severe fatigue.",
+      "mode": "agent"
+    },
+    "7f9366a0d77bfebd54fb67eb": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "computer_science_ai",
+      "reason": "A purely computational artificial intelligence prompt optimization technique (MEMO) for large language models, outside the scope of biology and healthy longevity.",
+      "angle": "Momentum-guided memory techniques for long-context LLM prompt optimization.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "9a67245c0a8bf73f3294fb82"
+  ],
+  "held_back": [
+    "16844842a959ec009d243b36",
+    "6014f759de7f8e54b66d26c5",
+    "d912f17a7ff6249399d4087c",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "10717cd3c6a54ecb9d3748fc",
+    "7f9366a0d77bfebd54fb67eb"
+  ],
+  "mode": "agent"
+}
