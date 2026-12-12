@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "clinical observation",
+      "reason": "This is a single clinical case report highlighting the known complication of hypernatremia in severe Alzheimer's disease. While clinically serious, it offers no novel biological mechanism or novel therapeutic intervention.",
+      "angle": "How severe dehydration and electrolyte imbalances obscure neurological assessment in advanced dementia.",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "narrative review",
+      "reason": "A broad narrative review discussing exercise, gut barrier function, and short-chain fatty acids. It lacks a specific new experimental finding or clear mechanistic breakthrough.",
+      "angle": "Why preclinical gut-brain microbiome findings often fail to translate to human exercise performance.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Pure observational association linking poor sleep and low physical activity to dementia risk. Contains no specific cellular or physiological pathway testing and offers no new mechanistic insight.",
+      "angle": "The bidirectional relationship between circadian misalignment and neurodegenerative progression.",
+      "mode": "agent"
+    },
+    "d20d527d66822dc8d38f928e": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "unusual finding / sex-specific biological mechanism",
+      "reason": "Demonstrates a striking sex-divergent mechanism: genetically activating JAK2 in neutrophils completely reverses normal sex-based survival bias in 3xTg Alzheimer's mice, dramatically improving female survival while worsening male outcomes.",
+      "angle": "How neutrophil JAK2 signaling acts as a double-edged sword, driving opposite neuroinflammatory outcomes in male vs. female Alzheimer's models.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "livestock agriculture study",
+      "reason": "Agricultural livestock study on Tibetan sheep. Excluded per guidelines regarding non-human livestock/animal production studies.",
+      "angle": "Resveratrol supplementation and gut barrier gene expression in ruminants.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology / environmental toxicology",
+      "reason": "Study on cucumber seedlings exposed to microplastics and cadmium. Holds no relevance to human healthspan or aging biology.",
+      "angle": "LA-ICP-MS imaging of heavy metal and microplastic co-exposure in plant vascular networks.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquaculture / marine ecotoxicology",
+      "reason": "Ecotoxicology study on marine fish (medaka) focused on microplastic aging and antibiotic uptake. Excluded per guidelines regarding marine/fishery studies.",
+      "angle": "How microplastic weathering accelerates antibiotic accumulation in marine species.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Empty abstract and routine observational topic correlating masticatory performance with functional disability and mortality risk in older adults.",
+      "angle": "Chewing ability as a functional biomarker for systemic decline in dementia.",
+      "mode": "agent"
+    },
+    "10717cd3c6a54ecb9d3748fc": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "methodological review",
+      "reason": "A narrative review outlining inconsistencies in temporal perception research during fatigue. While it evaluates neurobiological models, it lacks a primary experimental finding.",
+      "angle": "Disentangling reaction time slowing from pacemaker-accumulator mechanisms during central nervous system fatigue.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "d20d527d66822dc8d38f928e"
+  ],
+  "held_back": [
+    "b547f23a10cfee24fb9cc8ef",
+    "0eacbb9bdeb945a34a625f90",
+    "d912f17a7ff6249399d4087c",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "10717cd3c6a54ecb9d3748fc"
+  ],
+  "mode": "agent"
+}
