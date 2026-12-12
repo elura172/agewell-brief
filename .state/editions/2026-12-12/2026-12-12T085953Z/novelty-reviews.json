@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "d20d527d66822dc8d38f928e": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "unexpected sexual dimorphism mechanism",
+      "reason": "Demonstrates a striking, sexually dimorphic response to constitutive JAK2 activation in neutrophils within an Alzheimer's mouse model (3xTg). While female survival increased from 15% to 80% at 15 months, male outcomes worsened, uncovering a critical sex-specific immune mechanism in neurodegeneration.",
+      "angle": "Why activating the exact same immune signaling pathway in brain-infiltrating neutrophils reverses mortality in female Alzheimer's models while turning lethal in males.",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "narrative review",
+      "reason": "A narrative review discussing exercise, diet, and the gut microbiome. It highlights that animal translational models have largely failed to replicate in human performance trials, providing broad summaries rather than a new empirical discovery.",
+      "angle": "Why animal gut microbiome interventions routinely fail to translate into performance or gut barrier benefits in human trials.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Observational reporting linking low physical activity and poor sleep to increased dementia risk. Lacks a concrete cellular or biophysical mechanism test, falling under routine observational associations.",
+      "angle": "The statistical connection between fragmented daily activity, poor sleep, and long-term dementia risk.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "clinical case report",
+      "reason": "A single-patient clinical case report detailing extreme hypernatremia (193.6 mmol/L) in an Alzheimer's patient. While clinically striking, single-patient case reports carry low generalized novelty for healthy lifespan mechanisms.",
+      "angle": "How severe electrolyte imbalances mask early neurodegenerative warning signs in patients with cognitive impairment.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "livestock agriculture study",
+      "reason": "Focuses on resveratrol supplementation in Tibetan sheep to improve gut barrier function and redox status. Strictly falls under livestock agriculture research, which is explicitly held back.",
+      "angle": "Resveratrol supplementation impact on gut mucosal immunity and tight junction expression in ruminants.",
+      "mode": "agent"
+    },
+    "588e7b3d9494421bfc8c7cc7": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "pharmacokinetic dose mismatch analysis",
+      "reason": "A rigorous critical review exposing that high-profile vascular and anti-atherosclerotic assays for pomegranate compounds (urolithin A) use concentrations 1,000 times higher than actual human physiological exposure limits, while ignoring conjugated metabolite activity.",
+      "angle": "The 1,000x dosage delusion: Why high-profile cell studies on pomegranate metabolites fail to translate into human vascular reality.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical crop toxicology",
+      "reason": "Investigates the synergistic toxicity of PET microplastics and cadmium on cucumber seedling leaves. Plant agricultural toxicology lacks direct human healthy aging or lifespan relevance.",
+      "angle": "Using LA-ICP-MS imaging to track microplastic and heavy metal co-exposure in agricultural crops.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "marine ecotoxicology",
+      "reason": "Measures microplastic aging and ciprofloxacin bioaccumulation in marine medaka fish. Focused on marine ecotoxicology rather than human biogerontology.",
+      "angle": "How microplastic aging in coastal waters alters antibiotic uptake and tissue toxicity in marine fish.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty metadata record",
+      "reason": "The candidate entry lacks summary text and functional content, making editorial evaluation impossible.",
+      "angle": "Evaluating masticatory performance as a practical functional biomarker for cognitive decline and mortality risk.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "d20d527d66822dc8d38f928e",
+    "588e7b3d9494421bfc8c7cc7"
+  ],
+  "held_back": [
+    "0eacbb9bdeb945a34a625f90",
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4"
+  ],
+  "mode": "agent"
+}
