@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0e296f08a7875c119734c91b": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "translational appraisal",
+      "reason": "Provides a rigorous, grounded translational reality check on Urolithin A (UA). It details the physiological metabolic fate (glucuronide/sulfate conjugation) and directly contrasts preclinical mitophagy claims with human clinical trials that failed primary functional endpoints like walking distance, ATP production, and peak power.",
+      "angle": "Beyond the Hype: Human Trials Show Urolithin A Meets Pharmacokinetic Benchmarks but Misses Primary Performance and ATP Endpoints",
+      "mode": "agent"
+    },
+    "d20d527d66822dc8d38f928e": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "specific biological mechanism",
+      "reason": "Demonstrates a striking sex-dimorphic response in Alzheimer's disease pathology via neutrophil-specific JAK2 activation, which dramatically raised female 15-month survival from 15% to 80% while worsening outcomes in males.",
+      "angle": "Neutrophil JAK2 Switch Reverses Sex-Based Alzheimer's Mortality, Boosting Female Mouse Survival While Worsening Male Outcomes",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "routine observational association",
+      "reason": "Pure observational association linking poor sleep and physical inactivity to dementia risk without investigating any specific cellular or biophysical pathway.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "routine clinical case report",
+      "reason": "Single-patient case report detailing severe hypernatremia complications in Alzheimer's disease, lacking broad mechanistic or healthspan novelties.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "livestock agriculture study",
+      "reason": "Agricultural livestock research measuring gut responses to resveratrol in Tibetan sheep. Fails aging and human healthspan relevance criteria.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "588e7b3d9494421bfc8c7cc7": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "pharmacological reality check",
+      "reason": "Exposes a massive methodological flaw in polyphenol research: in vitro studies use free Urolithin A at concentrations 1,000x higher than human plasma peaks while ignoring the biological reality of conjugated metabolites in tissue.",
+      "angle": "The Dosing Delusion: Cell Studies Exposure to Free Urolithin A Exceeds Human Physiology by Three Orders of Magnitude",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant biology toxicology",
+      "reason": "Focuses entirely on environmental toxicology and tissue accumulation in cucumber seedlings.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "marine ecotoxicology",
+      "reason": "Investigates antibiotic bioaccumulation and microplastic aging effects in marine fish (medaka). Fails human healthspan criteria.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "missing content",
+      "reason": "Title only, missing abstract body text and detailed physiological findings.",
+      "angle": "None",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "0e296f08a7875c119734c91b",
+    "d20d527d66822dc8d38f928e",
+    "588e7b3d9494421bfc8c7cc7"
+  ],
+  "held_back": [
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4"
+  ],
+  "mode": "agent"
+}

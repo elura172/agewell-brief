@@ -1,61 +1,12 @@
 {
-  "generated_at": "2026-12-11T11:53:56.662684+00:00",
+  "generated_at": "2026-12-12T06:26:33.768026+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
-    {
-      "topic": "circadian disturbances frailty risk",
-      "headline": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
-      "category": "sleep health",
-      "score": 25.0,
-      "mention_count": 4,
-      "source_count": 3,
-      "sources": [
-        "Inside Precision Medicine",
-        "Nature",
-        "UT Southwestern"
-      ],
-      "newest": "2026-01-26T08:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "Circadian disturbances and frailty risk in older adults - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMXpUYlRGc3lSNmF5LVYzS0p2UDJlckJIY0NTOW85Z2tnWlRseUJPcWo3eFhhRGdjM2oyRFVHZWxPY3ppZVlQLU9lYk9FbzJpdVQzSjdvMGpHRkpCdGdN?oc=5",
-          "source": "Nature",
-          "published": "Thu, 16 Nov 2023 08:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        },
-        {
-          "title": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOG5nLXEwMEg0aDdOM3Q0eko3NkV5RUFXNGJ2SGZZTjRjaHBnV0lUSGl2NTY1Z2dzbTBVdGdMWnV3WXRfZVl3WENDRlFZbGdiS0VRdU1Oa1liM2Z0UU5wZ3hQWlZxQnVSalhRMWxzdWd0NDVvSlFOYzByZ2RwdlFCSU5rcGFaYlpDemQ0V1pmNTNmUFRoVWZlNDBWOFhmM2pYbkMweWxHUXVTdw?oc=5",
-          "source": "UT Southwestern",
-          "published": "Mon, 26 Jan 2026 08:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        },
-        {
-          "title": "Circadian Rhythm Disruption Linked to Higher Dementia Risk - Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dUSzRJN1lSZGI4aVUtcmZzLUFsN016T3lMcVNIbWRXeWwxc3N2Q1RKTHRNV2plaXFHb2RfdTRTb1dmMFNIUlRKV3NTblJEVlhXcVlUM0IzcHZTSzlQa3Bzd0dXQXNQZUhoQXc1dWtwLURncGJiblp3bDlycU5aWWxlZTRjVi1tUVFEZWRoenZ5Q2M3NHk5cGtKbGFIWHd2VFFNXzFEb1U5THExUjZyYWdQa3BxSGJQZFdiR1MwQXdWazA?oc=5",
-          "source": "Inside Precision Medicine",
-          "published": "Mon, 05 Jan 2026 08:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        },
-        {
-          "title": "Weaker and fragmented circadian rhythms linked to higher dementia risk - News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFM2Y3JtVUdUQTFQY01oemJ3MEtULTF4c3B3aEZ2andJcmJXeG1JWmpvUlNITU9NUExKVVZiQVVJMHFTRk1WZjRNQlVBNF8yTHRBNnFxaHA5ZEZxWjJXOG9EX2V2MUlvd3llaGE4T1YzVC1IZXROVk1tZGZoQjRsZFJEQmxYRnlHMnlmOGZXWDg2MThJTC1ETW1xcXl5VVRrcl92MFdSaXVQUDdyMGlyaDdKX19rRk0zMFE?oc=5",
-          "source": "",
-          "published": "Sun, 04 Jan 2026 08:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        }
-      ]
-    },
     {
       "topic": "1909 2026 advisory against consumption daily dietary food kirkland minerals multi product public purchase signature supplement unregistered vitamins warning",
       "headline": "FDA Advisory No.2026-1909 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Product “KIRKLAND SIGNATURE Daily Multi Vitamins & Minerals Dietary Supplement” - https://www.fda.gov.ph/",
       "category": "consumer safety",
-      "score": 24.15,
+      "score": 22.21,
       "mention_count": 4,
       "source_count": 2,
       "sources": [
@@ -96,6 +47,47 @@
           "published": "Wed, 07 Oct 2026 01:55:38 GMT",
           "seed": "consumer safety",
           "category": "consumer safety"
+        }
+      ]
+    },
+    {
+      "topic": "circadian disturbances frailty risk",
+      "headline": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
+      "category": "sleep health",
+      "score": 21.0,
+      "mention_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Inside Precision Medicine",
+        "Nature",
+        "UT Southwestern"
+      ],
+      "newest": "2026-01-26T08:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Circadian disturbances and frailty risk in older adults - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMXpUYlRGc3lSNmF5LVYzS0p2UDJlckJIY0NTOW85Z2tnWlRseUJPcWo3eFhhRGdjM2oyRFVHZWxPY3ppZVlQLU9lYk9FbzJpdVQzSjdvMGpHRkpCdGdN?oc=5",
+          "source": "Nature",
+          "published": "Thu, 16 Nov 2023 08:00:00 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        },
+        {
+          "title": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOG5nLXEwMEg0aDdOM3Q0eko3NkV5RUFXNGJ2SGZZTjRjaHBnV0lUSGl2NTY1Z2dzbTBVdGdMWnV3WXRfZVl3WENDRlFZbGdiS0VRdU1Oa1liM2Z0UU5wZ3hQWlZxQnVSalhRMWxzdWd0NDVvSlFOYzByZ2RwdlFCSU5rcGFaYlpDemQ0V1pmNTNmUFRoVWZlNDBWOFhmM2pYbkMweWxHUXVTdw?oc=5",
+          "source": "UT Southwestern",
+          "published": "Mon, 26 Jan 2026 08:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        },
+        {
+          "title": "Circadian Rhythm Disruption Linked to Higher Dementia Risk - Inside Precision Medicine",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dUSzRJN1lSZGI4aVUtcmZzLUFsN016T3lMcVNIbWRXeWwxc3N2Q1RKTHRNV2plaXFHb2RfdTRTb1dmMFNIUlRKV3NTblJEVlhXcVlUM0IzcHZTSzlQa3Bzd0dXQXNQZUhoQXc1dWtwLURncGJiblp3bDlycU5aWWxlZTRjVi1tUVFEZWRoenZ5Q2M3NHk5cGtKbGFIWHd2VFFNXzFEb1U5THExUjZyYWdQa3BxSGJQZFdiR1MwQXdWazA?oc=5",
+          "source": "Inside Precision Medicine",
+          "published": "Mon, 05 Jan 2026 08:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
         }
       ]
     },
@@ -182,6 +174,47 @@
       ]
     },
     {
+      "topic": "biological help hours night sleeping slow want your",
+      "headline": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
+      "category": "sleep health",
+      "score": 21.0,
+      "mention_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Healthline",
+        "ScienceAlert",
+        "Verywell Health"
+      ],
+      "newest": "2026-06-07T07:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Want to Slow Your Biological Aging? Sleeping 6.4 to 7.8 Hours a Night May Help - Healthline",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0pDLUg1UHFrYk9DanE2bTBNM0tpRGFFYW51NVdtaGtiWk1feGZ5a1hZNkNEcS12ZU5Ddm5lQTMyMUNkWndYV2V0RkM0dlVXZWl0Y0k4VVRZVmFuWGwwTF9NQzN6dGwxaUFXV1NqV2tWeXk5bGtxSzJSdHp2bldoR2NPUXg0WmRicEUyNmdvbkxtSGZmR2YwWA?oc=5",
+          "source": "Healthline",
+          "published": "Sat, 16 May 2026 07:00:00 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
+        },
+        {
+          "title": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45RFNpSXJ4bENSUjhPaFAwUlR4eGxZVGpZYlBKN29nVUtfT3JUS3hBTWFLcVpwZC0tVE04RmRPaVZnejZyQ1VKajdGR0Q5Rk9DcTl3WmE0M3pQUlMxZkVVcmhrVXRRYkhnTjZWbE5ubzN2dw?oc=5",
+          "source": "Verywell Health",
+          "published": "Sun, 07 Jun 2026 07:00:00 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
+        },
+        {
+          "title": "Your Daily Rhythms May Help Slow Biological Aging, Study Suggests - ScienceAlert",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjdmZzR3eVJISThQSTNDSHNVMDFuLUpsbDFMWnFOcnU4Z2ZTcWpfWHNWTl9WMTdXXzY3NW1KNll5ZkZVX3NpU2o3WmtLWE5TWHlkdFJ1TGtheWpXQXJjSVF0blNNZThJVF9KYWFTekIzbDZqUHhvWU13MER1YXN5VVZyeG5FOWhOUEJNWEFlczZlTkhRZF9Lbg?oc=5",
+          "source": "ScienceAlert",
+          "published": "Thu, 21 May 2026 07:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
       "topic": "affect brain circadian disrupted might rhythm",
       "headline": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
       "category": "sleep health",
@@ -222,7 +255,7 @@
       ]
     },
     {
-      "topic": "connections doctorate earns explores healthy professor second social",
+      "topic": "commission connections healthy highlights report social",
       "headline": "Professor earns second doctorate, explores social connections, healthy aging - Campbell University News",
       "category": "general wellness",
       "score": 14.0,
@@ -236,50 +269,50 @@
       "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
       "items": [
         {
-          "title": "Professor earns second doctorate, explores social connections, healthy aging - Campbell University News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVktPcXhYbk5VQ3UwbkJVOENfcXN4WkZtSk1HMWU3QlRWNE9UTmsxT1Z5N0ZTV0ZwRjNhTWZGSWwwc1I5Vzg0b2ZUWGJwSHlibW1DaHE2YV9wS3l1czNyblRQc1p6Q0ZmZ2dlNEhNYWlzZmlGeGhOZzVEOEtTUWtMNG5HUndQbktsZFpRcTV0TWs0bDNRbmNQMXZyYm55S3g3MnNSVkVBa3VjVmVva2VZ?oc=5",
-          "source": "Campbell University News",
-          "published": "Fri, 04 Dec 2026 15:23:04 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        },
-        {
           "title": "Commission on Aging Report Highlights Social Connections as Key to Healthy Aging - Montgomery County, MD (.gov)",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNXzQycVVSbWdLdG53Ylp3NVNKSmZNdGN5cy00SUt6TzlmRktyTDZJTERuZkJlUE1MdlJpVTFNZndmdjB6NTUyRnd4THdReThPRzVCaWl6Y1R4LWJJZjVrRzJmSzNFb21jOEtPUlpHdENkVFZHN3RiSlV3YzdHWlpGRldPQWpyYTRrelhvUzM2d2FSb2tGT0N5NWVBMEk3eVVjTjl2eFYtX3h3NFVaOEM4LQ?oc=5",
           "source": "Montgomery County, MD (.gov)",
           "published": "Thu, 03 Sep 2026 07:00:00 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
+        },
+        {
+          "title": "Professor earns second doctorate, explores social connections, healthy aging - Campbell University News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVktPcXhYbk5VQ3UwbkJVOENfcXN4WkZtSk1HMWU3QlRWNE9UTmsxT1Z5N0ZTV0ZwRjNhTWZGSWwwc1I5Vzg0b2ZUWGJwSHlibW1DaHE2YV9wS3l1czNyblRQc1p6Q0ZmZ2dlNEhNYWlzZmlGeGhOZzVEOEtTUWtMNG5HUndQbktsZFpRcTV0TWs0bDNRbmNQMXZyYm55S3g3MnNSVkVBa3VjVmVva2VZ?oc=5",
+          "source": "Campbell University News",
+          "published": "Fri, 04 Dec 2026 15:23:04 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
         }
       ]
     },
     {
-      "topic": "2023 acta alzheimer circadian disease dysfunction early physiologica rhythms rigat sleep stages",
-      "headline": "Timing the decline: Cellular circadian rhythms and Alzheimer’s disease - PNAS",
+      "topic": "alzheimer before body clock disruptions loss memory occur years",
+      "headline": "What Our Body Clocks May Say About Our Alzheimer’s Risk - Fisher Center for Alzheimer's Research Foundation",
       "category": "sleep health",
       "score": 14.0,
       "mention_count": 2,
       "source_count": 2,
       "sources": [
-        "PNAS",
-        "Wiley Online Library"
+        "Fisher Center for Alzheimer's Research Foundation",
+        "WashU Medicine"
       ],
-      "newest": "2026-04-06T07:00:00+00:00",
+      "newest": "2026-01-14T08:00:00+00:00",
       "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
       "items": [
         {
-          "title": "Dysfunction of circadian and sleep rhythms in the early stages of Alzheimer's disease - Rigat - 2023 - Acta Physiologica - Wiley Online Library",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSTHZDOW9HeTVIVlBNS0NiLTRFZFB2RWJ4YmlYWTRGQzMtR08xc1ozV3Jhd1NTZW1jSi1HSTBFbmNqTFdyRmZnNG1tM0QtX3Rmcm9vT0VUcFhNUExPcUFTalJRWWFqcThiYzc0?oc=5",
-          "source": "Wiley Online Library",
-          "published": "Fri, 31 Mar 2023 07:00:00 GMT",
+          "title": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEFEei1UNEFRM1RuZnJUaE81VTJidTlLMm9iU3JsbUpYV3hkQnhLM3psOWZPRDRocFI0V09NZ0kzcmVSTE1IMUpGUGFNeXF6dFN0NjcyM0d6ejJ0TkpjVWJuTUFkUjJ5cUFHRXRyYzV1d3gyd0lSMzhNUG1ZWHlsTXh4aFo3NUdEbW5pQlkydng0OGhQdHRJ?oc=5",
+          "source": "WashU Medicine",
+          "published": "Sat, 05 Oct 2024 09:18:09 GMT",
           "seed": "sleep health",
           "category": "sleep health"
         },
         {
-          "title": "Timing the decline: Cellular circadian rhythms and Alzheimer’s disease - PNAS",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsTERBN05PY3pvNlBlUWd3bWFUOUJiRHExZEJvWjE3N3RLb1lMc2ZJTXR5NUxPTkt3X183TVNKZ3dlVzA5MWhzQWZOa1Q3YzBQcV9SU1VBMkZLTHZw?oc=5",
-          "source": "PNAS",
-          "published": "Mon, 06 Apr 2026 07:00:00 GMT",
+          "title": "What Our Body Clocks May Say About Our Alzheimer’s Risk - Fisher Center for Alzheimer's Research Foundation",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1p2THhnTTY0WDZkSXBGZHdCdGpaclJnb0dCdkFxZ0dCUGRlMEltMnNVMlRZRkNLRXlVSzNBaV81emNwUzh0RlR5THZlSE9GZXZoSjFZN1QzcTlMYXVHcDhNaVd2MmRFVmxUeVczaGR3WHNncElmRTQ0Z3dJRXRSNzNrUGRERlR4NDJBWEw5NlZRdmVydy1nOVYxZUNlYW8?oc=5",
+          "source": "Fisher Center for Alzheimer's Research Foundation",
+          "published": "Wed, 14 Jan 2026 08:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
         }
@@ -382,34 +415,25 @@
       ]
     },
     {
-      "topic": "help hours night research shows sleeping slow",
-      "headline": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
-      "category": "sleep health",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
+      "topic": "community daylight gainesville harnesses healthy human living natural senior support technology wellness",
+      "headline": "Gainesville senior living community harnesses natural daylight technology to support healthy aging and human wellness - Alachua Chronicle",
+      "category": "general wellness",
+      "score": 11.2,
+      "mention_count": 1,
+      "source_count": 1,
       "sources": [
-        "Healthline",
-        "Verywell Health"
+        "Alachua Chronicle"
       ],
-      "newest": "2026-06-07T07:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "newest": "2026-12-11T22:47:09+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging - Verywell Health",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45RFNpSXJ4bENSUjhPaFAwUlR4eGxZVGpZYlBKN29nVUtfT3JUS3hBTWFLcVpwZC0tVE04RmRPaVZnejZyQ1VKajdGR0Q5Rk9DcTl3WmE0M3pQUlMxZkVVcmhrVXRRYkhnTjZWbE5ubzN2dw?oc=5",
-          "source": "Verywell Health",
-          "published": "Sun, 07 Jun 2026 07:00:00 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
-        },
-        {
-          "title": "Want to Slow Your Biological Aging? Sleeping 6.4 to 7.8 Hours a Night May Help - Healthline",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0pDLUg1UHFrYk9DanE2bTBNM0tpRGFFYW51NVdtaGtiWk1feGZ5a1hZNkNEcS12ZU5Ddm5lQTMyMUNkWndYV2V0RkM0dlVXZWl0Y0k4VVRZVmFuWGwwTF9NQzN6dGwxaUFXV1NqV2tWeXk5bGtxSzJSdHp2bldoR2NPUXg0WmRicEUyNmdvbkxtSGZmR2YwWA?oc=5",
-          "source": "Healthline",
-          "published": "Sat, 16 May 2026 07:00:00 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
+          "title": "Gainesville senior living community harnesses natural daylight technology to support healthy aging and human wellness - Alachua Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZndpa09hazhNTHVlTDJyOXd3U2IyMWtJYndlcFNXZE5ZQWx6MmNyYzlTNVdQYmR4V2N3VDB2NFdjblF3NlpKVUdMTzZzUVF1OWdQQWNZanMtUEV0OFBGQ1d2WldMazF3T1AyNUVlem9WcXZrT1RReEU2MDU1OU15X2RlYnBDSlJlNE1pajVQQjZYQWtzSlVYS0FlNUpPcjlWVk5iTGd1MGxyS1Y1em11c3dycllTQW5xZm8zbGRyZDNjZFZHM25kSVFDTjB0UE9jUFJSdjM1V2JXN0tWaDJLdA?oc=5",
+          "source": "Alachua Chronicle",
+          "published": "Fri, 11 Dec 2026 22:47:09 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
         }
       ]
     },
@@ -603,7 +627,7 @@
       "topic": "healthy physical programs strengthen therapists",
       "headline": "How Physical Therapists Can Strengthen Healthy Aging Programs - The National Council on Aging (NCOA)",
       "category": "general wellness",
-      "score": 10.1,
+      "score": 8.17,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
@@ -617,29 +641,6 @@
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdG1wdFdKaGo5OXg3R0FHRmdiR3dEVUtHcGhYenl1Y2hFbVgtUjdRN3EweFFGNlNzaDZLdjNtWWF0ZEpENmNOaTVBanhueFRLVWVmWFN2d3VYMEVObHlVTld6S3ptb1N5ZmFtRmNyQWY0RkhFTXcxa3pIM1pPMW82a0ZtYXhaSTJXSllaaDM1c0QxZnp0Um9ReTFqMXhsdGhTdGlJQ0gzMG45OVJU?oc=5",
           "source": "The National Council on Aging (NCOA)",
           "published": "Thu, 10 Dec 2026 17:40:00 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "according food more research should surprising",
-      "headline": "The Surprising Food You Should Eat More of As You Age, According to Research - EatingWell",
-      "category": "general wellness",
-      "score": 9.31,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "EatingWell"
-      ],
-      "newest": "2026-12-10T10:03:36+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "The Surprising Food You Should Eat More of As You Age, According to Research - EatingWell",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yVENJeUs4ZTU3czVSbmdQcFFTS1hCTkhUWUhNbTUzWm12U1NxYXpwSG1Tc3hsX2hMLV9NbllMbldUY2VmSEVOTXBPOUQyRllUNlp2QmRiaFVSekRaT0RiTExPeVBnSW9aSWd5TGd2Ty1MYWtXVl94Qg?oc=5",
-          "source": "EatingWell",
-          "published": "Thu, 10 Dec 2026 10:03:36 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
         }
@@ -669,29 +670,6 @@
       ]
     },
     {
-      "topic": "healthy help independence preserve programs",
-      "headline": "Healthy Aging Programs Aim to Help Older Adults Preserve Independence - Being Patient",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Being Patient"
-      ],
-      "newest": "2026-11-23T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Healthy Aging Programs Aim to Help Older Adults Preserve Independence - Being Patient",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdktxbUNvV2p5ZDVjMG1hRS1lQmxfTXR2TGY2X1ZzNlZxN0tZa1N3NTBLRmtYTkJfVzloaXFkM0VNTXdOVWd1NHV5Sm1STXhrRTJJV2hBZHN3RENuR1RjQXZxaEtnRjEwQ25RbU9KOG56cEM1aDJfcVJadzQxSzZPSWVKUkFleW5BS0dv?oc=5",
-          "source": "Being Patient",
-          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "encourage focusing healthy might vaccinated",
       "headline": "Focusing on healthy aging might encourage older adults to get vaccinated - CIDRAP",
       "category": "general wellness",
@@ -715,23 +693,23 @@
       ]
     },
     {
-      "topic": "believers elderly enjoy faith happier healthy major reveals that zenit",
-      "headline": "Faith and Healthy Aging: Major Study Reveals That Elderly Believers Enjoy a Happier Old Age - ZENIT - English",
+      "topic": "healthy help independence preserve programs",
+      "headline": "Healthy Aging Programs Aim to Help Older Adults Preserve Independence - Being Patient",
       "category": "general wellness",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "English"
+        "Being Patient"
       ],
-      "newest": "2026-11-29T08:00:00+00:00",
+      "newest": "2026-11-23T08:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Faith and Healthy Aging: Major Study Reveals That Elderly Believers Enjoy a Happier Old Age - ZENIT - English",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS19aa3c2SzhyZnB6TEg5ZUkwYUVNN2I4cjFhYTEyaWVPRWZNXzRHY05EVDd1cVdKdUhIeHdPelFVSmZkRVdRdDBQRzhkNTBnYU5TZ1VLbnJORElydjhMcF84ZDBTY1pWR1ZwM0Yya0daWlNMaEwwYnhaeEVMZUJlX3R5VXdLenFibTRkZ2ZBVW1aczF1T0RhbVZhM1pWMG9fR3RYT2dPLS13Y0RFWENIaXZfbWlJbjZtMWFZYg?oc=5",
-          "source": "English",
-          "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "title": "Healthy Aging Programs Aim to Help Older Adults Preserve Independence - Being Patient",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdktxbUNvV2p5ZDVjMG1hRS1lQmxfTXR2TGY2X1ZzNlZxN0tZa1N3NTBLRmtYTkJfVzloaXFkM0VNTXdOVWd1NHV5Sm1STXhrRTJJV2hBZHN3RENuR1RjQXZxaEtnRjEwQ25RbU9KOG56cEM1aDJfcVJadzQxSzZPSWVKUkFleW5BS0dv?oc=5",
+          "source": "Being Patient",
+          "published": "Mon, 23 Nov 2026 08:00:00 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
         }
@@ -761,6 +739,29 @@
       ]
     },
     {
+      "topic": "believers elderly enjoy faith happier healthy major reveals that zenit",
+      "headline": "Faith and Healthy Aging: Major Study Reveals That Elderly Believers Enjoy a Happier Old Age - ZENIT - English",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "English"
+      ],
+      "newest": "2026-11-29T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Faith and Healthy Aging: Major Study Reveals That Elderly Believers Enjoy a Happier Old Age - ZENIT - English",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS19aa3c2SzhyZnB6TEg5ZUkwYUVNN2I4cjFhYTEyaWVPRWZNXzRHY05EVDd1cVdKdUhIeHdPelFVSmZkRVdRdDBQRzhkNTBnYU5TZ1VLbnJORElydjhMcF84ZDBTY1pWR1ZwM0Yya0daWlNMaEwwYnhaeEVMZUJlX3R5VXdLenFibTRkZ2ZBVW1aczF1T0RhbVZhM1pWMG9fR3RYT2dPLS13Y0RFWENIaXZfbWlJbjZtMWFZYg?oc=5",
+          "source": "English",
+          "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
       "topic": "mental",
       "headline": "Mental health of older adults - World Health Organization (WHO)",
       "category": "general wellness",
@@ -778,6 +779,29 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0FEUG1tSFp1NkJSMDVJbmxoZFlXNDBiUms2aWstYnpFVm9ZblBaVi1lX21iclNySTdudS1Pb3FabjM1OThGVElrNmZFb1ZzOGFxX19KNW4zakhXV0JWSWx4UmJtM0QybFZHU1k0d0NIMVZyS3VacGtOM3NfWlI0WmNLWWU?oc=5",
           "source": "World Health Organization (WHO)",
           "published": "Mon, 20 Jul 2026 07:00:00 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "healthy hhsc highlights input plan resources seeks",
+      "headline": "HHSC Highlights Healthy Aging Resources, Seeks Input on Aging Plan - Texas Health and Human Services (.gov)",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Texas Health and Human Services (.gov)"
+      ],
+      "newest": "2026-09-23T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "HHSC Highlights Healthy Aging Resources, Seeks Input on Aging Plan - Texas Health and Human Services (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFhVSS1zaXVrZjhWS21IRTI5QVRHTHNCcWxFU3pqeWd4NjYwcjE5S0NnZUZaRG0ydDhST1gwRVotQkd1WkJvR0NtdXVSQkZqNmp5Nm82S1hvMTF6Sy1KM0hKaXJ1TEYyUzdYVk15TzZzNm5fVVJCZGVuck9fVGdOVzhZVGZkdU5tb0Q5TUhqWjZmRmM2Y3BPbjM5eFA2WGJlY1c4?oc=5",
+          "source": "Texas Health and Human Services (.gov)",
+          "published": "Wed, 23 Sep 2026 07:00:00 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
         }
@@ -876,8 +900,8 @@
       ]
     },
     {
-      "topic": "across america among brain dementia improves latin lifestyle program risk",
-      "headline": "Lifestyle Program Improves Brain Health Among Older Adults at Risk for Dementia Across Latin America - AAIC",
+      "topic": "aaic america brain improves latin lifestyle program",
+      "headline": "Lifestyle Program Improves Brain Health in Latin America | AAIC - AAIC",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
@@ -889,7 +913,7 @@
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Lifestyle Program Improves Brain Health Among Older Adults at Risk for Dementia Across Latin America - AAIC",
+          "title": "Lifestyle Program Improves Brain Health in Latin America | AAIC - AAIC",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmNsWGsxZC1tZTZ3NjZPWHJtcFpKWHdpVGpZSTBLcXF6STBhck1iZkEya2ZpMHVmQm90RU8yWGE2T2FzcXFFNzNaQnVhbWJUT2FraEVLb3htWG1sc2ZmQWJBZ0U5eEt6NXVUM19lMGFzSU5CNmRmTDdxdHg5alQ1YW1GVmpLZWtXcV9rZFNIcE5TUQ?oc=5",
           "source": "AAIC",
           "published": "Mon, 13 Jul 2026 11:00:25 GMT",
@@ -991,23 +1015,23 @@
       ]
     },
     {
-      "topic": "alzheimer brain early memory overall protects",
-      "headline": "Overall Brain Health Protects Memory From Early Alzheimer’s - Neuroscience News",
+      "topic": "brain helping omega supplement take your",
+      "headline": "The omega-3 supplement you take may not be helping your brain - CNN",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Neuroscience News"
+        "CNN"
       ],
-      "newest": "2026-05-16T07:00:00+00:00",
+      "newest": "2026-06-18T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Overall Brain Health Protects Memory From Early Alzheimer’s - Neuroscience News",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON3dDYnkxeksxV2p1bE10cGJ5RUVweHZ5cmZtQk40eDZEc0x6ZGJqM1EwLWJoMXEtQ1dzNFItbmZyNmpZWjl3VHNaWDlLT2plaXVjTXVLTVZUNUFhVnA0aFlHdG9MRW14dk9qS3FMTVM3M3VhdmZUTFlvbmhIZ3dqWnFTSQ?oc=5",
-          "source": "Neuroscience News",
-          "published": "Sat, 16 May 2026 07:00:00 GMT",
+          "title": "The omega-3 supplement you take may not be helping your brain - CNN",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYU5DWWlpSGlYZ29mbzJkZmhUOGY5bGlvU2VwNTFUUFJMQ2ZQRjh4SEtXWWNSZ1lMS2tXVFhkMTV5SnN0MWI3b3h4Tl84VG1oX3U0amViTndpYTRQMm5oVS1kLWY0Vjd6RERYVEtlYml3V0J3WGNsU0FvLUx2MnQ1UV80ZUpjUjg?oc=5",
+          "source": "CNN",
+          "published": "Thu, 18 Jun 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
         }
@@ -1106,23 +1130,23 @@
       ]
     },
     {
-      "topic": "alzheimer before body clock disruptions loss memory occur years",
-      "headline": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
+      "topic": "2023 acta alzheimer circadian disease dysfunction early physiologica rhythms rigat sleep stages",
+      "headline": "Dysfunction of circadian and sleep rhythms in the early stages of Alzheimer's disease - Rigat - 2023 - Acta Physiologica - Wiley Online Library",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "WashU Medicine"
+        "Wiley Online Library"
       ],
-      "newest": "2024-10-05T09:18:09+00:00",
+      "newest": "2023-03-31T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEFEei1UNEFRM1RuZnJUaE81VTJidTlLMm9iU3JsbUpYV3hkQnhLM3psOWZPRDRocFI0V09NZ0kzcmVSTE1IMUpGUGFNeXF6dFN0NjcyM0d6ejJ0TkpjVWJuTUFkUjJ5cUFHRXRyYzV1d3gyd0lSMzhNUG1ZWHlsTXh4aFo3NUdEbW5pQlkydng0OGhQdHRJ?oc=5",
-          "source": "WashU Medicine",
-          "published": "Sat, 05 Oct 2024 09:18:09 GMT",
+          "title": "Dysfunction of circadian and sleep rhythms in the early stages of Alzheimer's disease - Rigat - 2023 - Acta Physiologica - Wiley Online Library",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSTHZDOW9HeTVIVlBNS0NiLTRFZFB2RWJ4YmlYWTRGQzMtR08xc1ozV3Jhd1NTZW1jSi1HSTBFbmNqTFdyRmZnNG1tM0QtX3Rmcm9vT0VUcFhNUExPcUFTalJRWWFqcThiYzc0?oc=5",
+          "source": "Wiley Online Library",
+          "published": "Fri, 31 Mar 2023 07:00:00 GMT",
           "seed": "sleep health",
           "category": "sleep health"
         }
@@ -1244,29 +1268,6 @@
       ]
     },
     {
-      "topic": "drugs executive explores hanmi healthy obesity potential",
-      "headline": "Hanmi executive explores obesity drugs' potential for healthy aging - Chosunbiz",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Chosunbiz"
-      ],
-      "newest": "2026-12-04T06:11:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Hanmi executive explores obesity drugs' potential for healthy aging - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnpXRzlNNmxXNUtRNzI4WFZIMGpCQzBfVGlDOUF3ZXVSYTd5UjJJTENFR1FLSnE3RFQxM1FmUWpfdFFuTm1ESEVwMjR3NU9uMWlac2VzS3lkNjFyWlQ1TGtLRzVFR2luQXMzY0hQaEc2SkZTd3E3d1dwT2hHRWFlbNIBlAFBVV95cUxPQmhnZGhmZXlMQ0xqT0FNSkFVdXZvSndjVV9HNm9iZFFKVnBVbEY2NnUzSzVsY2hKRU5kNkVNbk9KZjF1c2VLQ2Q1OF9KeWtPNFZPX2h6Q2V0Z09mbGxtdVBzZGRBNGd6RVVUMmdIVEZPSEY0UTBmVkhqNmFVTGdTWWdlWXBqdW9zMUJ5RERnRlhFSElX?oc=5",
-          "source": "Chosunbiz",
-          "published": "Fri, 04 Dec 2026 06:11:00 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "brain danger hidden might process speeding sugar your",
       "headline": "Hidden Brain Danger: Why Sugar Might Be Speeding Up Your Aging Process - Futura, le média qui explore le monde",
       "category": "metabolic health",
@@ -1307,6 +1308,29 @@
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NY2YzcFZGTU50UlFpNWk1VWlOVVNpOUo5WDZBb2s0X3YxSURpdUZwbG5ia0tzNHQtVmxRZ0I3cFJXWUxyQTJtTFVpYldGalJPSVIzeEtkaTFla0lhTFRUa0tsWlVOX1hXWXgxSlQzOUFFOUtWTjdFU3MyaVJqUQ?oc=5",
           "source": "American Heart Association Journals",
           "published": "Mon, 08 Dec 2025 19:12:45 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "altered flexibility glucose kinetics metabolic occurs outlook",
+      "headline": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journal",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "American Physiological Society Journal"
+      ],
+      "newest": "2025-07-10T14:57:50+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journal",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MU3FNLUEwVXk2S294cUJOVHoyNnJwbXNjTWpkNkZ5bEFBSF83dUJjeUw1YVZ3MFVQRy1VRGl0ZlF1aXRHQUVTQ29iWjR2aVdrdEVxcUg1NmE1c01pM0JONXdnM3RQa05OcmQ1TWVJU01qb0dic1E?oc=5",
+          "source": "American Physiological Society Journal",
+          "published": "Thu, 10 Jul 2025 14:57:50 GMT",
           "seed": "metabolic health",
           "category": "metabolic health"
         }
@@ -1359,29 +1383,6 @@
       ]
     },
     {
-      "topic": "altered flexibility glucose kinetics metabolic occurs outlook",
-      "headline": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journal",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "American Physiological Society Journal"
-      ],
-      "newest": "2025-07-10T14:57:50+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journal",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MU3FNLUEwVXk2S294cUJOVHoyNnJwbXNjTWpkNkZ5bEFBSF83dUJjeUw1YVZ3MFVQRy1VRGl0ZlF1aXRHQUVTQ29iWjR2aVdrdEVxcUg1NmE1c01pM0JONXdnM3RQa05OcmQ1TWVJU01qb0dic1E?oc=5",
-          "source": "American Physiological Society Journal",
-          "published": "Thu, 10 Jul 2025 14:57:50 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "find itself ozempic scientists slow",
       "headline": "Scientists find Ozempic may slow aging itself - Science Daily",
       "category": "metabolic health",
@@ -1399,6 +1400,29 @@
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94WFFxbEJpWXBrMHdMVE1VYWMzaVNINVVWYUdfUW1meHFHajQtdzZKaWo4ZGdUbEJnRlpXNUZyeGtSZ3poaDNUenIzbmZhYlNfUjV6RU9mNEhELUFJOXJ3NzA1U3hhTUtCMnJ4LVo1WQ?oc=5",
           "source": "Science Daily",
           "published": "Sat, 12 Sep 2026 07:00:00 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "artificial diabetes implications review sweeteners",
+      "headline": "Artificial sweeteners and their implications in diabetes: a review - Frontiers",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Frontiers"
+      ],
+      "newest": "2024-06-24T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Artificial sweeteners and their implications in diabetes: a review - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVdjR3hSc1hscTlJVUVUZVRXbDFRYXduYi1UXzZKYjVkQ1NlWVJsU05nd1VoekxPbFd5Z1huVVZwS1p4bDM4RDlxSXBncEZuVUJlSm1MR2Utc3Z2V01GMzFFRi10Z2dEZjZGRnB0RzRLOGFIUWthajFtU1NTSnRYREFpSGEwdVhjeHVtYUVWNA?oc=5",
+          "source": "Frontiers",
+          "published": "Mon, 24 Jun 2024 07:00:00 GMT",
           "seed": "metabolic health",
           "category": "metabolic health"
         }
@@ -1635,29 +1659,6 @@
       ]
     },
     {
-      "topic": "actually growth hair that vitamins worth",
-      "headline": "Hair Growth Vitamins That Are Actually Worth It - The National Council on Aging (NCOA)",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The National Council on Aging (NCOA)"
-      ],
-      "newest": "2026-11-19T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Hair Growth Vitamins That Are Actually Worth It - The National Council on Aging (NCOA)",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RcDFzVmlhNE5PcGJTejZkZzN2ZVR6R2tNVmFJTGxUWGdjdElYTldQMHVseERyWGRPMHNxNHp4Z1VfdEwzOGhhZ3RLVWxEbnFIcmctS0FpcjYxMXlWMVo4LW53RmN4cFVWNnpTM1QtNWVyWU5nMEQ0LWJQVUtMZw?oc=5",
-          "source": "The National Council on Aging (NCOA)",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "best clinical compared evidence longevity supplements",
       "headline": "Best Longevity Supplements: Clinical Evidence Compared - Timeline Longevity",
       "category": "general wellness",
@@ -1675,6 +1676,29 @@
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONlAzX2hsenRoV2NpR3RaTjhFaVhYOVFMcEMtQ1M1dll0bEdWdlVxZGtCUzcxeEVOeW0zRzZ6c194b0lHdUxueU1kaFoyUlZHU2NqQ0xPT3hnS1ltb3h6TnFhWmZxemtDY0Iwc1pWRHIwSU1YVVpmUHNDaS1QWjB4VHMyYkdLOWNqc2FJ?oc=5",
           "source": "Timeline Longevity",
           "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "actually growth hair that vitamins worth",
+      "headline": "Hair Growth Vitamins That Are Actually Worth It - The National Council on Aging (NCOA)",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The National Council on Aging (NCOA)"
+      ],
+      "newest": "2026-11-19T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Hair Growth Vitamins That Are Actually Worth It - The National Council on Aging (NCOA)",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RcDFzVmlhNE5PcGJTejZkZzN2ZVR6R2tNVmFJTGxUWGdjdElYTldQMHVseERyWGRPMHNxNHp4Z1VfdEwzOGhhZ3RLVWxEbnFIcmctS0FpcjYxMXlWMVo4LW53RmN4cFVWNnpTM1QtNWVyWU5nMEQ0LWJQVUtMZw?oc=5",
+          "source": "The National Council on Aging (NCOA)",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1750,29 +1774,6 @@
       ]
     },
     {
-      "topic": "down really slow supplements they",
-      "headline": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Cleveland Clinic Health Essentials"
-      ],
-      "newest": "2026-02-26T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jenNOaU5KNXVpb3EwUXdDVlVlYzhZeTBOV1hCNGQ1RzA5Uk5KVC1PWndCdTZEc2h0OVN4dFU5VzNoQTd1OHBuaWJJZGJhX1RZZUVia2hRVXVQdVBzaFE?oc=5",
-          "source": "Cleveland Clinic Health Essentials",
-          "published": "Thu, 26 Feb 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "benefits explained methylated multivitamins possible",
       "headline": "Possible Benefits of Methylated Multivitamins Explained - Health.com",
       "category": "general wellness",
@@ -1790,6 +1791,29 @@
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UXzEtZUM2bnd5eDBWWllmU1RydUstdTBEOV9qb19sWC1pZTFlUFAyeDl3SUltUDNUYl9WZV9ZYXowbzFQbm1OM1p5bTRDazQ4elFYcHZDOFVORzl0bHFvRXBjRnZzMzdtbXBhV3VGYnZQdw?oc=5",
           "source": "Health.com",
           "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "down really slow supplements they",
+      "headline": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Cleveland Clinic Health Essentials"
+      ],
+      "newest": "2026-02-26T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jenNOaU5KNXVpb3EwUXdDVlVlYzhZeTBOV1hCNGQ1RzA5Uk5KVC1PWndCdTZEc2h0OVN4dFU5VzNoQTd1OHBuaWJJZGJhX1RZZUVia2hRVXVQdVBzaFE?oc=5",
+          "source": "Cleveland Clinic Health Essentials",
+          "published": "Thu, 26 Feb 2026 08:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
         }
@@ -1838,6 +1862,29 @@
           "published": "Tue, 09 Dec 2025 08:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "across architecture biology brain dementia pathways phenotype physiology risk sleep specific",
+      "headline": "Sleep physiology and the biology of brain aging: phenotype-specific pathways across the dementia risk architecture - Frontiers",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Frontiers"
+      ],
+      "newest": "2026-11-16T16:00:24+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Sleep physiology and the biology of brain aging: phenotype-specific pathways across the dementia risk architecture - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3BsVVZCNGhrZ0ZBUVota2hCbjRjbFhTMWVQaDNLVjZIeFdFVUp6NXFRVVpwME9tYm5fLTR0RHVwVnFoaWg5bEdXWjdDUUVpSXM3UzBXWUt1MDlRUGJrOWtHN0tkdG9hQ1dMdHFNbktJdVZvaDhfTmdUT2NhODRSdkdHdnNWMXBDaFB3d05aUEh6cVZxQzdkWWk4UlM?oc=5",
+          "source": "Frontiers",
+          "published": "Mon, 16 Nov 2026 16:00:24 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
         }
       ]
     },
@@ -1934,29 +1981,6 @@
       ]
     },
     {
-      "topic": "found half healthy million people scientists sleep spot studied sweet",
-      "headline": "Scientists Studied Half A Million People And Found A Sleep Sweet Spot For Healthy Aging - ZME Science",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "ZME Science"
-      ],
-      "newest": "2026-05-15T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Scientists Studied Half A Million People And Found A Sleep Sweet Spot For Healthy Aging - ZME Science",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fVzhwYTREVmpEZEgwWUF4UUlEVWItWlc0ZXJlSml2M3ZodlFZWXUtTWxKcUZfSmFmYTNkaWdnZmVpVUUtM2Z2Nk9pU3hxYnYtMW9od0dGS2NmM3Jva0IyeVRmeFgtWG83WnE0R3dERkNYcGRaSFE?oc=5",
-          "source": "ZME Science",
-          "published": "Fri, 15 May 2026 07:00:00 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "activity biological commercial digital longitudinal phenotyping rhythms using wearables",
       "headline": "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables - Nature",
       "category": "brain health",
@@ -2003,23 +2027,23 @@
       ]
     },
     {
-      "topic": "biological daily help rhythms slow suggests your",
-      "headline": "Your Daily Rhythms May Help Slow Biological Aging, Study Suggests - ScienceAlert",
+      "topic": "biological clocks dementia predict risk",
+      "headline": "Can Biological Aging Clocks Predict Dementia Risk? - Being Patient",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "ScienceAlert"
+        "Being Patient"
       ],
-      "newest": "2026-05-21T07:00:00+00:00",
+      "newest": "2026-08-31T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Your Daily Rhythms May Help Slow Biological Aging, Study Suggests - ScienceAlert",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjdmZzR3eVJISThQSTNDSHNVMDFuLUpsbDFMWnFOcnU4Z2ZTcWpfWHNWTl9WMTdXXzY3NW1KNll5ZkZVX3NpU2o3WmtLWE5TWHlkdFJ1TGtheWpXQXJjSVF0blNNZThJVF9KYWFTekIzbDZqUHhvWU13MER1YXN5VVZyeG5FOWhOUEJNWEFlczZlTkhRZF9Lbg?oc=5",
-          "source": "ScienceAlert",
-          "published": "Thu, 21 May 2026 07:00:00 GMT",
+          "title": "Can Biological Aging Clocks Predict Dementia Risk? - Being Patient",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmxJUXFDRmcxMFViM1NBcTVPc2psLXA5LVVhRGJwSXFHZkcwenF1dUFLdVI2a1AwZW9jLW5HX3VrTEpMZi01Yy03TmRtNDZYUGp0Nlpfdm5ITzlYS2VORkUzUHhUYW81b3JUVlRYaWVlODNscnIyZkp0WnZHNkRfVw?oc=5",
+          "source": "Being Patient",
+          "published": "Mon, 31 Aug 2026 07:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
         }
@@ -2095,29 +2119,6 @@
       ]
     },
     {
-      "topic": "boost brain deep forehead help insomnia patch powered signals sleep sticking tracks",
-      "headline": "Sticking it to insomnia: AI-powered forehead patch tracks brain signals to help boost deep sleep - Medical Xpress",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Medical Xpress"
-      ],
-      "newest": "2026-10-09T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Sticking it to insomnia: AI-powered forehead patch tracks brain signals to help boost deep sleep - Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk1XQURhR1NWcnNxdS1selUwQUpUTE4yUHJRYzdmaUg5bTIzZjV5aFh3WDBtNnAzTkNvUDQwelFZbHJ3NEZmVU9VRWEzVHZhdTFONW4wVGFVR1BBaUNMS1JJblpUNDZaOGtQMWhfZVNnekdKWFd1ZThLc25iLWNxY3NnNGE?oc=5",
-          "source": "Medical Xpress",
-          "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "devices editorial methods modulate neurotechnology sleep wearables",
       "headline": "Editorial: Methods to modulate sleep with neurotechnology, devices, or wearables - Frontiers",
       "category": "sleep health",
@@ -2135,6 +2136,29 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRmtLVHBuUzEtMDlhVzQwWVRZWVBxa1JiTTR3bXRnUkhnUUlhajVONFNyMXJfNWY1alNfT3lUTmx1MlhFeERFUy1Ed0VueUhXRDVCUzBhUnVjNHA2Z29oWlpzRHBkd3QwRHBBTUpLLUNvdEVrYUw5WFptZklsVUNpeW5USmlYcFdVYjNKMS1tdzhNQ3lR?oc=5",
           "source": "Frontiers",
           "published": "Fri, 30 Jan 2026 20:54:25 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "boost brain deep forehead help insomnia patch powered signals sleep sticking tracks",
+      "headline": "Sticking it to insomnia: AI-powered forehead patch tracks brain signals to help boost deep sleep - Medical Xpress",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Xpress"
+      ],
+      "newest": "2026-10-09T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Sticking it to insomnia: AI-powered forehead patch tracks brain signals to help boost deep sleep - Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk1XQURhR1NWcnNxdS1selUwQUpUTE4yUHJRYzdmaUg5bTIzZjV5aFh3WDBtNnAzTkNvUDQwelFZbHJ3NEZmVU9VRWEzVHZhdTFONW4wVGFVR1BBaUNMS1JJblpUNDZaOGtQMWhfZVNnekdKWFd1ZThLc25iLWNxY3NnNGE?oc=5",
+          "source": "Medical Xpress",
+          "published": "Fri, 09 Oct 2026 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2210,52 +2234,6 @@
       ]
     },
     {
-      "topic": "buds environment evolving into personalizes sleep that understands wearable",
-      "headline": "Evolving into an AI wearable that understands and personalizes the sleep environment: For me buds 2 - 동아일보",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "동아일보"
-      ],
-      "newest": "2026-10-23T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Evolving into an AI wearable that understands and personalizes the sleep environment: For me buds 2 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDMEdycm5KN2NFbGFqcVdQNXdGRVczakdFVF9vaGlJUlpiOWY3ZjlwbV9TZWYxVTRHdnl2aFlwV3ZGRFhGNDBoSm13YTYza2x6MXpwTzJ2eE1QQi1QcmlmLWV3aUZBZw?oc=5",
-          "source": "동아일보",
-          "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
-      "topic": "device extending promising results sleep suggests tactile time total wearable",
-      "headline": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "PsyPost"
-      ],
-      "newest": "2026-07-18T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjh5Qm5oTWdIQS1MY1VfX1BtakVKSFdsTFVUcndic2Zxa2VocmJNVF81cTgwZ08zanh4UHVSMTdjR0t0ckY3T3NOdHZiTDVoUF9Pcjk2LWpwMjRGTk12bXZBRVZsb2lya2J1djdWaGQySXYtRE9DcHRoNFhVM25jNDdXbjZKZ2U4bjJ5dko0S1RNZzZ0aS1tdGVtTW9yTnM3MTVZYzk0dFNyTHFS?oc=5",
-          "source": "PsyPost",
-          "published": "Sat, 18 Jul 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "audio best brain headbands more personalized sleep that training",
       "headline": "The Best Sleep Headbands That Use Personalized Audio, Brain Training And More - Forbes",
       "category": "sleep health",
@@ -2279,23 +2257,23 @@
       ]
     },
     {
-      "topic": "better chinese digital linked medicine outcomes platform traditional",
-      "headline": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
+      "topic": "buds environment evolving into personalizes sleep that understands wearable",
+      "headline": "Evolving into an AI wearable that understands and personalizes the sleep environment: For me buds 2 - 동아일보",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Bioengineer.org"
+        "동아일보"
       ],
-      "newest": "2026-11-19T08:00:00+00:00",
+      "newest": "2026-10-23T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJvWVFtOTdGQlRCWEFubkppdXdkM01tNUktbkZQWklTUl9vMDRGQ3cybU10d0psVUEwa01SYmVBdERqRzdEb2FoeDMwNGMzSzdUSU1WenowVFRMbkQtaUJPTEp0eUEwOUY3Yml6eWZfX2xsQ3JqN0JCSTNSZWNIWlRKUUpjQWg3R0hPdC14ZjZER0F5blFzLVVYOWRtdFZRaVlQLTNaRzAxenF0VWZBdUFR?oc=5",
-          "source": "Bioengineer.org",
-          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "title": "Evolving into an AI wearable that understands and personalizes the sleep environment: For me buds 2 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDMEdycm5KN2NFbGFqcVdQNXdGRVczakdFVF9vaGlJUlpiOWY3ZjlwbV9TZWYxVTRHdnl2aFlwV3ZGRFhGNDBoSm13YTYza2x6MXpwTzJ2eE1QQi1QcmlmLWV3aUZBZw?oc=5",
+          "source": "동아일보",
+          "published": "Fri, 23 Oct 2026 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2325,23 +2303,69 @@
       ]
     },
     {
-      "topic": "ballistographic behavioural medicine potential sleep technology untapped",
-      "headline": "The untapped potential of ballistographic technology in behavioural sleep medicine - Nature",
+      "topic": "better chinese digital linked medicine outcomes platform traditional",
+      "headline": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Nature"
+        "Bioengineer.org"
       ],
-      "newest": "2026-03-25T07:00:00+00:00",
+      "newest": "2026-11-19T08:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "The untapped potential of ballistographic technology in behavioural sleep medicine - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vN1ZMc25YZTV3M0U0VUZSMWxTQ0w3czZLMFp5Y3EtaVd3WmczUU8xaUFZanlabENYbVFTTXljQmNmT0ZPaHo0Y2lZekg0VVlXaHB4aWVsMDhacWFVeWZz?oc=5",
-          "source": "Nature",
-          "published": "Wed, 25 Mar 2026 07:00:00 GMT",
+          "title": "Digital Traditional Chinese Medicine Platform Linked to Better Outcomes in Older Adults - Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFJvWVFtOTdGQlRCWEFubkppdXdkM01tNUktbkZQWklTUl9vMDRGQ3cybU10d0psVUEwa01SYmVBdERqRzdEb2FoeDMwNGMzSzdUSU1WenowVFRMbkQtaUJPTEp0eUEwOUY3Yml6eWZfX2xsQ3JqN0JCSTNSZWNIWlRKUUpjQWg3R0hPdC14ZjZER0F5blFzLVVYOWRtdFZRaVlQLTNaRzAxenF0VWZBdUFR?oc=5",
+          "source": "Bioengineer.org",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "device extending promising results sleep suggests tactile time total wearable",
+      "headline": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "PsyPost"
+      ],
+      "newest": "2026-07-18T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjh5Qm5oTWdIQS1MY1VfX1BtakVKSFdsTFVUcndic2Zxa2VocmJNVF81cTgwZ08zanh4UHVSMTdjR0t0ckY3T3NOdHZiTDVoUF9Pcjk2LWpwMjRGTk12bXZBRVZsb2lya2J1djdWaGQySXYtRE9DcHRoNFhVM25jNDdXbjZKZ2U4bjJ5dko0S1RNZzZ0aS1tdGVtTW9yTnM3MTVZYzk0dFNyTHFS?oc=5",
+          "source": "PsyPost",
+          "published": "Sat, 18 Jul 2026 07:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "digital ecosystem interventions into microbiome mood neuroimmune precision signals sleep translating twin",
+      "headline": "AI digital-twin ecosystem translating gut-microbiome–neuroimmune signals into precision sleep–mood interventions - Frontiers",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Frontiers"
+      ],
+      "newest": "2026-03-25T20:01:01+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "AI digital-twin ecosystem translating gut-microbiome–neuroimmune signals into precision sleep–mood interventions - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSV9uVzdVS2tMX21ZZWJKUERmaWhfRkVsZUR0emJMa09ZeEpSU2wwQVhNVk9DZ0FEQUdrNE9xM0x5bExIdy1ldi0tVkkwWU1iYlBxZmpDWTJfbmVxdlhjSTREMWR0bVpIdWNOWjlkZTZTQzZCUk1RUkxUMC1CNTVvam14RFBZdmNlb3BjUDQ2WktCQQ?oc=5",
+          "source": "Frontiers",
+          "published": "Wed, 25 Mar 2026 20:01:01 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2365,29 +2389,6 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjhoSEFlbFJoQmE1TEFGR0g5ZVhETHZVZXJJMUxZUlZlYU9aTEtyV05NV0lLR3duM1dHSVdtNFVZUGJZZC1ldWFCRmtFdkZ1WGRlQXdkZ294dmZYUGZxSlZ0bFRuVERvMW9xcndqMC1VVjVuX2pNNlZ2Vm1OV0lhVlVJcUJFcHpNbWZ1aVNOdUlkQXRNbmRvcGcteFBlcDhKOHFPM2NzNFZxbHZ3Q05UVmZCNA?oc=5",
           "source": "Mintz",
           "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "coverage expands know medicare should",
-      "headline": "What Older Adults Should Know About GLP-1s as Medicare Coverage Expands - The New York Times",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The New York Times"
-      ],
-      "newest": "2026-07-09T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "What Older Adults Should Know About GLP-1s as Medicare Coverage Expands - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aNFhvSTBqMUNGdU5rLV81bkRXUGl3aGhUVVFNMnlQWVdpbjBwT25GR25ONDFYWTZsRnhWY3BiVUVJNF93Y3NkUUVScE94dUw4V2Voc0pKcEpQbE01Y3M1SGZlbFFlZ3NHQWc?oc=5",
-          "source": "The New York Times",
-          "published": "Thu, 09 Jul 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2463,29 +2464,6 @@
       ]
     },
     {
-      "topic": "2026 biohacks habits healthy matter more proven survey than that",
-      "headline": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - US News Health",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "US News Health"
-      ],
-      "newest": "2026-09-01T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - US News Health",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2lTQXhFVC1kTnBFZUduX3RSUFdrWHhfWVYwcVJheHVyYkFhdHVVTTNOYWlLSUlzUktNODcwRm04a05kUkducUc2c1NuZUliUWloSzhkOXBRdW5QWjhhS0VJWEhKUWFuM1lJd2tEZVVlQVZWVWtfUXl6X3NtUkdLYzFwS1hTQnU4eDNZV2JGeUdjd29aSlNzNzNjLVR0c2wwczR1LXVlQ3VlcDdlYWRsaWVaUV9BM3c?oc=5",
-          "source": "US News Health",
-          "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "extension healthy human life longevity shift valuing",
       "headline": "The Longevity Shift: Valuing The Extension Of Healthy Human Life - Ark Invest",
       "category": "metabolic health",
@@ -2509,6 +2487,29 @@
       ]
     },
     {
+      "topic": "2026 biohacks habits healthy matter more proven survey than that",
+      "headline": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - Health US News",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Health US News"
+      ],
+      "newest": "2026-09-01T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - Health US News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2lTQXhFVC1kTnBFZUduX3RSUFdrWHhfWVYwcVJheHVyYkFhdHVVTTNOYWlLSUlzUktNODcwRm04a05kUkducUc2c1NuZUliUWloSzhkOXBRdW5QWjhhS0VJWEhKUWFuM1lJd2tEZVVlQVZWVWtfUXl6X3NtUkdLYzFwS1hTQnU4eDNZV2JGeUdjd29aSlNzNzNjLVR0c2wwczR1LXVlQ3VlcDdlYWRsaWVaUV9BM3c?oc=5",
+          "source": "Health US News",
+          "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
       "topic": "drug facts medicare negotiation price",
       "headline": "Key Facts About Medicare Drug Price Negotiation - KFF",
       "category": "metabolic health",
@@ -2526,6 +2527,29 @@
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnptdnZFdFZRVWhWVDdMVHNhY19EU1hya0stZ2dDbHZoZnJNWExlSGF5bks2ejVsRjU2LXZpTW1sb0wtWFBWTG4zVXowc0tvd0NvcTVibU12R1JFVGs3MUhYeG4wX3J0dmg0WjNfQTV6NkxBVHQxTndyTEdnRHctMklHUQ?oc=5",
           "source": "KFF",
           "published": "Wed, 11 Mar 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "biological clock daily multivitamin slow ticking",
+      "headline": "Daily Multivitamin May Slow Ticking of Biological Aging Clock - MedPage Today",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MedPage Today"
+      ],
+      "newest": "2026-03-09T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Daily Multivitamin May Slow Ticking of Biological Aging Clock - MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4ZkhIcDVNQkh2cXpRd3lZMWRKUE9ZNHFQNEtfUVJteUtlSEVaS2p5cFlvdkRmU3Y3SEtjUFdUeTh0amQxNTc2TFBVWGxna0ZJUjRDZnhlVEVFUVZGUmh6dDVXcHhacmFLZ0E?oc=5",
+          "source": "MedPage Today",
+          "published": "Mon, 09 Mar 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2593,27 +2617,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXItYlFqVlZoWEFPU1M1eHB0ZExnWGRleTdESXFmQ0NtQnVCVjc1d3lMUU9zTkpzcnViVnZnanQ0b1VXNVZ1eERqTEdNck9mbDdSanU1enBRNmEyUW1NX0R4SGRpaVRLcjkwbnhkM1p5YWdYUFBoSVAxMko2Ulc2NEJKR2tSNVhwY1gySEEzd0Y2UnE0czRoWDJ4TmM3b0paUDJWRmk5YWlzZXVRU0Y3NW1YZ3hERzE1?oc=5",
           "source": "",
           "published": "Sun, 06 Dec 2026 07:05:42 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "healthy hsrc standard supports times",
-      "headline": "HSRC supports healthy aging - Times-Standard",
-      "category": "general wellness",
-      "score": 4.0,
-      "mention_count": 1,
-      "source_count": 0,
-      "sources": [],
-      "newest": "2026-12-08T11:34:09+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "HSRC supports healthy aging - Times-Standard",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ1FpRDZTNy1ldGpvUFRpdnliVEFtRWY3aVRPdlQ5VHZyNXZxUnVJbm1xQUg0S0VoZkFJRndTa1BtTl93ZjRCZnJPcm5WTmUyUFJ2bFlkZlVlaGdpdjVqNkRSaGtCdjJoakxzZmtlMkpOd3A2a282VnlnTEN1Vk9VeQ?oc=5",
-          "source": "",
-          "published": "Tue, 08 Dec 2026 11:34:09 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
         }
