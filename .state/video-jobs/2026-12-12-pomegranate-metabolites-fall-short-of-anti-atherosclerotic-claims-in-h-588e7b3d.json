@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
-  "trend": null,
+  "trend": {
+    "rank": 5,
+    "reader_visits": 22
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#D98A2B",
   "stroke_color": "#181A1B",
