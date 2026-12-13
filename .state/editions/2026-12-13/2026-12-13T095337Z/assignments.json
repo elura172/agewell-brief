@@ -1,0 +1,16 @@
+{
+  "edition_angle": "Mapping structural and regional patterns of neurodegenerative atrophy across distinct clinical pathologies.",
+  "assignments": [
+    {
+      "article_id": "c1307e7a2a70d1caa6389270",
+      "role": "lead",
+      "angle": "Normative modeling across large-scale cohort data reveals shared versus disease-specific deep grey matter volumetric and shape alterations across distinct neurodegenerative conditions.",
+      "confidence": 0.88,
+      "reason": "This study employs a rigorous multi-atlas segmentation pipeline and normative modeling across 3,351 participants to evaluate structural deep grey matter involvement across distinct clinical pathologies (AD, FTD, MS, PD). It avoids the overrepresented Amyloid/Alzheimer's focus by addressing broader neurodegenerative structural patterns."
+    }
+  ],
+  "held_back": [
+    "6e3dfbc24d591e47f425248e"
+  ],
+  "mode": "agent"
+}

@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "d912f17a7ff6249399d4087c": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Correlates circadian sleep disruptions with dementia risk in older adults without establishing or testing a specific biological pathway, and closely retreads heavily covered themes.",
+      "angle": "Investigate whether circadian rest-activity fragmentation acts as an early upstream driver or merely an early biomarker of neurodegeneration.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "clinical_case_report",
+      "reason": "Single clinical case report outlining extreme hypernatremia in Alzheimer's. Important clinical alert regarding electrolyte masking in dementia, but lacks broad statistical or novel mechanistic insights.",
+      "angle": "How fluid intake deficits in advanced Alzheimer's trigger rapid central nervous system damage via extreme hypernatremia.",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 54,
+      "decision": "hold",
+      "novelty_type": "narrative_review",
+      "reason": "Provides a useful summary of the exercise-gut microbiome-intestinal barrier axis, but explicitly notes a lack of consistent translational evidence in humans.",
+      "angle": "Why promising animal data on gut microbial metabolites and exercise fails to translate into human muscle performance.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "missing_abstract_observational",
+      "reason": "Abstract is missing, and masticatory performance association with disability/death is a standard epidemiological correlation lacking demonstrated biological mechanism in the record.",
+      "angle": "The physiological link between impaired mastication and systemic functional decline in cognitive impairment.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural_livestock_study",
+      "reason": "Agricultural livestock study on dietary resveratrol in Tibetan sheep. Fails criteria targeting human healthspan and aging.",
+      "angle": "None (livestock study).",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant_environmental_toxicology",
+      "reason": "Botanical/crop environmental toxicology study evaluating microplastics and cadmium in cucumber seedlings with no relevance to human healthspan.",
+      "angle": "None (plant science study).",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquaculture_environmental_toxicology",
+      "reason": "Aquatic toxicology study examining microplastics and ciprofloxacin in marine medaka fish with no aging or human healthspan application.",
+      "angle": "None (aquacultural toxicology study).",
+      "mode": "agent"
+    },
+    "6e3dfbc24d591e47f425248e": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "mechanistic_preclinical_discovery",
+      "reason": "Demonstrates a concrete molecular mechanism where systemic catechol moiety treatment prevents amyloid-beta aggregation, clearing plaque burden and rescuing synaptic plasticity in an AD mouse model.",
+      "angle": "How the core catechol structure of neurotransmitters directly interferes with amyloid aggregation to rescue synaptic function.",
+      "mode": "agent"
+    },
+    "c1307e7a2a70d1caa6389270": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "normative_structural_modeling",
+      "reason": "Massive multi-cohort dataset (3,351 subjects) establishing normative volume and shape modeling across 21 deep grey matter nuclei to differentiate distinct neurodegenerative pathologies.",
+      "angle": "Using 3D deep grey matter shape and volume modeling to map shared vs. disease-specific neurodegeneration signatures.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "6e3dfbc24d591e47f425248e",
+    "c1307e7a2a70d1caa6389270"
+  ],
+  "held_back": [
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "0eacbb9bdeb945a34a625f90",
+    "8dfea6330bdc6300c7e2f9a4",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d"
+  ],
+  "mode": "agent"
+}
