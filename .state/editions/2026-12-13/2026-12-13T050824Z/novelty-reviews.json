@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "clinical case report",
+      "reason": "Single clinical case report describing severe hypernatremia in an Alzheimer's patient. While clinically striking, it represents a known medical complication rather than a novel mechanistic discovery or translational breakthrough in aging biology.",
+      "angle": "How extreme electrolyte imbalances mimic or accelerate neurological decline in advanced dementia.",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "narrative review",
+      "reason": "Broad narrative review summarizing existing connections between exercise, diet, and the gut microbiome. Lacks a singular, high-novelty breakthrough or unexpected mechanistic pivot.",
+      "angle": "Beyond the hype: what temporary heat stress and sustained fiber intake actually do to the aging gut barrier.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Purely observational/epidemiological link between physical activity, sleep quality, and dementia risk without demonstrating a concrete cellular or biophysical mechanism.",
+      "angle": "How internal biological clocks dictate cognitive resilience in later life.",
+      "mode": "agent"
+    },
+    "2c2bab802493478460034cd8": {
+      "score": 92,
+      "decision": "commission",
+      "novelty_type": "immunometabolic mechanism",
+      "reason": "Outstanding mechanistic discovery showing that the APOE4 variant impairs copper-glutathione homeostasis in neutrophils, driving intracellular copper accumulation, redox failure, and bacterial vulnerability—all of which are pharmacologically reversible via copper chelation.",
+      "angle": "Rescuing immune failure: how targeted copper chelation reverses APOE4-driven neutrophil dysfunction.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "animal nutrition study",
+      "reason": "Livestock/agricultural animal study (Tibetan sheep) testing resveratrol supplementation effects on redox status and gut barrier parameters. Below threshold for human healthspan relevance.",
+      "angle": "Multi-omics insights into how dietary antioxidants reshape mucosal barrier integrity in ruminants.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural/plant contamination",
+      "reason": "Plant toxicology study evaluating microplastics and heavy metal co-exposure in cucumber seedlings. Irrelevant to human aging biology or healthspan.",
+      "angle": "Mapping microplastic accumulation in plant vascular tissues using LA-ICP-MS imaging.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquatic ecotoxicology",
+      "reason": "Aquatic ecotoxicology study examining microplastic aging and antibiotic bioaccumulation in marine fish. Holds no relevance to human longevity or clinical gerontology.",
+      "angle": "How environmental aging alters microplastic-mediated antibiotic uptake in marine organisms.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "observational cohort",
+      "reason": "Cohort study investigating masticatory performance and functional disability or death in older adults. Lacks a detailed cellular or physiological mechanism.",
+      "angle": "Chewing efficiency as a silent predictor of functional independence in aging cohorts.",
+      "mode": "agent"
+    },
+    "10717cd3c6a54ecb9d3748fc": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "literature review",
+      "reason": "Critical narrative review examining time perception under fatigue and cognitive workload conditions. Interesting psychological topic, but lacks a concrete aging biology or healthspan breakthrough.",
+      "angle": "Why sleep loss and exhaustion distort internal clocks: untangling pacemaker-accumulator models.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "2c2bab802493478460034cd8"
+  ],
+  "held_back": [
+    "b547f23a10cfee24fb9cc8ef",
+    "0eacbb9bdeb945a34a625f90",
+    "d912f17a7ff6249399d4087c",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4",
+    "10717cd3c6a54ecb9d3748fc"
+  ],
+  "mode": "agent"
+}
