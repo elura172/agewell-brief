@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad narrative review",
+      "reason": "This review summarizes well-known observations about exercise, diet, and gut microbiome composition without presenting new mechanistic discoveries or specific actionable clinical insights. The conclusion that fiber, polyphenols, and exercise support gut health is standard guidance.",
+      "angle": "Why animal models of exercise-induced microbiome changes consistently fail to translate to human performance.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Correlations between physical inactivity, poor sleep/circadian disruption, and dementia risk are widely reported and lack a granular physical mechanism in this summary.",
+      "angle": "How tracking non-exercise physical activity (NEAT) and sleep fragmentation together improves early dementia prediction.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "single clinical case report",
+      "reason": "Presents an extreme clinical case (serum sodium reaching 193.6 mmol/L) in a single Alzheimer's patient. While illustrative of hypernatremia risk when cognitive impairment obscures thirst signaling, single case reports have low generalizability.",
+      "angle": "Electrolyte masking in cognitive decline: Why acute thirst loss in advanced Alzheimer's can trigger catastrophic neurological collapse.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "livestock production study",
+      "reason": "This is an agricultural animal study investigating dietary resveratrol supplementation in Tibetan sheep.",
+      "angle": "None relevant for human healthspan.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant biology study",
+      "reason": "Focuses on microplastic and heavy metal toxicity in cucumber seedlings using LA-ICP-MS imaging.",
+      "angle": "None relevant for human healthspan.",
+      "mode": "agent"
+    },
+    "ef52d3b396a3ad651b2f7213": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "mechanistic framework",
+      "reason": "Presents a novel theoretical framework connecting estrogen loss (specifically via GPER/Nrf2/GPX4 pathways) to iron-dependent ferroptosis in intervertebral disc degeneration (IVDD), offering a clear biochemical hypothesis for why postmenopausal women suffer accelerated disc breakdown.",
+      "angle": "Is postmenopausal back pain driven by ferroptosis? How estrogen loss leaves intervertebral disc cells vulnerable to iron-induced cell death.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational cohort correlation",
+      "reason": "The title indicates an observational cohort study linking masticatory performance to disability/death. Without underlying biological mechanisms provided in the abstract, it remains a standard functional association study.",
+      "angle": "Evaluating objective chewing efficiency as a physical biomarker for systemic frailty.",
+      "mode": "agent"
+    },
+    "dc6b6ceedfaef75bd34ba2a3": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "out-of-scope technology",
+      "reason": "This article focuses on IoT cybersecurity algorithms for financial data, completely outside the scope of biology, aging, and medicine.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "9a50c14b2768db12a576846e": {
+      "score": 65,
+      "decision": "commission",
+      "novelty_type": "computational neuroscience mechanism",
+      "reason": "Demonstrates that feedforward neural networks trained purely on positional estimation naturally develop Bayesian causal inference without requiring explicit dedicated decision circuitry, answering a fundamental neuroscientific question about sensory integration.",
+      "angle": "How the brain solves multisensory illusions without dedicated machinery: feedforward networks naturally evolve Bayesian causal inference.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "ef52d3b396a3ad651b2f7213",
+    "9a50c14b2768db12a576846e"
+  ],
+  "held_back": [
+    "0eacbb9bdeb945a34a625f90",
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "8dfea6330bdc6300c7e2f9a4",
+    "dc6b6ceedfaef75bd34ba2a3"
+  ],
+  "mode": "agent"
+}
