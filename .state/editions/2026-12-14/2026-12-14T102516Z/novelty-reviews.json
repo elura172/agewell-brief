@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "Broad Review / Narrative Overview",
+      "reason": "This is a broad narrative review summarizing general literature on Traditional Chinese Medicine metabolites and mitochondrial function in Alzheimer's disease. It lacks a specific novel experimental discovery or targeted mechanistic breakthrough.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "Irrelevant Domain (Telecommunications)",
+      "reason": "This study focuses on 5G physical-layer channel estimation for UAV-assisted IoT communication systems, which is completely unrelated to human aging, longevity, or biology.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "Review / Observational Synthesis",
+      "reason": "A narrative review summarizing existing human and animal data on exercise, diet, and gut microbiome composition. It highlights inconsistency in human data and does not present fresh experimental findings.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "Agricultural / Livestock Study",
+      "reason": "This study investigates dietary resveratrol supplementation in Tibetan sheep for agricultural/livestock nutrition. Per editorial policy, livestock and animal production studies are held back.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "Observational Epidemiology",
+      "reason": "Reports a general observational association between low activity, poor sleep, and doubled dementia risk without isolating a novel cellular or biophysical mechanism.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "458ecf1e05a6bb95956142fc": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "Correlational / Machine Learning Biomarker",
+      "reason": "Identifies gut microbiota signatures for AD diagnosis using machine learning algorithms in a small cohort (n=95). While methodologically rigorous, it relies on observational compositional correlation rather than testing a concrete physical biological mechanism.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "Plant Bio-Clearing / Environmental Toxicology",
+      "reason": "Examines microplastics and cadmium co-exposure in cucumber seedlings. Irrelevant to human healthspan, biological aging, or gerontology.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "7d2b1d2b09932174370e97de": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "Targeted Molecular Chemistry & Pathway Inhibition",
+      "reason": "Presents a clear multi-target pharmacological mechanism: dual sub-nanomolar inhibition of ALR2 and SDH in the polyol pathway. Demonstrates direct structural interactions (Tyr48/His110 binding and zinc chelation) that clear tissue sorbitol and preserve myo-inositol in vivo.",
+      "angle": "How dual-target polyol pathway inhibitors prevent diabetic tissue damage by restoring myo-inositol while stopping toxic sorbitol accumulation.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Empty Abstract / Functional Correlation",
+      "reason": "The candidate entry lacks abstract text, providing only a title linking masticatory performance to disability/death. Lacks any disclosed biological or cellular mechanism.",
+      "angle": "N/A",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "7d2b1d2b09932174370e97de"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0f2d6f59331dff378de9dd51",
+    "0eacbb9bdeb945a34a625f90",
+    "df02dbb0f921ce3e87d58262",
+    "d912f17a7ff6249399d4087c",
+    "458ecf1e05a6bb95956142fc",
+    "9404da098bb029ddba1c98c8",
+    "8dfea6330bdc6300c7e2f9a4"
+  ],
+  "mode": "agent"
+}
