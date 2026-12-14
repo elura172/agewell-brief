@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "d912f17a7ff6249399d4087c": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Reiterates well-known observational links between circadian rhythm disruptions, low physical activity, poor sleep, and dementia risk without isolating a novel cellular or biophysical mechanism.",
+      "angle": "Circadian alignment and sleep quality markers as prospective risk stratifiers for cognitive decline in older adults.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "clinical case report",
+      "reason": "Highlights extreme hypernatremia (193.6 mmol/L) obscuring baseline Alzheimer's neurological symptoms, but single-patient case reports carry low generalized reader novelty.",
+      "angle": "How severe electrolyte disturbances mask and exacerbate central nervous system decline in advanced dementia.",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "translational gap review",
+      "reason": "Provides a rigorous reality check on gut microbiome interventions: highlights the biological mechanics (heat/vigorous exercise compromising intestinal barrier integrity) while detailing why promising animal microflora interventions fail to translate to human performance.",
+      "angle": "Why promising animal gut microbiome interventions fail to boost human exercise performance and barrier resilience.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "missing content",
+      "reason": "The candidate entry lacks a summary body and relies on routine observational correlation between mastication and functional disability.",
+      "angle": "Masticatory efficiency as a functional biomarker for systemic health decline in older adults.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "agricultural feed study",
+      "reason": "Focuses on resveratrol supplementation in livestock (Tibetan sheep feed trials), which falls directly into the domain of commercial animal husbandry/agriculture.",
+      "angle": "Resveratrol supplementation impacts on ruminant mucosal barrier genes and gut fungi.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant toxicology study",
+      "reason": "Investigates microplastics and heavy metal toxicity in cucumber seedlings; lacks human healthspan, physiological, or aging relevance.",
+      "angle": "Synergistic uptake of microplastics and cadmium in crop vascular tissue.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "ecotoxicology / aquaculture study",
+      "reason": "Focuses on microplastic aging and ciprofloxacin bioaccumulation in marine medaka fish, lacking human aging or healthspan application.",
+      "angle": "Environmental plastic aging alters antibiotic accumulation patterns in marine fish.",
+      "mode": "agent"
+    },
+    "a3b7f8cf8e46feeba33a496f": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "biophysical organ-crosstalk mechanism",
+      "reason": "Identifies a specific molecular sensor (pulmonary Npy2r+ sensory neurons at the alveolar epithelial-endothelial interface) that independently coordinates cardiorespiratory suppression, preventing exercise-induced organ stress and regulating heart rate recovery.",
+      "angle": "The lung-to-brain sensory circuit: how Npy2r+ vagal neurons protect the heart and lungs from stress during physical exertion.",
+      "mode": "agent"
+    },
+    "dc6b6ceedfaef75bd34ba2a3": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "out of domain software paper",
+      "reason": "Covers financial cybersecurity algorithms (LSTM-SAEN-ResNet for IoT financial data) with zero connection to health, biology, or aging.",
+      "angle": "Deep learning architectures for anomaly detection in financial Internet of Things systems.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "0eacbb9bdeb945a34a625f90",
+    "a3b7f8cf8e46feeba33a496f"
+  ],
+  "held_back": [
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "8dfea6330bdc6300c7e2f9a4",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "dc6b6ceedfaef75bd34ba2a3"
+  ],
+  "mode": "agent"
+}
