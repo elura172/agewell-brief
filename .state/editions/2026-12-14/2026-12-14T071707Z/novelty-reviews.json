@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "review_paper",
+      "reason": "This is a broad literature review summarizing known interactions between traditional Chinese medicine metabolites and mitochondrial dynamics in Alzheimer's. It lacks a primary, novel experimental finding or mechanism.",
+      "angle": "Mapping TCM botanical extracts to mitochondrial quality control checkpoints in neurodegeneration.",
+      "mode": "agent"
+    },
+    "0eacbb9bdeb945a34a625f90": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "narrative_review",
+      "reason": "A general narrative review of exercise, diet, and the gut microbiome without a breakthrough mechanistic leap or new clinical intervention trial.",
+      "angle": "Disentangling short-chain fatty acid signaling from training adaptations in the gut mucosa.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Purely observational correlation between lifestyle/sleep factors and dementia risk, lacking a detailed or novel cellular/biophysical mechanism tested in the paper.",
+      "angle": "Circadian friction as an early clinical flag for cognitive decline.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 28,
+      "decision": "hold",
+      "novelty_type": "case_report",
+      "reason": "A single-patient clinical case report of severe hypernatremia in an Alzheimer's patient, presenting standard clinical challenges rather than novel mechanistic insight.",
+      "angle": "Recognizing stealth electrolyte imbalances in cognitively impaired elders.",
+      "mode": "agent"
+    },
+    "df02dbb0f921ce3e87d58262": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "animal_livestock_study",
+      "reason": "Agricultural study on Tibetan sheep physiology and resveratrol supplementation. Held back per rules against livestock/agricultural production research.",
+      "angle": "Resveratrol modulation of mucosal barrier integrity in ruminant models.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "environmental_agriculture",
+      "reason": "Plant toxicity and microplastic/cadmium bioaccumulation study in cucumber seedlings. Irrelevant to human healthspan or aging mechanics.",
+      "angle": "LA-ICP-MS imaging of microplastic and heavy metal synergism in plant vascular tissues.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "aquatic_ecotoxicology",
+      "reason": "Ecotoxicology study on microplastics and antibiotic bioaccumulation in marine fish (Oryzias melastigma). Outside our aging/healthspan scope.",
+      "angle": "Aged microplastic surfaces as vectors for antibiotic accumulation in aquatic life.",
+      "mode": "agent"
+    },
+    "8dfea6330bdc6300c7e2f9a4": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational_cohort",
+      "reason": "Cohort study on masticatory performance and risk of functional disability. While intriguing, it lacks a defined cellular or molecular mechanism.",
+      "angle": "Masticatory efficiency as a physical biomarker for frailty and functional decline.",
+      "mode": "agent"
+    },
+    "0be3e005c51a959434fe1134": {
+      "score": 76,
+      "decision": "commission",
+      "novelty_type": "comparative_neuroscience",
+      "reason": "A striking comparative study using ultra-high-field quantitative MRI and X-ray fluorescence microscopy showing that human-like subcortical brain iron accumulation ('brain rusting') is shared with chimpanzees, challenging assumptions of human-specific vulnerability.",
+      "angle": "Chimpanzee neuroimaging shatters the theory that subcortical iron accumulation is uniquely human.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "0be3e005c51a959434fe1134"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0eacbb9bdeb945a34a625f90",
+    "d912f17a7ff6249399d4087c",
+    "b547f23a10cfee24fb9cc8ef",
+    "df02dbb0f921ce3e87d58262",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "8dfea6330bdc6300c7e2f9a4"
+  ],
+  "mode": "agent"
+}
