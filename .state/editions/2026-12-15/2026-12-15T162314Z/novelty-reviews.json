@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad narrative review",
+      "reason": "This is a broad narrative review summarizing known mitochondrial mechanisms (mitophagy, energy metabolism) of Traditional Chinese Medicine extracts without presenting a specific new empirical discovery or distinct novel biological pathway.",
+      "angle": "How targeted TCM plant metabolites preserve mitochondrial dynamics and mitophagy in models of neurodegeneration.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "off-topic domain (telecommunications)",
+      "reason": "This paper focuses entirely on 5G Internet-of-Things physical layer channel estimation for unmanned aerial vehicles, carrying zero relevance to biology, healthy aging, or clinical medicine.",
+      "angle": "N/A - Irrelevant to human longevity and biological aging.",
+      "mode": "agent"
+    },
+    "041d0a7444a5d6c9ca28a9b3": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "surprising biological mechanism",
+      "reason": "Offers a strong counter-intuitive finding: excessive muscular exertion triggers systemic pro-aging signaling pathways affecting non-muscle organs across the body.",
+      "angle": "When exercise turns toxic: How overexerted muscles secrete systemic pro-aging signals to distant organs.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "empty / observational cohort",
+      "reason": "Contains no abstract text or physiological data, and relies on generic observational survey associations between sleep/insomnia and intrinsic capacity.",
+      "angle": "N/A - Lacks abstract details and concrete biological mechanism.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational risk index",
+      "reason": "Lacks text details beyond a generic title about metabolic risk indices and dementia correlation; lacks granular biological mechanism.",
+      "angle": "Combining metabolic risk scoring with genetic risk profiles to predict structural brain atrophy.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical agriculture / environmental toxicity",
+      "reason": "Focuses strictly on cucumber seedling toxicology exposed to microplastics and cadmium; falls under plant production/botany rules.",
+      "angle": "N/A - Plant toxicity study with no human healthspan or aging model.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "aquaculture / environmental toxicology",
+      "reason": "Focuses on microplastic aging and antibiotic bioaccumulation in marine medaka fish, falling under environmental ecotoxicology/aquaculture.",
+      "angle": "N/A - Fish ecotoxicology with no direct translation to human longevity.",
+      "mode": "agent"
+    },
+    "f31485ebcc7e1d5ca7df9901": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "narrative review / stratified observational data",
+      "reason": "While it examines dietary pattern effects stratified by plasma p-tau217 and amyloid biomarkers, it is a narrative review presenting post hoc and observational cohort interactions rather than a novel physiological breakthrough.",
+      "angle": "Do Alzheimer's blood biomarkers alter how your brain responds to healthy dietary patterns?",
+      "mode": "agent"
+    },
+    "fc53b5f1b0a677c4a0e62457": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "metabolomic signature mapping",
+      "reason": "Identifies a precise 68-metabolite signature linked to MIND diet adherence and maps these specific sparse principal component profiles directly to clinical plasma neurodegeneration biomarkers (p-Tau217, GFAP, NfL).",
+      "angle": "Decoding the MIND diet: The 68 circulating blood metabolites linked to lower neuroinflammation and tau pathology.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "041d0a7444a5d6c9ca28a9b3",
+    "fc53b5f1b0a677c4a0e62457"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0f2d6f59331dff378de9dd51",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "f31485ebcc7e1d5ca7df9901"
+  ],
+  "mode": "agent"
+}

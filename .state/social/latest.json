@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-15T13:37:29.304206+00:00",
+  "generated_at": "2026-12-15T16:29:04.662875+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
-      "url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+      "article": "2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1",
+      "url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
       "category": "brain health",
       "trend": null,
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+      "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
       "content_record": {
-        "article_id": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
-        "article_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
-        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "article_id": "2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1",
+        "article_url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
+        "title": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers",
         "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
-        "editorial_body": "Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. The dentate gyrus acts as the brain's computational filter, performing pattern separation to convert overlapping sensory inputs into distinct memory representations. Hilar mossy cells, a specialized population of excitatory neurons, stretch across the septotemporal axis of the hippocampus, yet their specific control over dentate granule cells during spatial navigation has remained unclear. Using in vivo two-photon calcium imaging and targeted optogenetic manipulations in mice performing a spatial olfactory task, neuroscientists observed that dorsal and ventral mossy cells operate through distinct computational circuits. Both populations responded to spatial sensory cues, but dorsal mossy cells displayed a unique, long-latency firing response. When researchers optogenetically suppressed these circuits, they uncovered a structural divergence: inactivating local dorsal mossy cells disinhibited nearby granule cells, increasing overall firing. In contrast, inactivating ventral mossy cells reduced granule cell responses by severing long-range excitatory drive. This tuning depends on specific local interneuron networks, as ventral mossy cell activation consistently suppressed parvalbumin-expressing interneurons while actively recruiting somatostatin-expressing interneurons to shape the temporal window of granule cell firing. These findings demonstrate a dual-control architecture within the hippocampal circuit, where local mossy cells sharpen the precise timing of granule cell activity while distant counterparts integrate broad contextual features across the septotemporal axis. However, because these observations rely on optogenetic manipulations and real-time calcium imaging within controlled rodent spatial tasks, they map fundamental circuit mechanics rather than clinical cognitive outcomes. The study does not evaluate human memory performance, nor does it measure long-term behavioral changes or neurodegenerative disease progression over time. Further work must determine how these spatial tuning mechanisms adapt during age-related cognitive shift or structural network degeneration. Local dorsal mossy cells sharpen granule cell timing by disinhibiting local circuits during spatial tasks. Ventral mossy cells provide long-range excitation, recruiting somatostatin interneurons to integrate broad contextual features. Optogenetic inactivation reveals opposite functional roles for mossy cells along the hippocampal septotemporal axis. Reported from Dorsal and ventral mossy cells differentially regulate granule cell temporal precision and contextual integration in the hippocampal dentate gyrus (bioRxiv neuroscience, genetics, physiology)."
+        "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
+        "editorial_body": "Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. To determine how nutritional patterns alter circulating chemistry to influence brain health, researchers analyzed untargeted plasma metabolomics across bridged datasets from the Wisconsin Registry for Alzheimer's Prevention. By testing adherence to the Mediterranean-DASH Intervention for Neurodegenerative Delay diet, the team isolated 68 reproducible circulating metabolites. Applying sparse principal components analysis to these chemical signatures yielded nine distinct metabolic profiles accounting for 55.0 percent of the total variance. While several profiles tracked with organic acids, long-chain acylcarnitines, sphingolipids, and polyunsaturated fatty acids, one specific profile defined by modified nucleosides and amino acid derivatives linked directly to renal filtration exhibited a striking relationship with molecular markers of neural injury. After false discovery rate correction, this filtration-associated metabolic cluster remained strongly correlated with elevated plasma levels of phosphorylated Tau 217 and neurofilament light chain. These findings map out the complex biochemical bridge connecting systemic metabolic processing to the fluid phase of central nervous system pathology. Because the data rely on observational metabolomics rather than a controlled interventional trial, the work cannot establish a direct causal chain where dietary habits modify brain pathology through this exact pathway. Furthermore, the analysis evaluates surrogate plasma signatures rather than direct clinical outcomes. The discovery highlights the physiological interplay between peripheral organ filtration and blood-based neurodegenerative markers, providing a rigorous quantitative baseline for future longitudinal studies tracking how diet-driven metabolic shifts interact with aging neural tissue. Mass spectrometry identified 68 plasma metabolites reproducibly associated with MIND diet adherence across two bridged cohorts. Sparse principal components analysis extracted nine metabolic profiles capturing 55 percent of the circulating chemical variance. A metabolic profile characterized by modified nucleosides linked to kidney filtration tracked with higher p-Tau217 and NfL. Reported from Nutrients, Vol. 18, Pages 4214: MIND Diet-Associated Metabolic Profiles and Plasma Biomarkers of Alzheimer’s Disease and Neurodegeneration (MDPI Nutrients (Polyphenols & Clinical Nutrition))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
-        "article_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "subject": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers",
+        "article_url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+        "script": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
         "trend": null,
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways\n\nResearchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/"
+        "title": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers\n\nUntargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/"
       },
       "tiktok": {
-        "hook": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
-        "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "hook": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers",
+        "script": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
-        "description": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration an",
+        "description": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
