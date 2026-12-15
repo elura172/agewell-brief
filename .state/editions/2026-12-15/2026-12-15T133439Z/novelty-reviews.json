@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad narrative review",
+      "reason": "It is a generalized narrative review summarizing traditional Chinese medicine metabolites and mitochondrial targets in Alzheimer's disease. While it mentions specific processes like mitophagy and dynamics, it lacks a single novel empirical benchmark or breakthrough mechanism beyond broad class summaries.",
+      "angle": "How specific TCM plant metabolites target mitochondrial dynamics and mitophagy in Alzheimer's disease models.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "irrelevant domain",
+      "reason": "This is a telecommunications engineering study on 5G IoT channel estimation for unmanned aerial vehicles. It has no relevance to human healthspan, biological aging, or medicine.",
+      "angle": "None (out of scope).",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Reports on the statistical correlation between low physical activity, poor sleep, and double dementia risk. While relevant to lifestyle, it lacks a specific cellular or biophysical biological mechanism.",
+      "angle": "The compound epidemiological effect of dual circadian and mobility disruptions on long-term cognitive risk.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "empty observational metadata",
+      "reason": "The abstract summary is completely missing, and the title points to a standard observational association (insomnia/sleep duration vs intrinsic capacity) without detailed biological mechanism.",
+      "angle": "Investigating how persistent insomnia correlates with multi-system decline in intrinsic capacity.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "cohort score correlation",
+      "reason": "Summary contains placeholder text only. The title suggests a routine prospective cohort study connecting a composite metabolic score and genetics to dementia without detailing a new molecular pathway.",
+      "angle": "Evaluating the interaction between genetic risk and systemic metabolic vulnerability scores on brain atrophy.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical toxicology",
+      "reason": "This study evaluates microplastic and heavy metal toxicity in cucumber seedlings. It must be held back per the rule against plant/crop/agricultural studies with no human healthspan relevance.",
+      "angle": "None (agricultural plant toxicology).",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquaculture/ecotoxicology",
+      "reason": "Focuses on microplastic aging and antibiotic accumulation in marine medaka fish. Out of scope per the rule holding back aquaculture, environmental aquatic toxicity, and marine fish studies.",
+      "angle": "None (aquatic ecotoxicology).",
+      "mode": "agent"
+    },
+    "f31485ebcc7e1d5ca7df9901": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "stratified clinical re-analysis",
+      "reason": "Provides a specific, novel finding: re-analyzing clinical trial and cohort data by blood biomarkers (p-tau217 and p-tau181) shows that diet responsiveness differs based on baseline neurodegenerative biomarker levels, explaining why prior general trials appeared null.",
+      "angle": "Precision nutrition for brain aging: Why diet interventions only slow cognitive decline in individuals with elevated p-tau biomarkers.",
+      "mode": "agent"
+    },
+    "fdad6afffdc71ac177af792a": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "named neural circuit mechanism",
+      "reason": "Uncovers a precise biophysical circuit mechanism: hilar mossy cells in the hippocampal dentate gyrus exhibit distinct functional properties along the septotemporal axis to differentially modulate granule cell temporal precision and pattern separation.",
+      "angle": "How septotemporal axis mossy cells act as specialized gatekeepers for dentate gyrus pattern separation and memory precision.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "f31485ebcc7e1d5ca7df9901",
+    "fdad6afffdc71ac177af792a"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0f2d6f59331dff378de9dd51",
+    "d912f17a7ff6249399d4087c",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d"
+  ],
+  "mode": "agent"
+}

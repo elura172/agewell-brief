@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "fdad6afffdc71ac177af792a",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "50ff5aaa9ba9eb69",
+        "source": "Dr. Michael Levin (2012) — The Bioelectric Morphogenetic Code & Anatomical Homeostasis",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 17
+      },
+      {
+        "source_id": "3199d23705ba918b",
+        "source": "Dr. Herbert Fröhlich (1968) — Long-Range Dipolar Coherence in Biological Membranes",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 17
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]

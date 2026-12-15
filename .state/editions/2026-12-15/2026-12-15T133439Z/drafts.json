@@ -1,0 +1,47 @@
+[
+  {
+    "article_id": "fdad6afffdc71ac177af792a",
+    "content_type": "signal",
+    "source_title": "Dorsal and ventral mossy cells differentially regulate granule cell temporal precision and contextual integration in the hippocampal dentate gyrus",
+    "draft": {
+      "headline": "Distinct Mossy Cell Circuits Shape Granule Cell Timing and Memory Precision",
+      "dek": "Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models.",
+      "bullets": [
+        "Dorsal mossy cells sharpen granule cell timing by regulating local inhibitory tone during spatial navigation tasks.",
+        "Ventral mossy cells deliver long-range excitation, recruiting somatostatin interneurons to integrate broad contextual features.",
+        "Optogenetic silencing demonstrates opposing computational roles for mossy cells along the septotemporal axis of the hippocampus."
+      ],
+      "caveat": "This research was conducted in controlled mouse models using optogenetics and calcium imaging, which may not directly reflect complex human hippocampal network dynamics or age-related cognitive decline.",
+      "sections": [],
+      "paragraphs": [
+        "The dentate gyrus acts as a biological sieve, sorting overlapping sensory streams into distinct neural representations. Hilar mossy cells, a dense web of excitatory neurons spanning the long axis of the hippocampus, coordinate this sorting process, yet their exact wiring diagrams during spatial navigation have remained obscure. Using two-photon calcium imaging and targeted optogenetic silencing in mice navigating a spatial odor task, researchers tracked how dorsal and ventral mossy populations process space. While both groups fire in response to spatial cues, dorsal mossy cells exhibit a delayed, long-latency discharge. Silencing these dorsal circuits breaks local inhibition, letting nearby granule cells fire unchecked. Ventral mossy cells exert the opposite force, driving long-range excitation that recruits somatostatin interneurons while dampening parvalbumin circuits, thereby clamping the temporal window of granule cell discharge.",
+        "These findings expose a dual-circuit architecture across the hippocampal long axis, where local mossy nodes sharpen temporal precision and distant nodes weave broader contextual threads. Because these measurements rely on light-actuated ion channels and real-time calcium transients in rodents, they chart fundamental biophysical mechanics rather than clinical cognitive metrics. The experiments do not test human memory performance or track neurodegenerative decay over time. Future work must establish how these spatial tuning filters warp when physical networks degrade with age."
+      ],
+      "autoresearch_antecedents": [
+        {
+          "scientist": "Herbert Fröhlich",
+          "year": "1968",
+          "discovery": "Demonstrated that metabolic energy pumping cell membranes beyond a critical threshold causes dipolar structures to condense into coherent vibrational modes. This model of collective physical coherence provides a template for understanding how synchronized local networks generate stable, macroscopic functional states out of continuous biological inputs."
+        },
+        {
+          "scientist": "Per Andersen",
+          "year": "1966",
+          "discovery": "Discovered the microcircuit architecture of the dentate gyrus, establishing that granule cells receive powerful feedback inhibition via hilar interneurons, which enforces sparse coding and prevents catastrophic runaway excitation in the hippocampal trisynaptic loop."
+        }
+      ],
+      "evidence_position": "emerging"
+    },
+    "bullets": [
+      "Local dorsal mossy cells sharpen granule cell timing by disinhibiting local circuits during spatial tasks.",
+      "Ventral mossy cells provide long-range excitation, recruiting somatostatin interneurons to integrate broad contextual features.",
+      "Optogenetic inactivation reveals opposite functional roles for mossy cells along the hippocampal septotemporal axis."
+    ],
+    "paragraphs": [
+      "The dentate gyrus acts as the brain's computational filter, performing pattern separation to convert overlapping sensory inputs into distinct memory representations. Hilar mossy cells, a specialized population of excitatory neurons, stretch across the septotemporal axis of the hippocampus, yet their specific control over dentate granule cells during spatial navigation has remained unclear. Using in vivo two-photon calcium imaging and targeted optogenetic manipulations in mice performing a spatial olfactory task, neuroscientists observed that dorsal and ventral mossy cells operate through distinct computational circuits. Both populations responded to spatial sensory cues, but dorsal mossy cells displayed a unique, long-latency firing response. When researchers optogenetically suppressed these circuits, they uncovered a structural divergence: inactivating local dorsal mossy cells disinhibited nearby granule cells, increasing overall firing. In contrast, inactivating ventral mossy cells reduced granule cell responses by severing long-range excitatory drive. This tuning depends on specific local interneuron networks, as ventral mossy cell activation consistently suppressed parvalbumin-expressing interneurons while actively recruiting somatostatin-expressing interneurons to shape the temporal window of granule cell firing.",
+      "These findings demonstrate a dual-control architecture within the hippocampal circuit, where local mossy cells sharpen the precise timing of granule cell activity while distant counterparts integrate broad contextual features across the septotemporal axis. However, because these observations rely on optogenetic manipulations and real-time calcium imaging within controlled rodent spatial tasks, they map fundamental circuit mechanics rather than clinical cognitive outcomes. The study does not evaluate human memory performance, nor does it measure long-term behavioral changes or neurodegenerative disease progression over time. Further work must determine how these spatial tuning mechanisms adapt during age-related cognitive shift or structural network degeneration."
+    ],
+    "headline": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+    "dek": "Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models.",
+    "caveat": "This research was conducted in controlled mouse models using optogenetics and calcium imaging, which may not directly reflect complex human hippocampal network dynamics or age-related cognitive decline."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "fdad6afffdc71ac177af792a",
+    "study_type": "Preclinical animal study (in vivo mouse/rodent model using optogenetics and calcium imaging)",
+    "key_claims": [
+      "Dorsal and ventral hilar mossy cells (dMCs and vMCs) in the dentate gyrus respond to spatial sensory cues, but dMCs exhibit a unique long-latency response not observed in vMCs or dorsal granule cells.",
+      "Optogenetic activation of either dMCs or vMCs strongly suppresses dorsal dentate granule cell population activity and cue responses.",
+      "Optogenetic inactivation reveals distinct roles along the septotemporal axis: dMC inactivation increases granule cell activity through disinhibition, while vMC inactivation reduces granule cell cue responses due to the loss of long-range excitatory input.",
+      "Mossy cell-driven suppression of the granule cell population involves specific interneuron populations, characterized by increased activity in SST interneurons and consistent suppression of PV interneurons during vMC activation."
+    ],
+    "limitations": [
+      "The study relied on experimental optogenetic manipulations and calcium imaging in controlled animal models, which may not directly capture complex human hippocampal dynamics.",
+      "The findings focus on circuit-level cellular mechanics during a spatial cue task and do not measure clinical cognitive outcomes or long-term behavioral changes.",
+      "The study relies on basic neural circuit mapping rather than surrogate epigenetic biomarkers, but it does not address tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "what_not_to_say": [
+      "Do not claim that these findings demonstrate treatments, interventions, or preventions for human memory disorders or cognitive decline.",
+      "Do not state that mossy cell manipulation directly improves pattern separation in humans.",
+      "Do not infer any tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits from these neural circuit observations or surrogate biomarker measurements."
+    ],
+    "confidence": "high"
+  }
+]
