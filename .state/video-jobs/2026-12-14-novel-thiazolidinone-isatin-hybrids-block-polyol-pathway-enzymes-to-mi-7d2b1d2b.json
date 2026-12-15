@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Novel Thiazolidinone-Isatin Hybrids Block Polyol Pathway Enzymes to Mitigate Diabetic Tissue Damage. A newly synthesized compound simultaneously inhibits aldose reductase and sorbitol dehydrogenase, cutting toxic sugar accumulation and restoring cellular redox balance in diabetic rats. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://pubmed.ncbi.nlm.nih.gov/43085071/",
-  "trend": null,
+  "trend": {
+    "rank": 3,
+    "reader_visits": 16
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#D98A2B",
   "stroke_color": "#181A1B",

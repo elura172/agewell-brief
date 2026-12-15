@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Pulmonary Npy2r Neurons Limit Exercise Stress by Braking Cardiorespiratory Output. Vagal sensory neurons at the alveolar gas-exchange interface send central signals that suppress excessive cardiac and respiratory workloads during physical exertion. When an animal sprints, the brain drives a surge of air into the lungs and pumps blood rapidly to demanding muscle tissue. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771580v1?rss=1",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 235
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
