@@ -1,0 +1,24 @@
+[
+  {
+    "article_id": "458ecf1e05a6bb95956142fc",
+    "study_type": "Cross-sectional comparative study with machine learning classification",
+    "key_claims": [
+      "Participants with Alzheimer's disease displayed significantly reduced gut microbial species richness and Shannon diversity compared to healthy controls.",
+      "Overall gut microbial community structure differed significantly between Alzheimer's disease patients and controls, accounting for 4.31% of the community variation after controlling for age and sex.",
+      "Integrating multiple analytical and machine learning methods identified 13 exploratory candidate microbial taxa associated with Alzheimer's disease status.",
+      "A classifier built on gut microbiota features discriminated Alzheimer's disease patients from controls with high accuracy, and adding age or sex provided no performance gain."
+    ],
+    "limitations": [
+      "The exploratory candidate taxa require validation in larger, independent, multi-center cohorts.",
+      "The cross-sectional design cannot establish whether microbial shifts cause or result from Alzheimer's disease.",
+      "The predictive model is not a validated diagnostic or screening tool for clinical practice.",
+      "Surrogate biomarker models or microbial profiling scores do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "what_not_to_say": [
+      "Do not claim that specific gut microbes cause Alzheimer's disease or that changing the microbiome can prevent or cure cognitive decline.",
+      "Do not present the machine learning model or identified candidate species as a validated clinical diagnostic test or screening tool.",
+      "Do not state that gut microbiota profiling measures tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "high"
+  }
+]

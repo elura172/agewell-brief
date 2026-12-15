@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad literature review",
+      "reason": "This is a broad narrative review summarizing known mitochondrial mechanisms (energy metabolism, dynamics, mitophagy, apoptosis) for traditional Chinese medicine preparations. It lacks a singular novel empirical discovery or new biophysical insight.",
+      "angle": "How specific TCM botanical metabolites target distinct mitochondrial pathways in neurodegeneration models.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "out-of-scope technology",
+      "reason": "This study focuses entirely on 5G IoT communication channels and UAV aerial relays. It has zero relevance to aging, biology, or human health.",
+      "angle": "N/A - Irrelevant domain.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Reports a well-trodden observational link between poor sleep, physical inactivity, and elevated dementia risk without demonstrating a concrete cellular or biophysical mechanism.",
+      "angle": "Why combining actigraphy with sleep tracking provides a clearer risk marker for cognitive decline.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "missing content",
+      "reason": "The candidate entry contains no summary or abstract details to evaluate, and the premise appears to be routine observational cohort analysis.",
+      "angle": "Evaluating insomnia's association with intrinsic capacity loss in older adults.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "missing content",
+      "reason": "The entry provides no abstract text beyond publication volume metadata, rendering it unassessable for actionable biological novelty.",
+      "angle": "Integrating metabolic vulnerability indices with polygenic risk scores for dementia risk stratifying.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "out-of-scope agriculture",
+      "reason": "Focuses on microplastic and heavy metal toxicity in cucumber seedlings. Studies on plant physiology or crop toxicology are held back per guidelines.",
+      "angle": "N/A - Agricultural toxicity study.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 22,
+      "decision": "hold",
+      "novelty_type": "out-of-scope ecotoxicology / aquaculture",
+      "reason": "Investigates microplastic aging and ciprofloxacin bioaccumulation in marine medaka fish. Out of scope for human healthspan and aging.",
+      "angle": "N/A - Marine ecotoxicology study.",
+      "mode": "agent"
+    },
+    "458ecf1e05a6bb95956142fc": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "machine learning / biomarker discovery",
+      "reason": "Uses a rigorous multi-method nested cross-validation machine learning approach to isolate 13 specific species-level gut microbial biomarkers distinguishing Alzheimer's patients from controls.",
+      "angle": "Beyond alpha diversity: Machine learning pinpoints 13 specific gut bacterial species as non-invasive early indicators for Alzheimer's disease.",
+      "mode": "agent"
+    },
+    "f31485ebcc7e1d5ca7df9901": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "meaningful nuance / biomarker stratification",
+      "reason": "Provides the first biomarker-stratified evaluation showing that adherence to healthy diet patterns significantly alters dementia-free years lost specifically in individuals with high serum p-tau217, offering a concrete explanation for why general dietary trials yield mixed results.",
+      "angle": "Precision nutrition for the brain: Why blood p-tau217 levels determine whether diet modifications alter your dementia trajectory.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "458ecf1e05a6bb95956142fc",
+    "f31485ebcc7e1d5ca7df9901"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0f2d6f59331dff378de9dd51",
+    "d912f17a7ff6249399d4087c",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d"
+  ],
+  "mode": "agent"
+}
