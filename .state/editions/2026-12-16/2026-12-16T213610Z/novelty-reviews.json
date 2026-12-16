@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad literature synthesis",
+      "reason": "This is a high-level narrative review summarizing known mitochondrial pathways (mitophagy, dynamics, apoptosis) affected by traditional Chinese medicine. It lacks a single, novel primary mechanistic discovery.",
+      "angle": "How botanical metabolites intersect with specific mitochondrial quality-control mechanisms in neurodegeneration.",
+      "mode": "agent"
+    },
+    "1eba701547d8719382558860": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "agricultural livestock study",
+      "reason": "Focuses on weaned piglets and livestock growth performance under nutritional stress, which falls under commercial animal production rather than human aging or longevity biology.",
+      "angle": "Impact of sea buckthorn polyphenols on gut microbiota and SCFA production during early-life metabolic stress.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "off-topic engineering",
+      "reason": "This is a telecommunications engineering paper on 5G drone uplinks and channel estimation, misclassified into the feed with zero relevance to healthspan or biology.",
+      "angle": "Deep learning models for physical-layer channel estimation in aerial relay networks.",
+      "mode": "agent"
+    },
+    "48090033d3a7f365f6c5dc0d": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "biomimetic nanomedicine & targeted ferroptosis suppression",
+      "reason": "Combines dual-peptide targeted erythrocyte-membrane nanoparticles, carbon dots with native Fe2+ chelating ability, and saikosaponin A to suppress neuronal ferroptosis in APP/PS1 mice.",
+      "angle": "Erythrocyte-masked nanosystems that selectively sense free iron to halt neuronal ferroptosis in Alzheimer's models.",
+      "mode": "agent"
+    },
+    "85865591d05618ff8a2076c7": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "imaging biophysics & failure mode analysis",
+      "reason": "Identifies microstructural cortical diffusion metrics (perpendicular non-Gaussianity) that track tau pathology before atrophy, while revealing why standard NODDI models fail in tau-positive tissue due to broken fixed-diffusivity assumptions.",
+      "angle": "How subtle non-Gaussian diffusion signals in grey matter reveal early tau accumulation where conventional MRI models break down.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational lifestyle association",
+      "reason": "Standard observational correlation linking home cooking to reduced dementia risk. Lacks a concrete cellular or physiological mechanism.",
+      "angle": "The cognitive demand of complex multi-tasking routines like cooking as a real-world buffer against cognitive decline.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty metadata / routine epidemiology",
+      "reason": "Article metadata lacks abstract content and covers well-trodden epidemiological correlations between sleep duration, insomnia, and intrinsic capacity.",
+      "angle": "Assessing how self-reported insomnia correlates with functional decline metrics in older population cohorts.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "empty metadata / cohort risk modeling",
+      "reason": "Missing summary text; appears to be a standard prospective cohort analysis linking metabolic risk indices and genetics to dementia incidence without granular biological pathway validation.",
+      "angle": "Combining polygenic risk scores with systemic metabolic profiles to predict structural brain aging.",
+      "mode": "agent"
+    },
+    "20e87722857e7327e2104902": {
+      "score": 60,
+      "decision": "commission",
+      "novelty_type": "epigenomic mediation mechanism",
+      "reason": "Demonstrates specific DNA methylation signatures in the human prefrontal cortex that directly mediate the pathological cascade between chronologic aging and Alzheimer's neuropathology.",
+      "angle": "Mapping the exact prefrontal cortex DNA methylation sites that translate biological aging into Alzheimer's pathology.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "48090033d3a7f365f6c5dc0d",
+    "85865591d05618ff8a2076c7",
+    "20e87722857e7327e2104902"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "1eba701547d8719382558860",
+    "0f2d6f59331dff378de9dd51",
+    "1a1a7c9b27d0733b679eb6e2",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a"
+  ],
+  "mode": "agent"
+}
