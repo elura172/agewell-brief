@@ -1,17 +1,78 @@
 {
-  "generated_at": "2026-12-16T02:24:43.158027+00:00",
+  "generated_at": "2026-12-16T17:19:34.399133+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": true,
   "packages": [
     {
+      "article": "2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5",
+      "url": "https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/",
+      "category": "brain health",
+      "trend": {
+        "rank": 1,
+        "reader_visits": 26
+      },
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1",
+      "content_record": {
+        "article_id": "2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5",
+        "article_url": "https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/",
+        "title": "Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus",
+        "category": "brain health",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1",
+        "editorial_body": "By mapping hippocampal proteomes in mouse models and human tissue, researchers reveal how a crucial membrane scaffold modifies amyloid vulnerability. Inside the dense cellular landscape of the mammalian brain, signaling receptors and metabolic enzymes do not drift freely through the lipid bilayer. Instead, they are corralled into specialized plasma membrane pits called caveolae, which anchor vital biochemical cascades. Caveolin-1 forms the primary structural archwire of these domains. While its levels drop sharply in patients and animals battling type-2 diabetes, a known accelerator of cognitive decline, the protein paradoxically spikes in post-mortem brain tissue harvested from Alzheimer's patients. To test whether this membrane scaffolding protein actively drives pathology or merely reacts to it, researchers turned to quantitative proteomics. Because deleting caveolin-1 accelerates neurodegeneration in mice, the central question was which specific biochemical pathways collapse or compensate when this structural anchor vanishes from an amyloid-burdened brain. To measure these dynamics, investigators quantified the entire hippocampal proteome across three mouse genotypes at six and 12 months of age. They compared wild-type controls, AppNL-G-F/NL-G-F knock-in mice harboring aggressive amyloid mutations, and a double mutant line combining the amyloid knock-in with a genetic knockout of caveolin-1. To connect these animal models to human pathology, the team also analyzed post-mortem hippocampal tissue from Alzheimer's patients. The quantitative profiling showed that age-dependent shifts in proteins governing synaptic architecture, signal transmission, mitochondrial machinery, and cellular stress responses were already underway in the amyloid knock-in mice. Crucially, every one of these disruptions intensified when caveolin-1 was genetically removed, pointing to a potent synergy between amyloid accumulation and the loss of membrane compartmentalization. Zooming into the molecular topography of the tissue reveals that caveolin-1 operates through both amyloid-dependent and independent channels. Beyond worsening canonical synaptic and mitochondrial deficits, knocking out the scaffold altered a distinct set of proteins responsible for extracellular matrix organization and scavenger-receptor pathways. Following the tradition of early membrane biophysics pioneered by George Palade, who first mapped the vesicular architecture of cellular membranes, these findings show that localizing membrane proteins is essential for maintaining cellular homeostasis. When caveolin-1 is stripped from the plasma membrane, the cell loses its physical capacity to organize trophic and metabolic signaling cascades within the lipid bilayer. This structural failure leaves neurons increasingly vulnerable to the toxic onslaught of accumulating amyloid fibrils, steering the regional proteome toward rapid structural decay and functional failure. While these proteomic signatures highlight the profound modifier role that caveolin-1 plays in hippocampal vulnerability, the current findings remain confined to murine genetics and post-mortem human tissue analysis. The study measures tissue-level protein abundance and pathway remodeling rather than testing a clinical intervention or a pharmacological therapy. Consequently, translating these mechanistic insights into human treatments will require dedicated translational frameworks that test whether stabilizing plasma membrane microdomains can preserve synaptic integrity before irreversible cognitive decline sets in. Profiling hippocampal tissue at six and 12 months reveals that amyloid mutations and caveolin-1 deletion drive synergistic failures in synaptic and mitochondrial protein networks. Losing the caveolin-1 structural scaffold remodels an independent network of proteins governing extracellular matrix architecture and cellular scavenger receptors. Post-mortem human hippocampal samples and murine knock-in models confirm that caveolin-1 acts as a critical genetic modifier of amyloid-driven neuronal vulnerability. Reported from Amyloid and caveolin-1 remodel the aging hippocampal proteome in Alzheimer's disease (bioRxiv neuroscience, genetics, physiology)."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus",
+        "article_url": "https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus. By mapping hippocampal proteomes in mouse models and human tissue, researchers reveal how a crucial membrane scaffold modifies amyloid vulnerability. Inside the dense cellular landscape of the mammalian brain, signaling receptors and metabolic enzymes do not drift freely through the lipid bilayer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1",
+        "trend": {
+          "rank": 1,
+          "reader_visits": 26
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#C98B3B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus\n\nBy mapping hippocampal proteomes in mouse models and human tissue, researchers reveal how a crucial membrane scaffold modifies amyloid vulnerability.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/"
+      },
+      "tiktok": {
+        "hook": "Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus",
+        "script": "From Agewell Brief: Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus. By mapping hippocampal proteomes in mouse models and human tissue, researchers reveal how a crucial membrane scaffold modifies amyloid vulnerability. Inside the dense cellular landscape of the mammalian brain, signaling receptors and metabolic enzymes do not drift freely through the lipid bilayer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus",
+        "description": "From Agewell Brief: Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus. By mapping hippocampal proteomes in mouse models and human tissue, researchers reveal how a crucial membrane scaffold modifies amyloid vulnerability. Inside the dense cellular landscape of the mammalian brain, signaling receptors and metabolic enzymes do not drift freely through the lipid bilayer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
       "article": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
       "url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
       "category": "brain health",
       "trend": {
-        "rank": 1,
-        "reader_visits": 24
+        "rank": 2,
+        "reader_visits": 19
       },
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
       "content_record": {
@@ -31,8 +92,8 @@
         "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
         "trend": {
-          "rank": 1,
-          "reader_visits": 24
+          "rank": 2,
+          "reader_visits": 19
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -67,36 +128,36 @@
       }
     },
     {
-      "article": "2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1",
-      "url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
-      "category": "brain health",
+      "article": "2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361",
+      "url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
+      "category": "men's health",
       "trend": {
-        "rank": 2,
-        "reader_visits": 15
+        "rank": 3,
+        "reader_visits": 12
       },
-      "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42899007/",
       "content_record": {
-        "article_id": "2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1",
-        "article_url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
-        "title": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers",
-        "category": "brain health",
-        "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
-        "editorial_body": "Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. To determine how nutritional patterns alter circulating chemistry to influence brain health, researchers analyzed untargeted plasma metabolomics across bridged datasets from the Wisconsin Registry for Alzheimer's Prevention. By testing adherence to the Mediterranean-DASH Intervention for Neurodegenerative Delay diet, the team isolated 68 reproducible circulating metabolites. Applying sparse principal components analysis to these chemical signatures yielded nine distinct metabolic profiles accounting for 55.0 percent of the total variance. While several profiles tracked with organic acids, long-chain acylcarnitines, sphingolipids, and polyunsaturated fatty acids, one specific profile defined by modified nucleosides and amino acid derivatives linked directly to renal filtration exhibited a striking relationship with molecular markers of neural injury. After false discovery rate correction, this filtration-associated metabolic cluster remained strongly correlated with elevated plasma levels of phosphorylated Tau 217 and neurofilament light chain. These findings map out the complex biochemical bridge connecting systemic metabolic processing to the fluid phase of central nervous system pathology. Because the data rely on observational metabolomics rather than a controlled interventional trial, the work cannot establish a direct causal chain where dietary habits modify brain pathology through this exact pathway. Furthermore, the analysis evaluates surrogate plasma signatures rather than direct clinical outcomes. The discovery highlights the physiological interplay between peripheral organ filtration and blood-based neurodegenerative markers, providing a rigorous quantitative baseline for future longitudinal studies tracking how diet-driven metabolic shifts interact with aging neural tissue. Mass spectrometry identified 68 plasma metabolites reproducibly associated with MIND diet adherence across two bridged cohorts. Sparse principal components analysis extracted nine metabolic profiles capturing 55 percent of the circulating chemical variance. A metabolic profile characterized by modified nucleosides linked to kidney filtration tracked with higher p-Tau217 and NfL. Reported from Nutrients, Vol. 18, Pages 4214: MIND Diet-Associated Metabolic Profiles and Plasma Biomarkers of Alzheimer’s Disease and Neurodegeneration (MDPI Nutrients (Polyphenols & Clinical Nutrition))."
+        "article_id": "2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361",
+        "article_url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
+        "title": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
+        "category": "men's health",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42899007/",
+        "editorial_body": "Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. The male hypothalamo-pituitary-gonadal axis operates as an integrated endocrine network where hypothalamic gonadotropin-releasing hormone commands pituitary gonadotropins to drive testicular steroidogenesis and spermatogenesis. Traditional biomarkers like testosterone and luteinizing hormone fluctuate wildly throughout the day due to pulsatile secretory bursts, acute stress, and environmental exposures, obscuring underlying cellular reality. A recent narrative review examines insulin-like peptide 3, a small protein secreted directly by testicular Leydig cells that bypasses this erratic secretory rhythm. Because INSL3 release scales linearly with the physical number and differentiation status of adult Leydig cells rather than responding to minute-to-minute neural pulses, it serves as a stable molecular proxy for long-term glandular capacity across fetal development, puberty, and adult aging. Tracking this constitutive peptide grants researchers finer resolution to evaluate how environmental endocrine disruptors, childhood nutrition, and adult adiposity erode testicular reserve long before clinical hypogonadism manifests. Yet despite its promise for mapping age-related morbidity and Leydig cell senescence, the physiological boundaries governing this system remain broad. The reference range for healthy adult men spans a remarkably wide concentration gradient for reasons that are not yet understood, and the peptide reflects only the steroidogenic arm of the gonad rather than direct sperm production. Insulin-like peptide 3 is continuously secreted by testicular Leydig cells without the pulsatile fluctuations characteristic of testosterone. The peptide reflects absolute Leydig cell number and differentiation status, offering a steady proxy for long-term glandular capacity. Measuring INSL3 provides granularity on how environmental disruptors, childhood development, and lifestyle factors impact adult testicular health. Reported from INSL3: an informative testis biomarker for assessing the HPG axis in men. (PubMed)."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers",
-        "article_url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
+        "subject": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
+        "article_url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
+        "script": "From Agewell Brief: Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42899007/",
         "trend": {
-          "rank": 2,
-          "reader_visits": 15
+          "rank": 3,
+          "reader_visits": 12
         },
         "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
+        "highlight_color": "#D98A2B",
         "stroke_color": "#181A1B",
         "stroke_width": 2,
         "font_size": 46,
@@ -111,53 +172,53 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers\n\nUntargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/"
+        "title": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging\n\nUnlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states.",
+        "link_url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/"
       },
       "tiktok": {
-        "hook": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers",
-        "script": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
+        "hook": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
+        "script": "From Agewell Brief: Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration an",
-        "description": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
+        "description": "From Agewell Brief: Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     },
     {
-      "article": "2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704",
-      "url": "https://agewellbrief.com/brief/2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704/",
-      "category": "gut health",
+      "article": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
+      "url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+      "category": "metabolic health",
       "trend": {
-        "rank": 3,
-        "reader_visits": 8
+        "rank": 4,
+        "reader_visits": 10
       },
-      "source_url": "https://www.mdpi.com/2072-6643/18/24/4165",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
       "content_record": {
-        "article_id": "2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704",
-        "article_url": "https://agewellbrief.com/brief/2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704/",
-        "title": "Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function",
-        "category": "gut health",
-        "source_url": "https://www.mdpi.com/2072-6643/18/24/4165",
-        "editorial_body": "A comprehensive mapping of fermented tea research exposes a stark divide between popular gut-brain claims and verified human neurobiology. Fermenting sweet tea with a symbiotic culture of acetic acid bacteria and yeasts shears complex plant polyphenols into simpler phenolic derivatives while pumping short-chain fatty acids into the liquid matrix. Researchers systematically mapped 52 primary studies to determine whether drinking this altered chemical brew influences the gut-microbiota-brain axis. The analysis identified candidate pathways through which fermented beverages might act, including the microbial synthesis of gamma-aminobutyric acid and tryptophan metabolites such as indoles and kynurenines. However, direct experimental evidence connecting kombucha consumption to physical alterations in brain chemistry or animal behavior was restricted almost entirely to preclinical rodent models. In one murine preprint, changes in forced-swim immobility and marble-burying behavior depended heavily on the animals' baseline diet. While the broader literature on gut microecology demonstrates that microbial metabolites can cross the intestinal wall to alter vagal nerve signaling and brain chemistry, current kombucha research relies largely on extrapolations from isolated probiotic strains or unfermented tea compounds. No human clinical trial using unmodified kombucha has evaluated validated endpoints for anxiety, cognitive performance, stress resilience, or sleep quality. The variable composition of home-brewed and commercial batches further complicates mechanistic tracking, as microbial strains and metabolite concentrations shift drastically between preparations. Establishing whether these fermented polyphenol fragments cross human physiological barriers to produce meaningful neurological effects requires randomized trials using standardized formulations, rigorous chemical profiling, and validated neurobehavioral tracking. Fermenting tea generates acetic acid, short-chain fatty acids, and small phenolic fragments capable of engaging gut-brain signaling. Direct behavioral and chemical evidence remains locked in rodent studies where outcomes depend heavily on the animals' background diet. Human clinical trials have never tested unmodified kombucha against standardized benchmarks for mood, stress, or cognitive performance. Reported from Nutrients, Vol. 18, Pages 4165: Kombucha and the Microbiota–Gut–Brain Axis: A Scoping Review and Evidence Map of Neuroactive Metabolites and Neurobehavioral Outcomes (MDPI Nutrients (Polyphenols & Clinical Nutrition))."
+        "article_id": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
+        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "category": "metabolic health",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
+        "editorial_body": "A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. However, a rigorous pharmacological appraisal in Frontiers in Pharmacology demonstrates that these preparations act as fundamentally distinct chemical exposures. When ingested, complex polyphenols like punicalagin undergo extensive intestinal and microbial processing, breaking down into urolithin intermediates that liver enzymes swiftly tag with glucuronide molecules. Cell-culture studies frequently apply free, un-tagged urolithin A to vascular tissue at concentrations between 10 and 50 micromolar. In human biology, these test doses exceed the predicted peak levels of unbound, circulating urolithin A by more than three orders of magnitude. Furthermore, phase-II conjugation changes how these molecules behave: urolithin glucuronides exhibit vastly different signaling activity in endothelial cells and macrophages compared to their free counterparts, meaning raw dish assays cannot predict vascular responses. While animal models show that pomegranate extracts and urolithins alter plaque area and lipid accumulation at specific vascular sites, these experiments fail to prove a target-mediated mechanism within arterial walls. In human trials, oral interventions yield minor exploratory imaging and physiological signals, but they provide no replicated evidence of reducing clinical cardiovascular events or preventing atherosclerotic disease progression. When studies evaluate blood biomarkers or intermediate surrogates, these markers do not measure organ-level inflammation, joint cartilage protection, hepatic glutathione synthesis, or gut barrier repair. Translating these findings into human healthspan requires future clinical trials that measure unbound metabolite concentrations directly inside arterial tissue while tracking hard clinical endpoints. Complex pomegranate ellagitannins rely on gut microbes to yield urolithins, which enter the blood in structurally altered forms. Laboratory dish studies expose vascular cells to un-conjugated urolithin A at concentrations over one thousand times higher than human blood levels. Phase-II liver enzymes append glucuronide groups to urolithins, muting their interactions with inflammatory macrophages and blood vessel walls. Reported from Pomegranate ellagitannins and urolithins in atherosclerosis: chemical exposure, plaque phenotypes, and human evidence (Frontiers in Pharmacology (Ethnopharmacology & Botanicals))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function",
-        "article_url": "https://agewellbrief.com/brief/2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704/",
+        "subject": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function. A comprehensive mapping of fermented tea research exposes a stark divide between popular gut-brain claims and verified human neurobiology. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.mdpi.com/2072-6643/18/24/4165",
+        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
         "trend": {
-          "rank": 3,
-          "reader_visits": 8
+          "rank": 4,
+          "reader_visits": 10
         },
         "text_fore_color": "#FAF6EE",
-        "highlight_color": "#6E9B77",
+        "highlight_color": "#D98A2B",
         "stroke_color": "#181A1B",
         "stroke_width": 2,
         "font_size": 46,
@@ -172,19 +233,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function\n\nA comprehensive mapping of fermented tea research exposes a stark divide between popular gut-brain claims and verified human neurobiology.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704/"
+        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries\n\nA pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/"
       },
       "tiktok": {
-        "hook": "Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function",
-        "script": "From Agewell Brief: Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function. A comprehensive mapping of fermented tea research exposes a stark divide between popular gut-brain claims and verified human neurobiology. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704/",
+        "hook": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function",
-        "description": "From Agewell Brief: Scoping Review Maps Massive Evidence Gap Between Kombucha Chemistry and Brain Function. A comprehensive mapping of fermented tea research exposes a stark divide between popular gut-brain claims and verified human neurobiology. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-11-scoping-review-maps-massive-evidence-gap-between-kombucha-chemistry-an-68f49704/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "description": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     },
@@ -193,8 +254,8 @@
       "url": "https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/",
       "category": "metabolic health",
       "trend": {
-        "rank": 4,
-        "reader_visits": 6
+        "rank": 5,
+        "reader_visits": 8
       },
       "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1993482",
       "content_record": {
@@ -214,8 +275,8 @@
         "script": "From Agewell Brief: Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1993482",
         "trend": {
-          "rank": 4,
-          "reader_visits": 6
+          "rank": 5,
+          "reader_visits": 8
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#D98A2B",
@@ -246,67 +307,6 @@
       "youtube": {
         "title": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells",
         "description": "From Agewell Brief: Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
-      "article": "2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d",
-      "url": "https://agewellbrief.com/brief/2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d/",
-      "category": "brain health",
-      "trend": {
-        "rank": 5,
-        "reader_visits": 6
-      },
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1",
-      "content_record": {
-        "article_id": "2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d",
-        "article_url": "https://agewellbrief.com/brief/2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d/",
-        "title": "Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival",
-        "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1",
-        "editorial_body": "Forcing continuous JAK2 signaling in circulating neutrophils restored brain volume and spatial memory in female Alzheimer's mice while causing early mortality in males. In Alzheimer’s disease, white blood cells called neutrophils breach the blood-brain barrier and inflame neural tissue, even as their ability to clear debris grows paradoxically sluggish. To test whether re-energizing these innate immune cells alters neurodegeneration, researchers built bone marrow chimera 3xTg Alzheimer's mice whose neutrophils continuously fire Janus kinase 2 (JAK2) signals. Normally, female 3xTg mice face severe early mortality, with only 15 percent surviving to 15 months compared to 70 percent of males. Turning on permanent JAK2 signaling inverted this lifespan gap: 80 percent of female mice survived to 15 months. Magnetic resonance imaging revealed preserved brain volume, while behavioural tests showed restored spatial memory. Microscopic analysis confirmed that these JAK2-stimulated neutrophils shed small cellular fragments under 100 square micrometers, prompted astrocytes to branch their structural arms, stripped away amyloid-beta plaques, and shielded myelin sheaths, axons, and oligodendrocytes from decay. The same neutrophil signal that shielded female brains proved lethal to males. Continuous JAK2 activation triggered rapid mortality in male 3xTg mice starting at five months of age, driving overall male 15-month survival down to 40 percent. Although the male mice that survived the initial mortality wave showed spatial memory gains and structural myelin preservation identical to females, the early deaths reveal a stark sex divergence in innate immunity. These findings show that neutrophils are not merely toxic invaders, but double-edged agents whose role in brain inflammation and protein clearance depends entirely on biological sex. Because the study relied on chimeric mouse models, it does not offer a ready medical intervention or explain the exact pathway that makes neutrophil activation fatal in males. Sustained neutrophil JAK2 activation increased 15-month survival in female 3xTg mice from 15 percent to 80 percent. JAK2-stimulated neutrophils cleared amyloid plaques and preserved myelin, oligodendrocytes, and axons in surviving mice of both sexes. Persistent JAK2 activation accelerated male mortality, dropping 15-month male survival rates from 70 percent to 40 percent. Reported from Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male. (bioRxiv neuroscience, genetics, physiology)."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival",
-        "article_url": "https://agewellbrief.com/brief/2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival. Forcing continuous JAK2 signaling in circulating neutrophils restored brain volume and spatial memory in female Alzheimer's mice while causing early mortality in males. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1",
-        "trend": {
-          "rank": 5,
-          "reader_visits": 6
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival\n\nForcing continuous JAK2 signaling in circulating neutrophils restored brain volume and spatial memory in female Alzheimer's mice while causing early mortality in males.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d/"
-      },
-      "tiktok": {
-        "hook": "Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival",
-        "script": "From Agewell Brief: Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival. Forcing continuous JAK2 signaling in circulating neutrophils restored brain volume and spatial memory in female Alzheimer's mice while causing early mortality in males. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival",
-        "description": "From Agewell Brief: Continuous Neutrophil Signaling Rescues Female Alzheimer's Mice While Shortening Male Survival. Forcing continuous JAK2 signaling in circulating neutrophils restored brain volume and spatial memory in female Alzheimer's mice while causing early mortality in males. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-12-continuous-neutrophil-signaling-rescues-female-alzheimer-s-mice-while--d20d527d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
