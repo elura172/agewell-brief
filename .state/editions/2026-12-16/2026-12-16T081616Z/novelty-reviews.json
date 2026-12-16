@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad literature synthesis",
+      "reason": "This is a broad narrative review summarizing existing literature on botanical extracts/metabolites and mitochondrial function in Alzheimer's disease. It lacks a single, novel empirical discovery or freshly reported physiological mechanism.",
+      "angle": "Review of TCM bioactive compounds targeting mitochondrial dysfunction in Alzheimer's.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "unrelated domain (telecom engineering)",
+      "reason": "This article focuses purely on 5G physical-layer channel estimation for UAV-assisted IoT networks. It has no relevance to biogerontology, healthy aging, or human health, despite appearing under a biophysics channel label.",
+      "angle": "Deep learning architectures for air-to-ground 5G IoT communication channels.",
+      "mode": "agent"
+    },
+    "041d0a7444a5d6c9ca28a9b3": {
+      "score": 76,
+      "decision": "commission",
+      "novelty_type": "unusual physiological result / organ crosstalk",
+      "reason": "Highlights a surprising counter-intuitive axis where over-exertion causes skeletal muscle to emit systemic pro-aging biochemical signals to distant organs, directly challenging the basic assumption that more exercise is strictly beneficial.",
+      "angle": "When exercise backfires: Skeletal muscle releases systemic senescent signaling under extreme physical strain.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational cohort analysis",
+      "reason": "Empty abstract detailing a routine observational correlation between sleep length/insomnia and intrinsic capacity metrics. Lacks explicit molecular or physiological mechanistic testing.",
+      "angle": "Observational links between sleep architecture and intrinsic capacity in older adults.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational risk index",
+      "reason": "Empty abstract reporting prospective cohort associations between a metabolic index, genetic risk factors, and dementia incidence without establishing novel biological mechanisms.",
+      "angle": "Combining metabolic vulnerability indices with polygenic risk to predict dementia.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "botanical / plant toxicology study",
+      "reason": "Examines microplastic and heavy metal uptake in cucumber seedlings using LA-ICP-MS. Lacks direct human longevity, mammalian healthspan, or clinical biological relevance.",
+      "angle": "Imaging microplastic and cadmium synergy in plant vascular tissues.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "aquaculture / marine toxicology",
+      "reason": "Investigates microplastic aging and ciprofloxacin bioaccumulation in marine medaka fish. Belongs to ecotoxicology/aquaculture, falling outside human biogerontology requirements.",
+      "angle": "Effects of microplastic degradation on antibiotic accumulation in marine fish.",
+      "mode": "agent"
+    },
+    "f31485ebcc7e1d5ca7df9901": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "biomarker-stratified dietary insight",
+      "reason": "Reports novel 2026 data demonstrating that healthy dietary patterns only yield measurable cognitive protection against dementia when stratified by elevated serum p-tau217 biomarkers, resolving previous null clinical trial findings.",
+      "angle": "Precision nutrition for AD: Why dietary interventions only work when serum p-tau217 is elevated.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "outdated paper / broad descriptive title",
+      "reason": "Represents a 2023 paper title entry lacking abstract details and offering no fresh 2026 mechanism beyond general circadian disruption in early AD.",
+      "angle": "Early-stage circadian and sleep dysregulation in Alzheimer's disease.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "041d0a7444a5d6c9ca28a9b3",
+    "f31485ebcc7e1d5ca7df9901"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0f2d6f59331dff378de9dd51",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
