@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "review article",
+      "reason": "This is a broad narrative review summarizing the potential effects of traditional Chinese medicine extracts on mitochondrial dysfunction in Alzheimer's disease. While it touches on specific mechanisms like mitophagy and dynamics, it lacks a breakthrough empirical finding or novel experimental dataset.",
+      "angle": "Mapping TCM botanicals to mitochondrial targets in AD",
+      "mode": "agent"
+    },
+    "9c31eda547ab2c0e37d9f66a": {
+      "score": 82,
+      "decision": "commission",
+      "novelty_type": "mechanistic proteomics",
+      "reason": "Combines a genetic knockout (Cav1 knockout) with a knock-in AD mouse model (APPKI) and human post-mortem brain tissue to demonstrate how structural membrane proteins remodel the hippocampal aging proteome. It moves beyond passive correlation to test structural causality.",
+      "angle": "How Caveolin-1 scaffolds and reshapes the aging hippocampal proteome in Alzheimer's",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "telecommunications engineering",
+      "reason": "Focuses on deep learning-based channel estimation for UAV-assisted 5G IoT communication systems. Completely irrelevant to biological aging, gerontology, or healthspan.",
+      "angle": "Hybrid convolutional-recurrent architectures for UAV-5G links",
+      "mode": "agent"
+    },
+    "041d0a7444a5d6c9ca28a9b3": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "generic commentary",
+      "reason": "A brief opinion piece drawing a loose historical analogy about the 'dose makes the poison' concept rather than reporting a rigorous biological aging study.",
+      "angle": "Paracelsus and the limits of biological tolerance",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Investigates sleep duration and insomnia relative to intrinsic capacity using population cohorts (ELSA). Observational questionnaire-based epidemiological design without a direct cellular or physiological mechanism tested.",
+      "angle": "Sleep disturbances as markers of functional decline in older adults",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "prospective cohort study",
+      "reason": "A prospective cohort study examining metabolic vulnerability indices and genetic predisposition in relation to cognitive function and brain structure. While comprehensive, it remains primarily epidemiological and correlational.",
+      "angle": "The metabolic vulnerability index as a predictor of brain structural decay",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "botanical toxicology",
+      "reason": "Studies the synergistic effects of irregular PET microplastics and cadmium on cucumber seedlings using LA-ICP-MS imaging. Plant-production and environmental toxicology study with no relevance to human healthspan or aging.",
+      "angle": "Microplastic translocation and cadmium interaction in plant vascular bundles",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "aquatic ecotoxicology",
+      "reason": "Investigates microplastic aging and antibiotic loading in marine medaka fish. Aquatic ecotoxicology study holding no clinical, geriatric, or cellular aging relevance for humans.",
+      "angle": "Aged microplastics amplify antibiotic bioaccumulation in marine fish",
+      "mode": "agent"
+    },
+    "f31485ebcc7e1d5ca7df9901": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "narrative dietary review",
+      "reason": "A narrative review integrating biomarker-stratified dietary pattern analyses (using p-tau217) across cohort data and clinical trials. While it attempts stratification by molecular biomarkers, it is a review and secondary synthesis rather than a primary mechanistic intervention.",
+      "angle": "Stratifying dietary intervention responses by baseline blood Alzheimer's biomarkers",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "9c31eda547ab2c0e37d9f66a"
+  ],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "0f2d6f59331dff378de9dd51",
+    "041d0a7444a5d6c9ca28a9b3",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "f31485ebcc7e1d5ca7df9901"
+  ],
+  "mode": "agent"
+}
