@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "traditional medicine review",
+      "reason": "This is a broad review paper summarizing traditional Chinese medicine and mitochondrial processes in Alzheimer's without reporting new experimental mechanism discoveries.",
+      "angle": "Mapping TCM botanicals to mitochondrial rescue pathways in AD",
+      "mode": "agent"
+    },
+    "1eba701547d8719382558860": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural livestock study",
+      "reason": "Conducted entirely in weaned piglets under nutritional stress, lacking direct aging or human longevity relevance.",
+      "angle": "Sea buckthorn leaf extracts for agricultural livestock stress",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "telecom engineering",
+      "reason": "Deep-learning channel estimation for UAV-assisted 5G IoT communication systems has zero relevance to aging, healthspan, or biomedicine.",
+      "angle": "HyCRA neural architectures for 5G UAV relays",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "behavioral association",
+      "reason": "Pure observational epidemiology linking a lifestyle habit (home cooking) to dementia risk without tracking a concrete biological mechanism.",
+      "angle": "The cognitive mechanics of routine meal preparation in older adults",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational cohort correlation",
+      "reason": "Observational cohort study linking sleep duration and insomnia to intrinsic capacity markers without a novel cellular pathway.",
+      "angle": "Sleep disturbances as early markers of declining intrinsic capacity",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "epidemiological genetics",
+      "reason": "Prospective cohort linking metabolic vulnerability and genetic risk to brain structure changes, but relies primarily on statistical associations.",
+      "angle": "Unpacking metabolic vulnerability indices in brain structural aging",
+      "mode": "agent"
+    },
+    "20e87722857e7327e2104902": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "epigenetic aging mechanism",
+      "reason": "Examines DNA methylation mediating aging to Alzheimer's neuropathology in the prefrontal cortex, approaching the threshold but remains heavily correlational at tissue level.",
+      "angle": "DNA methylation bridges chronological aging and AD neuropathology",
+      "mode": "agent"
+    },
+    "f216fddfd32547f9c1a385e0": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "consumer survey analysis",
+      "reason": "Cross-sectional survey of consumer supplement usage habits, knowledge, and wearable sleep metrics without exploring a biological intervention pathway.",
+      "angle": "Mismatch between consumer magnesium dosing and wearable sleep data",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "botanical toxicology",
+      "reason": "Investigates microplastics and cadmium synergy on cucumber seedlings, completely outside human aging and longevity biology.",
+      "angle": "LA-ICP-MS imaging of microplastics and heavy metals in plant tissue",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "1eba701547d8719382558860",
+    "0f2d6f59331dff378de9dd51",
+    "1a1a7c9b27d0733b679eb6e2",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "20e87722857e7327e2104902",
+    "f216fddfd32547f9c1a385e0",
+    "9404da098bb029ddba1c98c8"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}

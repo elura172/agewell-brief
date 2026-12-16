@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-16T21:42:33.741244+00:00",
+  "generated_at": "2026-12-16T23:40:00.489679+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033",
-      "url": "https://agewellbrief.com/brief/2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033/",
+      "article": "2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722",
+      "url": "https://agewellbrief.com/brief/2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722/",
       "category": "brain health",
       "trend": null,
-      "source_url": "https://www.mdpi.com/2076-3921/15/12/1685",
+      "source_url": "https://www.nature.com/articles/s43587-026-01284-y",
       "content_record": {
-        "article_id": "2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033",
-        "article_url": "https://agewellbrief.com/brief/2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033/",
-        "title": "Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury",
+        "article_id": "2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722",
+        "article_url": "https://agewellbrief.com/brief/2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722/",
+        "title": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology",
         "category": "brain health",
-        "source_url": "https://www.mdpi.com/2076-3921/15/12/1685",
-        "editorial_body": "By combining botanical carbon dots and a targeted biomimetic shell, researchers lowered toxic labile iron and rescued mitochondrial health in mouse models. Alzheimer's disease destroys neural tissue not only through protein tangles, but also via a ferocious biophysical cascade: iron deregulation that triggers lipid peroxidation, membrane destruction, and ferroptotic cell death. To cross the blood-brain barrier and intercept this destruction, researchers engineered a complex biomimetic nanosystem. They synthesized bioactive carbon dots from Bupleurum chinense and co-loaded them with saikosaponin A inside polycaprolactone nanoparticles. These cores were then wrapped in natural erythrocyte membranes and decorated with a dual-peptide sequence designed to lock onto brain endothelial cells. When tested in erastin-stressed neuronal cultures, the carbon dots chelated labile ferrous iron, quenched reactive oxygen species, and preserved the cellular cytoskeleton. In APP/PS1 transgenic mice, the intravenous nanocarrier system suppressed cerebral iron overload, restored antioxidant signaling via the PI3K/Akt/Nrf2 and GPX4 pathways, and improved performance on behavioral cognitive tests. While these findings demonstrate that multi-functional nanoparticles can successfully modulate brain iron chemistry and mitochondrial integrity in rodents, the current evidence remains strictly preclinical. The intricate synthetic architecture of the delivery system is far removed from standard dietary supplements or crude botanical extracts, and human clinical safety and efficacy have yet to be tested. Consequently, the study serves as a mechanistic proof-of-concept for targeted redox intervention rather than a clinically available therapy for human neurodegeneration. Carbon dots derived from Bupleurum chinense selectively bound and sequestered labile ferrous iron ions to prevent oxidative damage. Erythrocyte membrane coating and dual-peptide modification allowed the nanoparticles to bypass immune clearance and cross the blood-brain barrier. Treatment in transgenic mice upregulated antioxidant defense proteins, protected mitochondrial architecture, and improved cognitive performance. Reported from Antioxidants, Vol. 15, Pages 1685: A BCDs-Based Biomimetic Nanosystem Incorporating Saikosaponin A Alleviates Alzheimer’s Disease-Related Neuronal Injury by Suppressing Ferroptosis (MDPI Antioxidants (Redox & Mitochondrial Biophysics))."
+        "source_url": "https://www.nature.com/articles/s43587-026-01284-y",
+        "editorial_body": "A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans. To map how aging rewrites the human brain's regulatory genome, researchers analyzing the China Brain Multi-omics Atlas Project profiled DNA methylation across 1,057 prefrontal cortex samples spanning ages one to 106. The team mapped widespread age-dependent chemical modifications on cytosine bases that were distinct from peripheral blood profiles, underscoring the strict tissue specificity of cortical aging. By examining disease-associated regions, they identified 899 specific CpG sites linked directly to Alzheimer’s neuropathology. The genes tagged by these modified sites concentrate heavily in Wnt-GTPase signaling networks, structural cytoskeletal remodeling, and immune response pathways. Statistical mediation modeling revealed that these localized epigenetic shifts account for 27.9 percent of the total physical link between chronological aging and the accumulation of Alzheimer’s brain pathology. These findings provide a high-resolution molecular map connecting the passage of time to structural brain decay, highlighting how regulatory changes at the chromatin level precede overt neurodegeneration. However, because the study relies on observational postmortem tissue analysis rather than longitudinal interventional tracking, these correlations cannot yet establish whether specific epigenetic drift actively drives disease progression or merely records it. Furthermore, relying on static epigenetic clock scores captures only molecular methylation states rather than dynamic tissue-level functions such as local inflammation, metabolic flux, or neural repair. Researchers generated a lifespan DNA methylation atlas from 1,057 human prefrontal cortex samples, tracking epigenetic aging signatures across a 105-year age span. The analysis uncovered 899 CpG sites tied to Alzheimer’s neuropathology, with implicated genes clustering tightly within Wnt-GTPase signaling, cytoskeletal remodeling, and immune pathways. Statistical mediation models demonstrated that cortical DNA methylation changes account for 27.9 percent of the total effect of aging on Alzheimer's neuropathological changes. Reported from DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex (Nature Aging)."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury",
-        "article_url": "https://agewellbrief.com/brief/2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033/",
+        "subject": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology",
+        "article_url": "https://agewellbrief.com/brief/2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury. By combining botanical carbon dots and a targeted biomimetic shell, researchers lowered toxic labile iron and rescued mitochondrial health in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.mdpi.com/2076-3921/15/12/1685",
+        "script": "From Agewell Brief: Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology. A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.nature.com/articles/s43587-026-01284-y",
         "trend": null,
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury\n\nBy combining botanical carbon dots and a targeted biomimetic shell, researchers lowered toxic labile iron and rescued mitochondrial health in mouse models.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033/"
+        "title": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology\n\nA comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722/"
       },
       "tiktok": {
-        "hook": "Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury",
-        "script": "From Agewell Brief: Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury. By combining botanical carbon dots and a targeted biomimetic shell, researchers lowered toxic labile iron and rescued mitochondrial health in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033/",
+        "hook": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology",
+        "script": "From Agewell Brief: Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology. A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury",
-        "description": "From Agewell Brief: Engineered Nanoparticles Mop Up Brain Iron to Halt Alzheimer's Neuronal Injury. By combining botanical carbon dots and a targeted biomimetic shell, researchers lowered toxic labile iron and rescued mitochondrial health in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-16-engineered-nanoparticles-mop-up-brain-iron-to-halt-alzheimer-s-neurona-48090033/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology",
+        "description": "From Agewell Brief: Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology. A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-16-lifespan-brain-atlas-reveals-epigenetic-modifications-drive-alzheimer--20e87722/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }

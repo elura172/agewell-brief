@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "20e87722857e7327e2104902",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "f6e42c8ae3c5b457",
+        "source": "Dr. Douglas C. Wallace (2005) — A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 17
+      },
+      {
+        "source_id": "93812b15cc3cebf1",
+        "source": "Dr. Luc Montagnier (2011) — Low-Frequency Electromagnetic Signals in Aqueous DNA Nanostructures",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 11
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]

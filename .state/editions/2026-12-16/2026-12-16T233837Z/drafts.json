@@ -1,0 +1,47 @@
+[
+  {
+    "article_id": "20e87722857e7327e2104902",
+    "content_type": "signal",
+    "source_title": "DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex",
+    "draft": {
+      "headline": "Lifespan Brain Atlas Shows Epigenetic Shifts Drive Alzheimer’s Neuropathology",
+      "dek": "A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans.",
+      "bullets": [
+        "Researchers sequenced DNA methylation across 1,057 postmortem human prefrontal cortex samples spanning 105 years of life, charting epigenetic modifications unique to the central nervous system.",
+        "The analysis isolated 899 specific CpG sites linked to Alzheimer’s pathology, where tagged genes concentrate inside Wnt-GTPase signaling, actin cytoskeleton remodeling, and immune pathways.",
+        "Mediation models show that localized chemical modifications on cytosine bases account for 27.9 percent of the total physical link between chronological aging and cortical decay."
+      ],
+      "caveat": "The findings rest entirely on observational postmortem brain tissue associations, meaning they cannot establish direct causal intervention or prove that modifying these methylation sites halts disease progression.",
+      "sections": [],
+      "paragraphs": [
+        "To map how aging rewrites the human brain's regulatory genome, researchers analyzing the China Brain Multi-omics Atlas Project profiled DNA methylation across 1,057 prefrontal cortex samples spanning ages one to 106. The team mapped widespread age-dependent chemical modifications on cytosine bases that were distinct from peripheral blood profiles, underscoring the strict tissue specificity of cortical aging. By examining disease-associated regions, they identified 899 specific CpG sites linked directly to Alzheimer’s neuropathology. The genes tagged by these modified sites concentrate heavily in Wnt-GTPase signaling networks, structural cytoskeletal remodeling, and immune response pathways. Statistical mediation modeling revealed that these localized epigenetic shifts account for 27.9 percent of the total physical link between chronological aging and the accumulation of Alzheimer’s brain pathology.",
+        "These findings provide a high-resolution molecular map connecting the passage of time to structural brain decay, highlighting how regulatory changes at the chromatin level precede overt neurodegeneration. However, because the study relies on observational postmortem tissue analysis rather than longitudinal interventional tracking, these correlations cannot yet establish whether specific epigenetic drift actively drives disease progression or merely records it. Furthermore, relying on static epigenetic clock scores captures only molecular methylation states rather than dynamic tissue-level functions such as local inflammation, metabolic flux, or neural repair."
+      ],
+      "autoresearch_antecedents": [
+        {
+          "scientist": "Douglas C. Wallace",
+          "year": "2005",
+          "discovery": "Demonstrated that progressive age-related erosion of bioenergetic capacity drives complex neurodegenerative diseases, providing the foundational energetic framework that now links systemic aging clocks and epigenetic modifications to Alzheimer's neuropathology."
+        },
+        {
+          "scientist": "David A. Sinclair",
+          "year": "2013",
+          "discovery": "Pioneered the information theory of aging, proposing that mammalian aging is driven by the gradual loss of epigenetic information rather than purely genetic mutations, a concept directly validated by the finding that DNA methylation mediates over a quarter of aging-driven Alzheimer's pathology."
+        }
+      ],
+      "evidence_position": "emerging"
+    },
+    "bullets": [
+      "Researchers generated a lifespan DNA methylation atlas from 1,057 human prefrontal cortex samples, tracking epigenetic aging signatures across a 105-year age span.",
+      "The analysis uncovered 899 CpG sites tied to Alzheimer’s neuropathology, with implicated genes clustering tightly within Wnt-GTPase signaling, cytoskeletal remodeling, and immune pathways.",
+      "Statistical mediation models demonstrated that cortical DNA methylation changes account for 27.9 percent of the total effect of aging on Alzheimer's neuropathological changes."
+    ],
+    "paragraphs": [
+      "To map how aging rewrites the human brain's regulatory genome, researchers analyzing the China Brain Multi-omics Atlas Project profiled DNA methylation across 1,057 prefrontal cortex samples spanning ages one to 106. The team mapped widespread age-dependent chemical modifications on cytosine bases that were distinct from peripheral blood profiles, underscoring the strict tissue specificity of cortical aging. By examining disease-associated regions, they identified 899 specific CpG sites linked directly to Alzheimer’s neuropathology. The genes tagged by these modified sites concentrate heavily in Wnt-GTPase signaling networks, structural cytoskeletal remodeling, and immune response pathways. Statistical mediation modeling revealed that these localized epigenetic shifts account for 27.9 percent of the total physical link between chronological aging and the accumulation of Alzheimer’s brain pathology.",
+      "These findings provide a high-resolution molecular map connecting the passage of time to structural brain decay, highlighting how regulatory changes at the chromatin level precede overt neurodegeneration. However, because the study relies on observational postmortem tissue analysis rather than longitudinal interventional tracking, these correlations cannot yet establish whether specific epigenetic drift actively drives disease progression or merely records it. Furthermore, relying on static epigenetic clock scores captures only molecular methylation states rather than dynamic tissue-level functions such as local inflammation, metabolic flux, or neural repair."
+    ],
+    "headline": "Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology",
+    "dek": "A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans.",
+    "caveat": "The findings rest entirely on observational postmortem brain tissue associations, meaning they cannot establish direct causal intervention or prove that modifying these methylation sites halts disease progression."
+  }
+]
