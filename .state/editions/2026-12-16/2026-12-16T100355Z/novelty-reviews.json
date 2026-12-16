@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "cc375c8825ad19d802c908b0": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad literature review",
+      "reason": "This is a broad, high-level review aggregating existing literature on Traditional Chinese Medicine metabolites and mitochondrial function in Alzheimer's rather than reporting a novel mechanistic discovery or experimental trial.",
+      "angle": "Focus strictly on specific primary research trials when a single pure metabolite (e.g., icariin or salvianolic acid) demonstrates verified target engagement on mitochondrial transport or mitophagy.",
+      "mode": "agent"
+    },
+    "1eba701547d8719382558860": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "agricultural/livestock science",
+      "reason": "This study focuses on growth performance, diarrhea incidence, and gut microbes in weaned piglets under nutritional stress, making it an agricultural livestock study lacking direct human aging or healthspan application.",
+      "angle": "Re-evaluate if sea buckthorn leaf extracts are tested specifically in human clinical trials for gut-barrier integrity or systemic immunometabolism.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "non-biological engineering",
+      "reason": "This article covers 5G IoT communication channels, unmanned aerial vehicles (UAVs), and signal processing, which is entirely outside human healthspan, biophysics, or healthy aging.",
+      "angle": "None relevant to healthspan or aging.",
+      "mode": "agent"
+    },
+    "d912f17a7ff6249399d4087c": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Reports a general observational correlation between low physical movement, poor sleep, and doubled dementia risk without establishing a specific biological or molecular pathway.",
+      "angle": "Focus on trials that track specific molecular markers of neurodegeneration (such as glymphatic clearance or tau accumulation) resulting from targeted sleep-activity interventions.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "epidemiological correlation",
+      "reason": "Abstract is missing, but title indicates a standard epidemiological association study between sleep duration/insomnia and intrinsic capacity measures without mechanistic depth.",
+      "angle": "Look for studies connecting sleep fragmentation to distinct physiological cell-aging markers like cellular senescence or mitochondrial dysfunction.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational risk index",
+      "reason": "Focuses on cohort risk scoring (Metabolic Vulnerability Index) and genetic predisposition correlations with dementia, lacking direct mechanistic validation.",
+      "angle": "Explore how metabolic risk factors directly alter blood-brain barrier integrity or drive neuroinflammation at the cellular level.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant ecotoxicology",
+      "reason": "Examines microplastic and heavy metal co-exposure in cucumber seedlings, which falls under botanical ecotoxicology rather than human healthspan or longevity.",
+      "angle": "Monitor for human microplastic bioaccumulation studies that track vascular endothelial damage or tissue-specific metal transport.",
+      "mode": "agent"
+    },
+    "c3d97af58b8dcfca7437873d": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "aquatic ecotoxicology",
+      "reason": "Focuses on antibiotic bioaccumulation and microplastic exposure in marine fish (medaka), making it an aquatic environmental science study without direct human health relevance.",
+      "angle": "Re-evaluate when microplastic-induced gut barrier dysfunction is modeled in mammalian clinical or translational settings.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "older review / entry",
+      "reason": "This is a brief database entry referring to a 2023 review on circadian rhythms and early Alzheimer's disease with no new mechanistic experimental data.",
+      "angle": "Focus on recent primary findings that show how specific circadian clock genes (e.g., BMAL1) control neuroinflammatory cascades.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "cc375c8825ad19d802c908b0",
+    "1eba701547d8719382558860",
+    "0f2d6f59331dff378de9dd51",
+    "d912f17a7ff6249399d4087c",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "c3d97af58b8dcfca7437873d",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
