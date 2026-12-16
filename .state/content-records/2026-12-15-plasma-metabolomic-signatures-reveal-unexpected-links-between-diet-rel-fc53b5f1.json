@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:29:06.234089+00:00",
+  "generated_at": "2026-12-16T02:24:43.210632+00:00",
   "article": {
     "article": "2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1",
     "url": "https://agewellbrief.com/brief/2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1/",
     "category": "brain health",
-    "trend": null,
+    "trend": {
+      "rank": 2,
+      "reader_visits": 15
+    },
     "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
     "content_record": {
       "article_id": "2026-12-15-plasma-metabolomic-signatures-reveal-unexpected-links-between-diet-rel-fc53b5f1",
@@ -23,7 +26,10 @@
       "voice_name": "en-US-AvaNeural",
       "script": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
       "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
-      "trend": null,
+      "trend": {
+        "rank": 2,
+        "reader_visits": 15
+      },
       "text_fore_color": "#FAF6EE",
       "highlight_color": "#C98B3B",
       "stroke_color": "#181A1B",

@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Plasma Metabolomic Signatures Reveal Unexpected Links Between Diet-Related Kidney Filtration and Alzheimer's Biomarkers. Untargeted metabolomics in the Wisconsin Registry for Alzheimer's Prevention reveals that a specific metabolic profile tied to kidney filtration correlates with higher plasma neurodegeneration markers. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.mdpi.com/2072-6643/18/24/4214",
-  "trend": null,
+  "trend": {
+    "rank": 2,
+    "reader_visits": 15
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
