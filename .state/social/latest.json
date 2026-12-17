@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-17T18:28:57.748438+00:00",
+  "generated_at": "2026-12-17T21:44:45.015907+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446",
-      "url": "https://agewellbrief.com/brief/2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446/",
-      "category": "gut health",
+      "article": "2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03",
+      "url": "https://agewellbrief.com/brief/2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03/",
+      "category": "longevity",
       "trend": null,
-      "source_url": "https://www.mdpi.com/2072-6643/18/24/4255",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42994374/",
       "content_record": {
-        "article_id": "2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446",
-        "article_url": "https://agewellbrief.com/brief/2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446/",
-        "title": "Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes",
-        "category": "gut health",
-        "source_url": "https://www.mdpi.com/2072-6643/18/24/4255",
-        "editorial_body": "Chilling cooked carbohydrates alters their physical lattice to slow intestinal digestion, though its metabolic translation in human clinical trials remains complex. When starchy foods such as rice or pasta cool after cooking, their linear amylose molecules realign into tightly packed crystalline structures. This process, termed retrogradation, yields type-3 resistant starch (RS3), a physical configuration that blocks digestive enzymes in the small intestine. Because human pancreatic amylase cannot cleave these tight crystalline lattices, the carbohydrate fraction bypasses upper gastrointestinal digestion and reaches the colon intact. There, specialized bacteria such as Ruminococcus bromii disassemble the complex matrix into short-chain fatty acids. In small crossover trials of adults with type 1 diabetes using insulin pumps, consuming cooled rice or pasta reduced the 180-minute postprandial glycemic area under the curve by roughly 60 percent. However, when patients paired unadjusted insulin boluses with cooled rice, the sharp decline in available glucose significantly increased the risk of acute hypoglycemia. Beyond postprandial glucose dynamics, meta-analyses of long-term supplementation studies in type 2 diabetes show modest improvements in fasting glucose and insulin sensitivity at daily doses of 20 to 30 grams, though changes in glycated hemoglobin (HbA1c) remain inconsistent. While animal and cell models indicate that colonic fermentation of resistant starch triggers GLP-1 secretion and seals the intestinal mucosal barrier, human data confirming these downstream signaling cascades remain sparse. Furthermore, clinical trials evaluating dietary cook-cool-reheat strategies rely almost entirely on single-meal, single-center crossover designs. These short postprandial snapshots fail to prove long-term tissue anti-inflammatory effects, mucosal barrier repair, or systemic immune suppression across broader human populations. Cooling cooked starches realigns linear amylose chains into crystalline RS3 matrices, impeding enzymatic cleavage within the small intestine. Colonic microflora ferment retrograded starch into short-chain fatty acids, fueling downstream metabolic signaling pathways in animal models. In small trials of adults with type 1 diabetes, cooled starches flattened postprandial glucose curves, but unadjusted insulin doses heightened hypoglycemia risks. Reported from Nutrients, Vol. 18, Pages 4255: Resistant Starch in Diabetes Management: Mechanisms of Action, Gut Microbiota Modulation, and Clinical Evidence—A Narrative Review (MDPI Nutrients (Polyphenols & Clinical Nutrition))."
+        "article_id": "2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03",
+        "article_url": "https://agewellbrief.com/brief/2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03/",
+        "title": "Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting",
+        "category": "longevity",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42994374/",
+        "editorial_body": "Engineers constructed a biomimetic hydrogel coating that mimics the vascular endothelial glycocalyx, shielding bioengineered heart valves from oxidation, inflammation, and blood component deposition. Transcatheter bioprosthetic heart valves offer a less invasive alternative to mechanical replacements, yet host immune responses and oxidative stress often degrade these animal-derived implants prematurely. To solve this host-biomaterial conflict, researchers engineered a protective hydrogel armor that fuses a vascular glycocalyx-like passive defense layer with metal-polyphenol nanoparticles. Assembled from epigallocatechin-3-gallate (EGCG), curcumin, and copper ions (Cu2+), these nanoparticles act as an enzymatic shield anchored to the biomaterial surface. The glycocalyx-mimicking hydrogel acts as a physical barrier that prevents blood proteins and platelets from sticking to the valve surface. Simultaneously, the embedded nanoparticles neutralize damaging reactive oxygen species and dampen local inflammatory signals. The copper ions within the matrix actively catalyze the enzymatic release of nitric oxide, which stimulates host endothelial cell growth and migration through the PI3K/AKT/mTOR cellular signaling pathway. This dual-action surface coating transforms an inert, prone-to-decay bioprosthesis into an active biological interface capable of self-protection and tissue integration. By suppressing thrombosis, oxidative decay, and calcification while actively building a living cellular lining, the biomimetic armor provides a potential blueprint for extending the operational lifespan of heart valve implants. However, this technology remains in the preclinical phase. While the hydrogel demonstrates robust antithrombotic, immunomodulatory, and pro-endothelialization capabilities in laboratory models, the study does not evaluate clinical human outcomes, long-term hemodynamic durability, or systemic safety profiles in live patient cohorts. A biomimetic hydrogel coating combines green tea polyphenols, curcumin, and copper to protect bioprosthetic heart valves. The nanoparticle matrix neutralizes reactive oxygen species and releases nitric oxide to encourage native cell growth. The surface layer prevents blood component deposition while mitigating local tissue inflammation and valve calcification. Reported from Orchestrating adaptive homeostasis on bioprosthetic valves: a metal-polyphenol hydrogel armor for integrated immunomodulation and endothelialization. (PubMed Living Waters (Endothelial Glycocalyx & Microcirculation))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes",
-        "article_url": "https://agewellbrief.com/brief/2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446/",
+        "subject": "Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting",
+        "article_url": "https://agewellbrief.com/brief/2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes. Chilling cooked carbohydrates alters their physical lattice to slow intestinal digestion, though its metabolic translation in human clinical trials remains complex. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.mdpi.com/2072-6643/18/24/4255",
+        "script": "From Agewell Brief: Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting. Engineers constructed a biomimetic hydrogel coating that mimics the vascular endothelial glycocalyx, shielding bioengineered heart valves from oxidation, inflammation, and blood component deposition. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42994374/",
         "trend": null,
         "text_fore_color": "#FAF6EE",
-        "highlight_color": "#6E9B77",
+        "highlight_color": "#D98A2B",
         "stroke_color": "#181A1B",
         "stroke_width": 2,
         "font_size": 46,
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes\n\nChilling cooked carbohydrates alters their physical lattice to slow intestinal digestion, though its metabolic translation in human clinical trials remains complex.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446/"
+        "title": "Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting\n\nEngineers constructed a biomimetic hydrogel coating that mimics the vascular endothelial glycocalyx, shielding bioengineered heart valves from oxidation, inflammation, and blood component deposition.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03/"
       },
       "tiktok": {
-        "hook": "Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes",
-        "script": "From Agewell Brief: Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes. Chilling cooked carbohydrates alters their physical lattice to slow intestinal digestion, though its metabolic translation in human clinical trials remains complex. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446/",
+        "hook": "Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting",
+        "script": "From Agewell Brief: Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting. Engineers constructed a biomimetic hydrogel coating that mimics the vascular endothelial glycocalyx, shielding bioengineered heart valves from oxidation, inflammation, and blood component deposition. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes",
-        "description": "From Agewell Brief: Cooling Cooked Starches Restructures Amylose and Dampens Postprandial Glucose Spikes. Chilling cooked carbohydrates alters their physical lattice to slow intestinal digestion, though its metabolic translation in human clinical trials remains complex. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-17-cooling-cooked-starches-restructures-amylose-and-dampens-postprandial--aae83446/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting",
+        "description": "From Agewell Brief: Nanoparticle Armor Safeguards Bioprosthetic Heart Valves Against Degeneration and Clotting. Engineers constructed a biomimetic hydrogel coating that mimics the vascular endothelial glycocalyx, shielding bioengineered heart valves from oxidation, inflammation, and blood component deposition. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-17-nanoparticle-armor-safeguards-bioprosthetic-heart-valves-against-degen-494c3e03/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }

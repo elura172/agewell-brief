@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "d1808309226e8d3d89aa3234": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "review_article",
+      "reason": "It is a broad review summarizing known gut-bone axis concepts and general microbial interventions (butyrate, standard probiotics) without presenting novel empirical trial results or newly isolated molecular pathways.",
+      "angle": "How specific postbiotics like butyrate modulate intestinal permeability and osteoclastogenesis to prevent age-related bone density loss.",
+      "mode": "agent"
+    },
+    "494c3e0391ffacd9b6bfdaf0": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "frontier_biomaterial",
+      "reason": "Presents a novel bioengineered hydrogel coating combining a metal-polyphenol drug network (EGCG, curcumin, Cu2+) with a glycocalyx-mimicking scaffold to solve the double challenge of bioprosthetic valve degeneration: ROS-driven inflammation and thrombosis.",
+      "angle": "Engineering an endothelial-inspired polyphenol-metal coating to prevent structural failure and immune degradation in bioprosthetic heart valves.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "irrelevant_technology",
+      "reason": "This is a telecommunications engineering study focusing on 5G IoT channel estimation for drones with zero relevance to human health, aging, or biophysics.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "methodological_review",
+      "reason": "A systematic review evaluating self-report questionnaires for dreaming consciousness. Lacks physiological, neurobiological, or biophysical mechanism testing.",
+      "angle": "Methodological gaps and risk of bias in standardized self-report tools for assessing dream phenomenology.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Observational correlation linking weekly home cooking to lower dementia risk. Lacks concrete cellular or biological mechanism testing.",
+      "angle": "Cognitive reserve and procedural task engagement as potential buffers against cognitive decline in older adults.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "insufficient_abstract",
+      "reason": "The candidate payload contains no abstract text or descriptive metadata beyond the citation line, making it impossible to verify its concrete findings.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "missing_abstract",
+      "reason": "Empty abstract body provided. Unable to evaluate methodology or novelty.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "3cc9cefcb62185de39e36321": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "cross_sectional_lifestyle",
+      "reason": "Cross-sectional survey of dietary habits in adolescents (aged 14-18) with heart disease. Lacks an aging context, longitudinal tracking, or biological pathway exploration.",
+      "angle": "Nutritional knowledge and meal frequency patterns among adolescents with congenital or acquired heart disease.",
+      "mode": "agent"
+    },
+    "adddf2187c0c5a934134c82a": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "preclinical_methodology",
+      "reason": "Technical validation study analyzing how background strains and dietary chows alter seizure vulnerability in a Fragile X mouse model. Valuable for lab reproducibility, but low direct application for human longevity readers.",
+      "angle": "How standard dietary chows introduce major confounding variables in mouse models of neurodevelopmental disorders.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "494c3e0391ffacd9b6bfdaf0"
+  ],
+  "held_back": [
+    "d1808309226e8d3d89aa3234",
+    "0f2d6f59331dff378de9dd51",
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "d2e1fe75e99a841d8083720a",
+    "01303360b406aea8fab0d93b",
+    "3cc9cefcb62185de39e36321",
+    "adddf2187c0c5a934134c82a"
+  ],
+  "mode": "agent"
+}
