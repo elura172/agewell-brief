@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0f2d6f59331dff378de9dd51": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "This is a technical telecommunications study focusing on 5G IoT signal processing and UAV channel estimation, lacking any application to human health, aging, or biophysics.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "methodological review",
+      "reason": "A systematic review evaluating dream assessment questionnaires. It lacks direct physiological or neurobiological mechanism testing and focuses primarily on psychometric self-report tools.",
+      "angle": "Evaluating the psychometric limitations of dream self-report tools in sleep research.",
+      "mode": "agent"
+    },
+    "aae83446fd26eafd94cc3184": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "actionable physiological intervention",
+      "reason": "Detailing how the retrogradation process of cooked and cooled starches (RS3) creates digestive-resistant structures that withstand reheating, selectively feeding Ruminococcus bromii and Bifidobacterium adolescentis to elevate short-chain fatty acids and blunt glycemic spikes.",
+      "angle": "The bio-mechanical shift of starch retrogradation: How cooking and cooling common carbs alters colon fermentation and postprandial glycemic control.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Generic public news coverage reporting a lifestyle association with dementia risk without identifying or testing a specific biophysical or cellular pathway.",
+      "angle": "Observational links between complex home activities and dementia risk in older adults.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Empty abstract stub without data, mechanism, or novelty details.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Citation placeholder missing abstract details, mechanisms, and findings.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "botanical/agricultural toxicology",
+      "reason": "Focuses on agricultural crop toxicology (cucumber seedlings exposed to microplastics and cadmium) with no human health or aging physiological relevance.",
+      "angle": "Synergistic uptake of microplastics and heavy metals in crop plants.",
+      "mode": "agent"
+    },
+    "3cc9cefcb62185de39e36321": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Cross-sectional survey comparing dietary survey habits in adolescents with heart disease against healthy peers; lacks mechanistic depth or relevant healthy aging implications.",
+      "angle": "Dietary patterns and meal frequency differences in adolescents with heart conditions.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Title-only stub without abstract or new data; circadian disruption in early AD has also been recently covered in the newsletter.",
+      "angle": "N/A",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "aae83446fd26eafd94cc3184"
+  ],
+  "held_back": [
+    "0f2d6f59331dff378de9dd51",
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "3cc9cefcb62185de39e36321",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
