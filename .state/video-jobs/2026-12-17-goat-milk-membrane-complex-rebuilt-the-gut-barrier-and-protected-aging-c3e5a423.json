@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 19
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
