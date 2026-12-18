@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "d1808309226e8d3d89aa3234": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "review / established concept",
+      "reason": "This is a broad narrative review summarizing known gut-bone axis concepts (short-chain fatty acids, probiotics, and general dietary patterns). It lacks a novel primary experimental finding or distinct mechanistic breakthrough.",
+      "angle": "How gut-derived short-chain fatty acids like butyrate regulate osteoclast activity and bone mineral density.",
+      "mode": "agent"
+    },
+    "141490c07779a5f2fd43a3c9": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "review / established concept",
+      "reason": "A narrative review synthesizing existing knowledge on gut dysbiosis, LPS-mediated inflammation, and sarcopenic obesity. It offers no new experimental primary data.",
+      "angle": "Targeting lipopolysaccharide-driven inflammation to preserve muscle mass in sarcopenic obesity.",
+      "mode": "agent"
+    },
+    "0f2d6f59331dff378de9dd51": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "off-topic domain",
+      "reason": "This paper covers physical-layer channel estimation in 5G wireless Internet-of-Things networks using UAV relays, which is completely outside the scope of human aging, biophysics, or healthspan.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodological review / observational tool",
+      "reason": "A systematic review evaluating self-report questionnaires for dream consciousness. It lacks biological/physiological mechanism testing and relies heavily on student-cohort surveys.",
+      "angle": "Methodological limitations in cross-state self-reporting of dream phenomenology.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology / lifestyle",
+      "reason": "Reports a routine observational correlation between home cooking and lower dementia risk without proving a concrete cellular or biophysical pathway.",
+      "angle": "Evaluating cognitive reserve demands imposed by complex everyday multi-step procedural tasks.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty metadata / stub",
+      "reason": "The candidate entry lacks a summary and main text details, rendering it impossible to verify any novel biological mechanism.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty metadata / stub",
+      "reason": "The candidate entry consists only of volume/issue citation information without any summary or experimental findings to evaluate.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "3cc9cefcb62185de39e36321": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "wrong population / generic observational",
+      "reason": "Focuses on adolescent dietary habits (ages 14–18) with minimal variance in nutritional status, lacking relevance to healthy aging or biophysical mechanisms.",
+      "angle": "Nutritional habits and body composition metrics in pediatric heart disease.",
+      "mode": "agent"
+    },
+    "adddf2187c0c5a934134c82a": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "methodological animal model validation",
+      "reason": "Evaluates dietary and strain confounders in a Fragile X mouse model. Relevant for preclinical study design in neurodevelopment, but lacks direct aging mechanism or actionable healthspan translation.",
+      "angle": "How background strain and dietary baseline alter phenotype expression in Fragile X knockouts.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "d1808309226e8d3d89aa3234",
+    "141490c07779a5f2fd43a3c9",
+    "0f2d6f59331dff378de9dd51",
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "01303360b406aea8fab0d93b",
+    "d2e1fe75e99a841d8083720a",
+    "3cc9cefcb62185de39e36321",
+    "adddf2187c0c5a934134c82a"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
