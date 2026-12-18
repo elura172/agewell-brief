@@ -1,78 +1,17 @@
 {
-  "generated_at": "2026-12-17T13:16:04.444852+00:00",
+  "generated_at": "2026-12-18T12:54:35.215382+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": true,
   "packages": [
     {
-      "article": "2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423",
-      "url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
-      "category": "brain health",
-      "trend": {
-        "rank": 1,
-        "reader_visits": 19
-      },
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
-      "content_record": {
-        "article_id": "2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423",
-        "article_url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
-        "title": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
-        "category": "brain health",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
-        "editorial_body": "Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Microbes and bacterial fragments cross these compromised mucosal walls, triggering systemic immune cascades that eventually breach the blood-brain barrier. In the brain, this chronic inflammation disrupts synaptophysin and postsynaptic density protein 95, twin structural proteins that anchor active synapses and sustain clear memory formation. Neuroscientists increasingly view this gut-brain axis through the lens of cellular bioenergetics. Early twentieth-century physiologists like John Newport Langley demonstrated that discrete chemical receptors translate peripheral signals into tissue-specific physiological actions. Modern gut-brain research builds on this foundation, showing how short-chain fatty acids produced by intestinal microbes act as key metabolic signals. When the gut microbiome shifts into dysbiosis, this protective chemical messaging falters, leaving vulnerable brain structures like the hippocampus exposed to persistent oxidative stress and inflammatory damage. Researchers tested whether supplementing diets with goat milk fat globule membrane could halt this neurodegenerative decline in a mouse model of accelerated aging induced by D-galactose. Animals receiving the membrane complex demonstrated significant improvements in spatial memory and behavioral tasks compared to untreated control mice. This cognitive recovery matched physical structural repair within the brain, where the supplement restored normal expression of synaptophysin and postsynaptic density protein 95 in the hippocampus. The oral intervention also rebuilt the intestinal wall from the inside out. Supplementation boosted colonic levels of three vital tight junction proteins: zonula occludens-1, Occludin, and Claudin-1. At a dose of 200 milligrams per kilogram of body weight, the membrane complex outperformed standard goat buttermilk at the same dose, remodeling the gut microbiome composition and raising concentration levels of beneficial short-chain fatty acids in fecal samples. The biochemical mechanism relies on a dual-target receptor pathway spanning the colon and the brain. The rise in microbial short-chain fatty acids activated G protein-coupled receptors GPR41 and GPR43 in both colonic tissue and the hippocampus. Receptor binding sparked a protective cascade that upregulated serum superoxide dismutase and glutathione peroxidase activities while reducing malondialdehyde, a damaging byproduct of lipid peroxidation. Inside hippocampal tissue, the supplement decreased levels of 8-hydroxy-2'-deoxyguanosine, a key marker of oxidative DNA damage. Dampening cellular oxidation suppressed neuroinflammation by reducing ionized calcium-binding adaptor molecule 1 expression in microglia and blocking the toll-like receptor 4/nuclear factor kappa-B inflammatory axis. Concurrently, the treatment reactivated the brain-derived neurotrophic factor/tropomyosin receptor kinase B/cAMP response element-binding protein signaling pathway, providing the molecular trophic support required to build and maintain neural connections. While these results detail a compelling multi-organ pathway, the current evidentiary boundary remains strictly confined to rodent models. Chemically accelerating senescence with D-galactose models specific oxidative stressors, but it does not fully replicate the decades-long, multifaceted physiological trajectory of natural human brain aging. Future clinical studies must determine whether human digestive enzymes preserve the active lipid-protein complex of goat milk fat globule membrane during digestion. Researchers also need to verify whether oral delivery achieves equivalent tissue concentrations, tight junction fortification, and GPR41/43 activation in human clinical trials before framing this dairy byproduct as a therapeutic dietary intervention. Goat milk fat globule membrane restored synaptic proteins and improved memory in aging mice. Supplements strengthened intestinal tight junctions and increased short-chain fatty acid concentrations in fecal samples. Targeted GPR41/43 signaling suppressed hippocampal neuroinflammation and lowered oxidative DNA damage markers. Reported from Goat milk fat globule membrane attenuates D-galactose-induced cognitive decline in mice in association with gut microbiota remodeling, increased fecal SCFAs, and GPR41/43-related signaling. (PubMed Inner Garden (SCFA Signaling & Gut-Brain Barrier))."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
-        "article_url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
-        "trend": {
-          "rank": 1,
-          "reader_visits": 19
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains\n\nEnriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/"
-      },
-      "tiktok": {
-        "hook": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
-        "script": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
-        "description": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
       "article": "2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5",
       "url": "https://agewellbrief.com/brief/2026-12-16-caveolin-1-deletion-deepens-alzheimer-linked-proteomic-collapse-in-the-9c31eda5/",
       "category": "brain health",
       "trend": {
-        "rank": 2,
-        "reader_visits": 18
+        "rank": 1,
+        "reader_visits": 7
       },
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1",
       "content_record": {
@@ -92,8 +31,8 @@
         "script": "From Agewell Brief: Caveolin-1 Deletion Deepens Alzheimer-Linked Proteomic Collapse in the Hippocampus. By mapping hippocampal proteomes in mouse models and human tissue, researchers reveal how a crucial membrane scaffold modifies amyloid vulnerability. Inside the dense cellular landscape of the mammalian brain, signaling receptors and metabolic enzymes do not drift freely through the lipid bilayer. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773756v1?rss=1",
         "trend": {
-          "rank": 2,
-          "reader_visits": 18
+          "rank": 1,
+          "reader_visits": 7
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -128,134 +67,12 @@
       }
     },
     {
-      "article": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
-      "url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
-      "category": "metabolic health",
-      "trend": {
-        "rank": 3,
-        "reader_visits": 17
-      },
-      "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
-      "content_record": {
-        "article_id": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
-        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
-        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "category": "metabolic health",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
-        "editorial_body": "A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. However, a rigorous pharmacological appraisal in Frontiers in Pharmacology demonstrates that these preparations act as fundamentally distinct chemical exposures. When ingested, complex polyphenols like punicalagin undergo extensive intestinal and microbial processing, breaking down into urolithin intermediates that liver enzymes swiftly tag with glucuronide molecules. Cell-culture studies frequently apply free, un-tagged urolithin A to vascular tissue at concentrations between 10 and 50 micromolar. In human biology, these test doses exceed the predicted peak levels of unbound, circulating urolithin A by more than three orders of magnitude. Furthermore, phase-II conjugation changes how these molecules behave: urolithin glucuronides exhibit vastly different signaling activity in endothelial cells and macrophages compared to their free counterparts, meaning raw dish assays cannot predict vascular responses. While animal models show that pomegranate extracts and urolithins alter plaque area and lipid accumulation at specific vascular sites, these experiments fail to prove a target-mediated mechanism within arterial walls. In human trials, oral interventions yield minor exploratory imaging and physiological signals, but they provide no replicated evidence of reducing clinical cardiovascular events or preventing atherosclerotic disease progression. When studies evaluate blood biomarkers or intermediate surrogates, these markers do not measure organ-level inflammation, joint cartilage protection, hepatic glutathione synthesis, or gut barrier repair. Translating these findings into human healthspan requires future clinical trials that measure unbound metabolite concentrations directly inside arterial tissue while tracking hard clinical endpoints. Complex pomegranate ellagitannins rely on gut microbes to yield urolithins, which enter the blood in structurally altered forms. Laboratory dish studies expose vascular cells to un-conjugated urolithin A at concentrations over one thousand times higher than human blood levels. Phase-II liver enzymes append glucuronide groups to urolithins, muting their interactions with inflammatory macrophages and blood vessel walls. Reported from Pomegranate ellagitannins and urolithins in atherosclerosis: chemical exposure, plaque phenotypes, and human evidence (Frontiers in Pharmacology (Ethnopharmacology & Botanicals))."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
-        "trend": {
-          "rank": 3,
-          "reader_visits": 17
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#D98A2B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries\n\nA pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/"
-      },
-      "tiktok": {
-        "hook": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "description": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
-      "article": "2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361",
-      "url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
-      "category": "men's health",
-      "trend": {
-        "rank": 4,
-        "reader_visits": 12
-      },
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42899007/",
-      "content_record": {
-        "article_id": "2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361",
-        "article_url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
-        "title": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
-        "category": "men's health",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42899007/",
-        "editorial_body": "Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. The male hypothalamo-pituitary-gonadal axis operates as an integrated endocrine network where hypothalamic gonadotropin-releasing hormone commands pituitary gonadotropins to drive testicular steroidogenesis and spermatogenesis. Traditional biomarkers like testosterone and luteinizing hormone fluctuate wildly throughout the day due to pulsatile secretory bursts, acute stress, and environmental exposures, obscuring underlying cellular reality. A recent narrative review examines insulin-like peptide 3, a small protein secreted directly by testicular Leydig cells that bypasses this erratic secretory rhythm. Because INSL3 release scales linearly with the physical number and differentiation status of adult Leydig cells rather than responding to minute-to-minute neural pulses, it serves as a stable molecular proxy for long-term glandular capacity across fetal development, puberty, and adult aging. Tracking this constitutive peptide grants researchers finer resolution to evaluate how environmental endocrine disruptors, childhood nutrition, and adult adiposity erode testicular reserve long before clinical hypogonadism manifests. Yet despite its promise for mapping age-related morbidity and Leydig cell senescence, the physiological boundaries governing this system remain broad. The reference range for healthy adult men spans a remarkably wide concentration gradient for reasons that are not yet understood, and the peptide reflects only the steroidogenic arm of the gonad rather than direct sperm production. Insulin-like peptide 3 is continuously secreted by testicular Leydig cells without the pulsatile fluctuations characteristic of testosterone. The peptide reflects absolute Leydig cell number and differentiation status, offering a steady proxy for long-term glandular capacity. Measuring INSL3 provides granularity on how environmental disruptors, childhood development, and lifestyle factors impact adult testicular health. Reported from INSL3: an informative testis biomarker for assessing the HPG axis in men. (PubMed)."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
-        "article_url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42899007/",
-        "trend": {
-          "rank": 4,
-          "reader_visits": 12
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#D98A2B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging\n\nUnlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states.",
-        "link_url": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/"
-      },
-      "tiktok": {
-        "hook": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
-        "script": "From Agewell Brief: Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging",
-        "description": "From Agewell Brief: Insulin-Like Peptide 3 Offers a Steady Window Into Male Testicular Aging. Unlike pulsatile testosterone, INSL3 provides a constitutive readout of Leydig cell mass, tracking life-course endocrine health across shifting physiological states. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-10-19-insulin-like-peptide-3-offers-a-steady-window-into-male-testicular-agi-d967f361/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
       "article": "2026-12-13-apoe4-traps-copper-inside-neutrophils-and-cripples-immune-defense-2c2bab80",
       "url": "https://agewellbrief.com/brief/2026-12-13-apoe4-traps-copper-inside-neutrophils-and-cripples-immune-defense-2c2bab80/",
       "category": "brain health",
       "trend": {
-        "rank": 5,
-        "reader_visits": 9
+        "rank": 2,
+        "reader_visits": 6
       },
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1?rss=1",
       "content_record": {
@@ -275,8 +92,8 @@
         "script": "From Agewell Brief: APOE4 Traps Copper Inside Neutrophils and Cripples Immune Defense. A high-risk genetic variant shackles innate immunity by hyperaccumulating intracellular copper and blocking antioxidant recycling, exposing a treatable cellular bottleneck in human healthspan. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1?rss=1",
         "trend": {
-          "rank": 5,
-          "reader_visits": 9
+          "rank": 2,
+          "reader_visits": 6
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -307,6 +124,189 @@
       "youtube": {
         "title": "APOE4 Traps Copper Inside Neutrophils and Cripples Immune Defense",
         "description": "From Agewell Brief: APOE4 Traps Copper Inside Neutrophils and Cripples Immune Defense. A high-risk genetic variant shackles innate immunity by hyperaccumulating intracellular copper and blocking antioxidant recycling, exposing a treatable cellular bottleneck in human healthspan. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-13-apoe4-traps-copper-inside-neutrophils-and-cripples-immune-defense-2c2bab80/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
+      "url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+      "category": "brain health",
+      "trend": {
+        "rank": 3,
+        "reader_visits": 6
+      },
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+      "content_record": {
+        "article_id": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
+        "article_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "category": "brain health",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+        "editorial_body": "Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. The dentate gyrus acts as the brain's computational filter, performing pattern separation to convert overlapping sensory inputs into distinct memory representations. Hilar mossy cells, a specialized population of excitatory neurons, stretch across the septotemporal axis of the hippocampus, yet their specific control over dentate granule cells during spatial navigation has remained unclear. Using in vivo two-photon calcium imaging and targeted optogenetic manipulations in mice performing a spatial olfactory task, neuroscientists observed that dorsal and ventral mossy cells operate through distinct computational circuits. Both populations responded to spatial sensory cues, but dorsal mossy cells displayed a unique, long-latency firing response. When researchers optogenetically suppressed these circuits, they uncovered a structural divergence: inactivating local dorsal mossy cells disinhibited nearby granule cells, increasing overall firing. In contrast, inactivating ventral mossy cells reduced granule cell responses by severing long-range excitatory drive. This tuning depends on specific local interneuron networks, as ventral mossy cell activation consistently suppressed parvalbumin-expressing interneurons while actively recruiting somatostatin-expressing interneurons to shape the temporal window of granule cell firing. These findings demonstrate a dual-control architecture within the hippocampal circuit, where local mossy cells sharpen the precise timing of granule cell activity while distant counterparts integrate broad contextual features across the septotemporal axis. However, because these observations rely on optogenetic manipulations and real-time calcium imaging within controlled rodent spatial tasks, they map fundamental circuit mechanics rather than clinical cognitive outcomes. The study does not evaluate human memory performance, nor does it measure long-term behavioral changes or neurodegenerative disease progression over time. Further work must determine how these spatial tuning mechanisms adapt during age-related cognitive shift or structural network degeneration. Local dorsal mossy cells sharpen granule cell timing by disinhibiting local circuits during spatial tasks. Ventral mossy cells provide long-range excitation, recruiting somatostatin interneurons to integrate broad contextual features. Optogenetic inactivation reveals opposite functional roles for mossy cells along the hippocampal septotemporal axis. Reported from Dorsal and ventral mossy cells differentially regulate granule cell temporal precision and contextual integration in the hippocampal dentate gyrus (bioRxiv neuroscience, genetics, physiology)."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "article_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+        "trend": {
+          "rank": 3,
+          "reader_visits": 6
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#C98B3B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways\n\nResearchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/"
+      },
+      "tiktok": {
+        "hook": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "description": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423",
+      "url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
+      "category": "brain health",
+      "trend": {
+        "rank": 4,
+        "reader_visits": 6
+      },
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
+      "content_record": {
+        "article_id": "2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423",
+        "article_url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
+        "title": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
+        "category": "brain health",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
+        "editorial_body": "Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Microbes and bacterial fragments cross these compromised mucosal walls, triggering systemic immune cascades that eventually breach the blood-brain barrier. In the brain, this chronic inflammation disrupts synaptophysin and postsynaptic density protein 95, twin structural proteins that anchor active synapses and sustain clear memory formation. Neuroscientists increasingly view this gut-brain axis through the lens of cellular bioenergetics. Early twentieth-century physiologists like John Newport Langley demonstrated that discrete chemical receptors translate peripheral signals into tissue-specific physiological actions. Modern gut-brain research builds on this foundation, showing how short-chain fatty acids produced by intestinal microbes act as key metabolic signals. When the gut microbiome shifts into dysbiosis, this protective chemical messaging falters, leaving vulnerable brain structures like the hippocampus exposed to persistent oxidative stress and inflammatory damage. Researchers tested whether supplementing diets with goat milk fat globule membrane could halt this neurodegenerative decline in a mouse model of accelerated aging induced by D-galactose. Animals receiving the membrane complex demonstrated significant improvements in spatial memory and behavioral tasks compared to untreated control mice. This cognitive recovery matched physical structural repair within the brain, where the supplement restored normal expression of synaptophysin and postsynaptic density protein 95 in the hippocampus. The oral intervention also rebuilt the intestinal wall from the inside out. Supplementation boosted colonic levels of three vital tight junction proteins: zonula occludens-1, Occludin, and Claudin-1. At a dose of 200 milligrams per kilogram of body weight, the membrane complex outperformed standard goat buttermilk at the same dose, remodeling the gut microbiome composition and raising concentration levels of beneficial short-chain fatty acids in fecal samples. The biochemical mechanism relies on a dual-target receptor pathway spanning the colon and the brain. The rise in microbial short-chain fatty acids activated G protein-coupled receptors GPR41 and GPR43 in both colonic tissue and the hippocampus. Receptor binding sparked a protective cascade that upregulated serum superoxide dismutase and glutathione peroxidase activities while reducing malondialdehyde, a damaging byproduct of lipid peroxidation. Inside hippocampal tissue, the supplement decreased levels of 8-hydroxy-2'-deoxyguanosine, a key marker of oxidative DNA damage. Dampening cellular oxidation suppressed neuroinflammation by reducing ionized calcium-binding adaptor molecule 1 expression in microglia and blocking the toll-like receptor 4/nuclear factor kappa-B inflammatory axis. Concurrently, the treatment reactivated the brain-derived neurotrophic factor/tropomyosin receptor kinase B/cAMP response element-binding protein signaling pathway, providing the molecular trophic support required to build and maintain neural connections. While these results detail a compelling multi-organ pathway, the current evidentiary boundary remains strictly confined to rodent models. Chemically accelerating senescence with D-galactose models specific oxidative stressors, but it does not fully replicate the decades-long, multifaceted physiological trajectory of natural human brain aging. Future clinical studies must determine whether human digestive enzymes preserve the active lipid-protein complex of goat milk fat globule membrane during digestion. Researchers also need to verify whether oral delivery achieves equivalent tissue concentrations, tight junction fortification, and GPR41/43 activation in human clinical trials before framing this dairy byproduct as a therapeutic dietary intervention. Goat milk fat globule membrane restored synaptic proteins and improved memory in aging mice. Supplements strengthened intestinal tight junctions and increased short-chain fatty acid concentrations in fecal samples. Targeted GPR41/43 signaling suppressed hippocampal neuroinflammation and lowered oxidative DNA damage markers. Reported from Goat milk fat globule membrane attenuates D-galactose-induced cognitive decline in mice in association with gut microbiota remodeling, increased fecal SCFAs, and GPR41/43-related signaling. (PubMed Inner Garden (SCFA Signaling & Gut-Brain Barrier))."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
+        "article_url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
+        "trend": {
+          "rank": 4,
+          "reader_visits": 6
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#C98B3B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains\n\nEnriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/"
+      },
+      "tiktok": {
+        "hook": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
+        "script": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains",
+        "description": "From Agewell Brief: Goat Milk Membrane Complex Rebuilt the Gut Barrier and Protected Aging Mouse Brains. Enriching mouse diets with goat milk fat globule membrane boosted short-chain fatty acid signaling, sealed colonic walls, and reduced oxidative stress in the hippocampus. As animals age, the double-layered epithelial barrier lining the digestive tract steadily degrades. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-17-goat-milk-membrane-complex-rebuilt-the-gut-barrier-and-protected-aging-c3e5a423/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed",
+      "url": "https://agewellbrief.com/brief/2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed/",
+      "category": "longevity",
+      "trend": {
+        "rank": 5,
+        "reader_visits": 4
+      },
+      "source_url": "https://www.sciencedaily.com/releases/2026/08/260814011029.htm",
+      "content_record": {
+        "article_id": "2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed",
+        "article_url": "https://agewellbrief.com/brief/2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed/",
+        "title": "Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion",
+        "category": "longevity",
+        "source_url": "https://www.sciencedaily.com/releases/2026/08/260814011029.htm",
+        "editorial_body": "A meta-analysis of 480,000 people shows that choosing stairs over lifts is a potent longevity lever. Here’s the mitochondrial and vascular mechanics behind the numbers. Cardiovascular disease remains the world’s leading killer, with cases nearly doubling between 1990 and 2019. Yet a simple, time-efficient intervention—taking the stairs—has now been linked to a 39% lower risk of dying from heart-related causes and a 24% reduction in all-cause mortality. This isn’t a marginal effect; it rivals many pharmacological interventions. The finding echoes a deep lineage in biophysics. In 1953, Jeremy Morris observed that London bus conductors who climbed stairs on double-deckers had far less coronary heart disease than sedentary drivers. Decades later, Kenneth Cooper’s work on aerobics quantified stair climbing as vigorous exercise that boosts VO2 max. Now, modern epidemiology confirms what these pioneers suspected: vertical exertion is a potent cardiovascular stimulus. For sovereign adults who value agency over convenience, this is a practical, scalable intervention. You don’t need a gym membership or a block of free time—just a staircase and the will to bypass the lift. The systematic review and meta-analysis, published in the American Journal of Cardiovascular Drugs, pooled data from nine high-quality studies involving over 480,000 participants aged 35 to 84, followed for a median of 14 years. Frequent stair climbers showed a 39% reduction in cardiovascular death and a 24% reduction in all-cause mortality compared to rare climbers. The analysis also found lower risks of heart attack, stroke, and heart failure among regular stair users. Notably, the benefit appeared dose-dependent—more stairs climbed, greater protection—but even small amounts had measurable impact. The researchers noted that climbing about six flights daily might offer the greatest benefit, though the optimal ‘dose’ remains to be refined. This is a meta-analysis, so the evidence is observational. It cannot prove causation, but the consistency across studies and the biological plausibility strengthen the case. The researchers adjusted for confounders, but residual bias is possible. Mechanistically, stair climbing imposes a high metabolic load—roughly 8-10 METs—that acutely increases heart rate and stroke volume. This stimulates shear-stress-mediated nitric oxide release from the endothelium, improving arterial compliance and reducing blood pressure. Over time, it enhances cardiac mitochondrial biogenesis, boosting VO2 max and metabolic flexibility. This aligns with Otto Warburg’s principle that cellular health depends on efficient mitochondrial respiration. Stair climbing, as a form of high-intensity interval training, activates AMPK and PGC-1α pathways, promoting mitochondrial function and reducing chronic inflammation. It’s a hormetic stressor that builds resilience, much like the intermittent vertical exertion our ancestors performed daily. The 39% reduction in cardiovascular death is striking but should be viewed as an association, not a guarantee. The study’s confidence is high, but individual outcomes vary. The key is that stair climbing is a practical way to reintroduce ancestral movement patterns into a sedentary modern life. Start where you are: if you have a choice between stairs and a lift, choose the stairs. Even a few flights a day can make a difference. The researchers suggest that climbing about six flights daily may be optimal, but any amount is better than none. Incorporate stair climbing into your routine—at work, at home, or when out. It’s a form of exercise that requires no equipment and fits into busy schedules. If you have mobility issues or joint problems, consult a healthcare professional before starting. Track your progress with a wearable device if possible, as future research will refine the ideal dose. For now, treat stair climbing as a daily habit, not a chore. Your heart—and your mitochondria—will thank you. 39% lower cardiovascular death risk in frequent stair climbers. 24% lower all-cause mortality over 14-year follow-up. Even short bursts of stair climbing improve cardiorespiratory fitness. This analysis is based on Taking the stairs could protect your heart and help you live longer from ScienceDaily Top Health. Read the original report for full context."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion",
+        "article_url": "https://agewellbrief.com/brief/2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion. A meta-analysis of 480,000 people shows that choosing stairs over lifts is a potent longevity lever. Here’s the mitochondrial and vascular mechanics behind the numbers. Cardiovascular disease remains the world’s leading killer, with cases nearly doubling between 1990 and 2019. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.sciencedaily.com/releases/2026/08/260814011029.htm",
+        "trend": {
+          "rank": 5,
+          "reader_visits": 4
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#D98A2B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion\n\nA meta-analysis of 480,000 people shows that choosing stairs over lifts is a potent longevity lever. Here’s the mitochondrial and vascular mechanics behind the numbers. Cardiovascular disease remains the world’s leading killer, with cases nearly doubling between 1990 and 2019.",
+        "link_url": "https://agewellbrief.com/brief/2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed/"
+      },
+      "tiktok": {
+        "hook": "Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion",
+        "script": "From Agewell Brief: Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion. A meta-analysis of 480,000 people shows that choosing stairs over lifts is a potent longevity lever. Here’s the mitochondrial and vascular mechanics behind the numbers. Cardiovascular disease remains the world’s leading killer, with cases nearly doubling between 1990 and 2019. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion",
+        "description": "From Agewell Brief: Stair Climbing Cuts Cardiovascular Death Risk by 39%: The Biophysics of Vertical Exertion. A meta-analysis of 480,000 people shows that choosing stairs over lifts is a potent longevity lever. Here’s the mitochondrial and vascular mechanics behind the numbers. Cardiovascular disease remains the world’s leading killer, with cases nearly doubling between 1990 and 2019. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-08-16-stair-climbing-cuts-cardiovascular-death-risk-by-39-the-biophysics-of--7fcb80ed/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
