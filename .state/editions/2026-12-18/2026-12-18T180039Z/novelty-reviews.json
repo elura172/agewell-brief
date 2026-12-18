@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodological review",
+      "reason": "This is a systematic review focusing on self-report questionnaires for dream consciousness. It lacks a specific biological, biophysical, or cellular mechanism relevant to healthspan or clinical outcomes.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "808af00a1c35eb128c30ecaf": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "physiological mechanism",
+      "reason": "Provides a distinct, gut-centric tissue mechanism showing how oat beta-glucan remodels the jejunal epithelium and alters microbial short-chain fatty acids to counteract high-fat diet obesity.",
+      "angle": "How oat beta-glucan reshapes the small intestine's lining and gut microbiome to counter high-fat diet-induced metabolic damage.",
+      "mode": "agent"
+    },
+    "666ff3d97857fb715c2c5643": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "neuroimaging biomarker",
+      "reason": "Offers anatomical specificity along the AD risk continuum by examining native-space diffusion MRI signatures in distinct sub-regions (subgenual vs parahippocampal) of the cingulum tract.",
+      "angle": "Mapping the sub-subdivisions of the brain's cingulum white matter bundle to catch Alzheimer's structural changes before clinical symptoms worsen.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "observational lifestyle study",
+      "reason": "Pure observational correlation linking cooking meals at home with lower dementia risk without testing or demonstrating a biological or biophysical pathway.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "28a3d3157cc20d71c65a8449": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "applied crossover trial",
+      "reason": "Evaluates caffeinated gum in a young, physically active male cohort following an afternoon nap; lacks direct relevance to aging or long-term healthspan mechanisms.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "1eae07b7909f68929fad720f": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "molecular mechanism",
+      "reason": "Identifies a specific active constituent (Parishin E) from Gastrodia elata and establishes its mechanism of action via neuroglobin restoration and shifting APP processing toward the non-amyloidogenic ADAM10/sAPPalpha pathway.",
+      "angle": "How Parishin E activates ADAM10 and neuroglobin to clear amyloid-beta and protect hippocampal memory.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "empty metadata",
+      "reason": "The candidate entry contains only a volume/issue title stub with no summary or detailed abstract outlining novel biological findings.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "agricultural toxicology",
+      "reason": "Focuses on microplastics and cadmium toxicity in cucumber seedlings. Lacks direct human healthspan, gerontological, or aging relevance.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty title/summary",
+      "reason": "The candidate record contains no summary text or specific data.",
+      "angle": "N/A",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "808af00a1c35eb128c30ecaf",
+    "666ff3d97857fb715c2c5643",
+    "1eae07b7909f68929fad720f"
+  ],
+  "held_back": [
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "28a3d3157cc20d71c65a8449",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b"
+  ],
+  "mode": "agent"
+}
