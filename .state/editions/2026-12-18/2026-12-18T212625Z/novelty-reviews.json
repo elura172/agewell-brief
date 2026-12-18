@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "methodological_review",
+      "reason": "Evaluates self-report psychological measurement scales for dream state consciousness. Lacks a concrete biological, physiological, or cellular mechanism relevant to healthspan or aging.",
+      "angle": "Review of self-report measurement scales for dream phenomenology across altered states of consciousness.",
+      "mode": "agent"
+    },
+    "30a9541a13414ceff1616d6d": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "observational_cognitive",
+      "reason": "Examines auditory working memory impairment under distraction vs. interruption across age groups. Pure behavioral psychophysics without investigating underlying neurobiological or physiological mechanisms.",
+      "angle": "How environmental sound interruption degrades auditory working memory across the adult lifespan.",
+      "mode": "agent"
+    },
+    "f7ddc466be205e5dc7179a1e": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "animal_model_physiology",
+      "reason": "Characterizes sleep architecture and EEG power spectrum alterations in an Xpg knock-out premature aging mouse model, demonstrating distinct neurophysiological power spectrum deficits not seen in normal aging.",
+      "angle": "Xpg deletion reveals how accelerated DNA repair breakdown selectively suppresses electroencephalographic power during sleep.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Generic observational correlation linking home cooking to reduced dementia risk without testing or validating a physical biological or physiological pathway.",
+      "angle": "Observational study associating weekly home cooking with lower dementia incidence.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "clinical_case_report",
+      "reason": "A single clinical case report on severe hypernatremia in an Alzheimer's patient. Standard clinical outcome without novel physiological insights or generalizable interventions.",
+      "angle": "Case study on diagnostic delays and neurological complications of hypernatremia in dementia.",
+      "mode": "agent"
+    },
+    "28a3d3157cc20d71c65a8449": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "human_crossover_trial",
+      "reason": "Tests caffeinated gum after a 90-minute nap in young, active men. Standard sleep inertia intervention in a young cohort with limited application to aging or neurobiology.",
+      "angle": "Impact of fast-acting caffeinated gum on psychomotor performance and sleepiness after long afternoon naps.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "empty_summary",
+      "reason": "The candidate submission contains no summary text or specific detailed findings to evaluate.",
+      "angle": "N/A - missing study details.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural_plant_biology",
+      "reason": "Focuses on microplastics and cadmium toxicity in cucumber seedlings. Irrelevant to human healthspan, longevity, or age-related physiology.",
+      "angle": "Synergistic uptake of microplastics and heavy metals in crop plant tissue.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "empty_summary",
+      "reason": "The candidate submission contains no summary text or specific detailed findings to evaluate.",
+      "angle": "N/A - missing study details.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "f7ddc466be205e5dc7179a1e"
+  ],
+  "held_back": [
+    "29f65d80fbe8cf7a3beef5b4",
+    "30a9541a13414ceff1616d6d",
+    "1a1a7c9b27d0733b679eb6e2",
+    "b547f23a10cfee24fb9cc8ef",
+    "28a3d3157cc20d71c65a8449",
+    "d2e1fe75e99a841d8083720a",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b"
+  ],
+  "mode": "agent"
+}
