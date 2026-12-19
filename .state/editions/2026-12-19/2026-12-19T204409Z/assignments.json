@@ -1,0 +1,16 @@
+{
+  "edition_angle": "Focusing on physiological and cognitive resilience mechanism across the lifespan while withholding low-mechanistic clinical trials.",
+  "assignments": [
+    {
+      "article_id": "30a9541a13414ceff1616d6d",
+      "role": "lead",
+      "angle": "Luminous Mind: Investigating how auditory working memory filters external acoustic distraction and interruption across the adult lifespan.",
+      "confidence": 0.82,
+      "reason": "This study explores a concrete cognitive and physiological task (amplitude-modulation rate matching under acoustic interference) across the adult lifespan, fitting the Luminous Mind spiral. Candidate f25a801f6c502e073e470342 lacks a robust biological mechanism behind its null/mixed questionnaire outcomes."
+    }
+  ],
+  "held_back": [
+    "f25a801f6c502e073e470342"
+  ],
+  "mode": "agent"
+}

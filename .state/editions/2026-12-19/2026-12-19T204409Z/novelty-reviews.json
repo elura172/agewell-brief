@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "30a9541a13414ceff1616d6d": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "physiological mechanism",
+      "reason": "It investigates a specific auditory working memory mechanism (amplitude-modulation rate matching under passive distractor vs. active interrupter conditions) across the lifespan, isolating acoustic interference from cognitive task-switching demands.",
+      "angle": "Why task interruptions harm aging auditory working memory far more than background noise",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Pure observational association linking home cooking to reduced dementia risk without exploring or demonstrating a concrete biological or cellular mechanism.",
+      "angle": "How cognitive engagement in everyday cooking tasks may support brain reserve",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant science",
+      "reason": "Focuses on agricultural plant biology (cucumber seedlings exposure to microplastics and cadmium), which lacks relevance to human aging or healthspan.",
+      "angle": "Imaging microplastic and heavy metal co-accumulation in crop plant vascular tissue",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "empty abstract",
+      "reason": "Empty summary containing no actionable data or biological mechanism details.",
+      "angle": "Sleep duration, insomnia, and intrinsic capacity decline in older adults",
+      "mode": "agent"
+    },
+    "f25a801f6c502e073e470342": {
+      "score": 58,
+      "decision": "commission",
+      "novelty_type": "unusual result",
+      "reason": "A free-living wearable polysomnography trial showing dietary chlorogenic acids selectively decrease N2 sleep while increasing slow-wave sleep percentage, providing objective sleep architecture data outside a lab.",
+      "angle": "Coffee polyphenols alter sleep architecture by extending deep slow-wave sleep in home-monitored adults",
+      "mode": "agent"
+    },
+    "3bff94dc3d001c3a105e6219": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "clinical review",
+      "reason": "A broad systematic review evaluating diagnostic screening tools for sarcopenia and malnutrition in hospitalized patients without testing physical pathways.",
+      "angle": "Diagnostic gaps in screening for overlapping malnutrition and sarcopenia in acute care",
+      "mode": "agent"
+    },
+    "29606073dc5f54be127171c9": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Generic epidemiological association between mandatory schooling years and reduced dementia risk, lacking a clear physiological mechanism.",
+      "angle": "Educational attainment as a genetic risk modifier in late-life dementia",
+      "mode": "agent"
+    },
+    "1f6ef0a7aa0dbc8135a839b7": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty abstract",
+      "reason": "No summary text provided beyond the issue title metadata.",
+      "angle": "Oral microbiota dysbiosis as a upstream driver of systemic inflammaging",
+      "mode": "agent"
+    },
+    "28fb157805b2d694c7791fd1": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "in vitro oncology",
+      "reason": "Standard in vitro cell culture and in ovo study of a plant polyphenol (chrysin) on cancer cell lines, lacking direct healthspan/aging physiological translation.",
+      "angle": "Chrysin modulates redox enzymes to arrest cell migration in lung and gastric cancer models",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "30a9541a13414ceff1616d6d",
+    "f25a801f6c502e073e470342"
+  ],
+  "held_back": [
+    "1a1a7c9b27d0733b679eb6e2",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b",
+    "3bff94dc3d001c3a105e6219",
+    "29606073dc5f54be127171c9",
+    "1f6ef0a7aa0dbc8135a839b7",
+    "28fb157805b2d694c7791fd1"
+  ],
+  "mode": "agent"
+}

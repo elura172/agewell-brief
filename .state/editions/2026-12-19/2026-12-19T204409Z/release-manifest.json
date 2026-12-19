@@ -1,0 +1,25 @@
+{
+  "edition_id": "2026-12-19",
+  "run_id": "2026-12-19T204409Z",
+  "generated_at": "2026-12-19T20:44:09.953691+00:00",
+  "attempted_stories": 1,
+  "generated_stories": 1,
+  "held_off_mission_stories": 0,
+  "failed_stories": 0,
+  "publishable": true,
+  "checks": [
+    {
+      "article_id": "30a9541a13414ceff1616d6d",
+      "publishable": true,
+      "reasons": [],
+      "source_status": "linked",
+      "editorial_status": "automated-checks",
+      "metadata_review_status": "missing",
+      "visual_review_status": "pending",
+      "desk_review": {
+        "status": "ready_for_human_review",
+        "reasons": []
+      }
+    }
+  ]
+}
