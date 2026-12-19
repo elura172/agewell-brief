@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "d1808309226e8d3d89aa3234": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "review",
+      "reason": "Broad literature review on the gut-bone axis and nutritional interventions without reporting a novel empirical mechanism or specific breakthrough finding.",
+      "angle": "How specific postbiotics modulate osteoclast activity through SCFA receptor signaling.",
+      "mode": "agent"
+    },
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodology",
+      "reason": "Systematic review of self-report dream consciousness instruments; lacks a physical biological or physiological mechanism.",
+      "angle": "Mapping phenomenological dream structures to neural correlates of sleep architecture.",
+      "mode": "agent"
+    },
+    "a36c08c0a46cc1c7f587d202": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "review",
+      "reason": "General review regarding probiotics and healthy aging, reiterating known concepts of gut microbiota dysbiosis and barrier function.",
+      "angle": "Targeting microbial metabolic crosstalk to reverse telomere erosion and systemic inflammation.",
+      "mode": "agent"
+    },
+    "30a9541a13414ceff1616d6d": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "behavioral study",
+      "reason": "Behavioral psychophysics study on auditory working memory under distraction across adult ages; lacks deep cellular or molecular mechanistic novelty.",
+      "angle": "Neural interference patterns in auditory working memory decline.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Observational correlation linking home cooking habits to lower dementia risk without testing a distinct physiological or cellular pathway.",
+      "angle": "The neuroprotective mechanics of bimanual coordination and complex planning during cooking.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "case report",
+      "reason": "Single clinical case report of hypernatremia in an Alzheimer's patient, representing standard medical presentation rather than a novel biophysical discovery.",
+      "angle": "Cellular dehydration cascades exacerbating central nervous system failure in neurodegeneration.",
+      "mode": "agent"
+    },
+    "28a3d3157cc20d71c65a8449": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "pharmacological intervention",
+      "reason": "Crossover trial testing caffeinated gum against post-nap sleep inertia in active young males; lacks an aging or longevity focus.",
+      "angle": "Adenosine receptor antagonism kinetics for immediate recovery from sleep inertia.",
+      "mode": "agent"
+    },
+    "d2e1fe75e99a841d8083720a": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "cohort study",
+      "reason": "Prospective cohort study associating metabolic vulnerability index and genetic predisposition with brain structure and dementia risk, but remains primarily observational.",
+      "angle": "Polygenic risk profiles and metabolic vulnerability indexes as predictors of structural brain atrophy.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "epidemiology",
+      "reason": "Population-based analysis of sleep duration, insomnia, and intrinsic capacity in older adults without establishing a direct cellular mechanism.",
+      "angle": "Insomnia-driven neuroendocrine dysregulation as a predictor of functional decline.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "d1808309226e8d3d89aa3234",
+    "29f65d80fbe8cf7a3beef5b4",
+    "a36c08c0a46cc1c7f587d202",
+    "30a9541a13414ceff1616d6d",
+    "1a1a7c9b27d0733b679eb6e2",
+    "b547f23a10cfee24fb9cc8ef",
+    "28a3d3157cc20d71c65a8449",
+    "d2e1fe75e99a841d8083720a",
+    "01303360b406aea8fab0d93b"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
