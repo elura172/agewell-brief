@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Lifespan Brain Atlas Reveals Epigenetic Modifications Drive Alzheimer’s Pathology. A comprehensive prefrontal cortex atlas shows that age-driven DNA methylation shifts account for over a quarter of Alzheimer’s neuropathological progression in humans. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.nature.com/articles/s43587-026-01284-y",
-  "trend": null,
+  "trend": {
+    "rank": 2,
+    "reader_visits": 10
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",

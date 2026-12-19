@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Targeting senescence: the new precision arsenal against aging. A systematic review maps senolytics, senomorphics, and metabolic mimetics—plus AI-driven discovery—to redefine healthspan. Senolytics like dasatinib + quercetin clear senescent cells. Senomorphics such as rapamycin suppress the SASP phenotype. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42225652/",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 11
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#D98A2B",
   "stroke_color": "#181A1B",
