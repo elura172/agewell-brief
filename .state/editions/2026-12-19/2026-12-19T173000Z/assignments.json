@@ -1,0 +1,17 @@
+{
+  "edition_angle": "Focusing on natural botanical compounds that alter specific amyloidogenic precursor processing and mitochondrial/oxidative protection pathways in Alzheimer's disease models.",
+  "assignments": [
+    {
+      "article_id": "1eae07b7909f68929fad720f",
+      "role": "lead",
+      "angle": "Investigating how Parishin E, an active constituent from Gastrodia elata, attenuates amyloid-beta pathology via neuroglobin upregulation and ADAM10-associated non-amyloidogenic APP processing.",
+      "confidence": 0.88,
+      "reason": "This study provides a clear molecular and cellular mechanism—specifically identifying Parishin E's role in shifting APP processing through ADAM10 and neuroglobin (NGB) modulation—which satisfies our requirement for concrete biophysical and physiological pathways over purely observational correlation studies."
+    }
+  ],
+  "held_back": [
+    "30a9541a13414ceff1616d6d",
+    "f25a801f6c502e073e470342"
+  ],
+  "mode": "agent"
+}
