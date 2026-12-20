@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodological_review",
+      "reason": "This is a systematic review evaluating self-report questionnaires for assessing dream consciousness. It focuses on psychometric validation and measurement tools rather than identifying a concrete biological or physiological mechanism of dream state regulation.",
+      "angle": "Psychometric trade-offs: Why standardized dream self-reports lack polysomnographic validation in modern consciousness research.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Pure observational association linking home cooking to reduced dementia risk. Lacks molecular or cellular mechanistic data, offering only generalized hypotheses about cognitive stimulation.",
+      "angle": "Evaluating cognitive reserve: Does the complex sensory-motor challenge of home cooking directly buffer against neurodegeneration?",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "clinical_case_report",
+      "reason": "Single-patient case study describing extreme hypernatremia in Alzheimer's disease. While clinically severe, it demonstrates a known physiological failure rather than an novel mechanism or breakthrough therapeutic strategy.",
+      "angle": "Managing hyperosmolar emergencies: How Alzheimer's-driven thirst dysregulation masks life-threatening electrolyte crises.",
+      "mode": "agent"
+    },
+    "f25a801f6c502e073e470342": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "human_trial_mechanistic",
+      "reason": "Translates controlled lab findings into real-world free-living human subjects using objective wearable polysomnography. Provides specific objective sleep architecture changes (reduction in N2 sleep duration and increase in slow-wave sleep percentage) following oral polyphenol intervention.",
+      "angle": "Dietary polyphenols and sleep architecture: How chlorogenic acids alter non-REM stage duration and enhance slow-wave sleep outside the laboratory.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Abstract missing from source text, but title describes routine observational correlation between sleep/insomnia and intrinsic capacity without biological mechanism.",
+      "angle": "Assessing sleep duration extremes as clinical markers of declining functional reserve in older populations.",
+      "mode": "agent"
+    },
+    "3bff94dc3d001c3a105e6219": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "systematic_review",
+      "reason": "Synthesizes prevalence rates and screening tool accuracy for sarcopenia and malnutrition in geriatric hospital wards. Does not investigate or test new pathophysiological mechanisms.",
+      "angle": "Diagnostic disconnect: Why current clinical criteria for sarcopenia and malnutrition yield widely divergent prevalence estimates in acute hospital settings.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_environmental_toxicology",
+      "reason": "Agricultural microplastic toxicological study conducted on cucumber seedlings. Lacks direct relevance to human healthy aging or clinical healthspan.",
+      "angle": "LA-ICP-MS imaging reveals microplastic-cadmium translocation mechanics in plant vascular systems.",
+      "mode": "agent"
+    },
+    "28fb157805b2d694c7791fd1": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "redox_biophysics",
+      "reason": "Identifies the specific isolated flavonoid chrysin from Chihuahua propolis and details its molecular biological pathways, including redox enzyme modulation (SOD, catalase, GPx) and apoptotic induction in specific cancer cell lines.",
+      "angle": "Dissecting Chihuahua propolis: How isolated chrysin reprograms intracellular redox signaling and halts gastric cancer dissemination.",
+      "mode": "agent"
+    },
+    "e3965b7d982937d70c900ee5": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Generic press summary linking circadian disturbances to frailty without detailed experimental parameters or physical mechanism in the provided text.",
+      "angle": "Circadian rhythm fragmentation as an early biomarker for physiological frailty progression.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "f25a801f6c502e073e470342",
+    "28fb157805b2d694c7791fd1"
+  ],
+  "held_back": [
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "b547f23a10cfee24fb9cc8ef",
+    "01303360b406aea8fab0d93b",
+    "3bff94dc3d001c3a105e6219",
+    "9404da098bb029ddba1c98c8",
+    "e3965b7d982937d70c900ee5"
+  ],
+  "mode": "agent"
+}
