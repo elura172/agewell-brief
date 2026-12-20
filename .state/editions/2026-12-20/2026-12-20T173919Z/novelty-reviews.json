@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodological audit",
+      "reason": "This is a meta-methodological review of self-report questionnaires evaluating dream consciousness phenomenology, lacking any concrete underlying biophysical or cellular mechanism.",
+      "angle": "Why standard dream questionnaires lack methodological rigor and fail cross-state validation in non-student cohorts.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Pure observational epidemiology linking lifestyle habits (cooking at home) to lower dementia risk without identifying or testing a biological or cellular mechanism.",
+      "angle": "Observational study hints home cooking correlates with lower dementia risk, but lacks causal biological proof.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "clinical case report",
+      "reason": "Single-patient case study detailing severe hypernatremia exacerbating Alzheimer's symptoms. While clinically relevant, it lacks systemic novelty or novel molecular insights.",
+      "angle": "How severe electrolyte imbalances can acutely mask and exacerbate neurodegenerative decline in Alzheimer's patients.",
+      "mode": "agent"
+    },
+    "76e1ef0d7fd8eba49bcac393": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "biophysical mechanism",
+      "reason": "Large-scale biobank study (N=36,861) that identifies two opposing dynamic brain connectivity gradients in aging, isolating specific genetic (rs62158168 near PAX8) and proteomic (PROK1) drivers of sensorimotor vs frontoparietal flexibility.",
+      "angle": "Preserved frontoparietal dynamic flexibility vs hyper-variable sensorimotor connectivity: How PROK1 and PAX8 shape functional brain aging.",
+      "mode": "agent"
+    },
+    "3bff94dc3d001c3a105e6219": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "systematic review",
+      "reason": "Synthesizes diagnostic criteria variance and prevalence of sarcopenia and malnutrition in hospitalized seniors. Contains no basic biological mechanism or actionable therapeutic discovery.",
+      "angle": "Diagnostic inconsistencies leave up to 30% of hospitalized seniors with undiagnosed overlapping sarcopenia and malnutrition.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology / toxicology",
+      "reason": "Focuses on microplastics and heavy metal co-exposure in agricultural crops (cucumber seedlings). Belongs to environmental chemistry/plant biology with zero healthspan or aging relevance.",
+      "angle": "How microplastics alter heavy metal uptake dynamics in crop root-to-shoot translocation.",
+      "mode": "agent"
+    },
+    "85ba97903483d8eed9a0a0cd": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "neural circuitry mapping",
+      "reason": "Demonstrates via fMRI multivoxel pattern classification that spatial attention and verbal working memory serial-order retrieval share parieto-frontal macro-circuitry while maintaining distinct local neural voxel activation patterns.",
+      "angle": "Internal vs external spatial maps: How frontoparietal brain networks reuse macro-architecture to navigate working memory.",
+      "mode": "agent"
+    },
+    "28fb157805b2d694c7791fd1": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "in vitro pharmacology",
+      "reason": "Standard screening of a natural propolis extract flavonoid (chrysin) across cancer cell lines and an egg model. Lacks physiological human relevance or novelty beyond routine redox activity testing.",
+      "angle": "Chrysin isolated from propolis alters intracellular ROS levels to suppress cell proliferation in lung and gastric lines.",
+      "mode": "agent"
+    },
+    "29606073dc5f54be127171c9": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "demographic correlation",
+      "reason": "Broad observational policy-level correlation between years of early-life schooling and late-life dementia risk without biological mechanism testing.",
+      "angle": "Does mandatory schooling build cognitive reserve, or is it a proxy for lifelong socioeconomic buffer?",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "76e1ef0d7fd8eba49bcac393",
+    "85ba97903483d8eed9a0a0cd"
+  ],
+  "held_back": [
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "b547f23a10cfee24fb9cc8ef",
+    "3bff94dc3d001c3a105e6219",
+    "9404da098bb029ddba1c98c8",
+    "28fb157805b2d694c7791fd1",
+    "29606073dc5f54be127171c9"
+  ],
+  "mode": "agent"
+}
