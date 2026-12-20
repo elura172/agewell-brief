@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodological_review",
+      "reason": "Systematic review evaluating self-report questionnaires for dream consciousness. It lacks a concrete biological or cellular mechanism and focuses primarily on psychometric survey properties.",
+      "angle": "Why standard self-report surveys fail to reliably capture the neurobiology of dream states.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Observational correlation linking weekly home cooking to lower dementia risk without testing or demonstrating an explicit cellular, physiological, or biophysical pathway.",
+      "angle": "Can complex daily cognitive tasks delay clinical dementia symptoms?",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "clinical_case_report",
+      "reason": "Single clinical case report describing severe hypernatremia in an Alzheimer's patient. While illustrative of acute osmotic stress, it lacks broad mechanistic novelty or a new biological discovery.",
+      "angle": "How extreme electrolyte imbalances compound central nervous system damage in cognitive decline.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "empty_summary",
+      "reason": "Empty abstract summary provided with no underlying biological details or functional mechanism.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "3bff94dc3d001c3a105e6219": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "clinical_review",
+      "reason": "Systematic review focusing on hospital screening tools and prevalence ranges for malnutrition and sarcopenia. Lacks explicit cellular or biophysical mechanisms.",
+      "angle": "The diagnostic gap in detecting concurrent malnutrition and sarcopenia in acute care.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural_plant_science",
+      "reason": "Plant science study evaluating microplastics and cadmium toxicity in cucumber seedlings. Irrelevant to human aging, clinical healthspan, or biogerontology.",
+      "angle": "Visualizing microplastic translocation and heavy metal co-exposure in agricultural crops.",
+      "mode": "agent"
+    },
+    "85ba97903483d8eed9a0a0cd": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "circuit_neuroscience",
+      "reason": "Uses fMRI multi-voxel pattern classification to demonstrate that while external spatial attention and verbal working memory retrieval share frontoparietal neural networks, they rely on distinct neural representations.",
+      "angle": "Shared wiring, distinct codes: how the brain's frontoparietal network separates physical space from internal memory maps.",
+      "mode": "agent"
+    },
+    "59688806974502bbf0fa2fac": {
+      "score": 65,
+      "decision": "commission",
+      "novelty_type": "neurophysiological_mechanism",
+      "reason": "Identifies distinct neural subspace dimensions in the parietal reach region and dorsal premotor cortex that proactively encode potential future motor targets during uncertain action sequences.",
+      "angle": "How frontoparietal motor circuits hold multiple potential futures in parallel neural dimensions.",
+      "mode": "agent"
+    },
+    "28fb157805b2d694c7791fd1": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "in_vitro_natural_compound",
+      "reason": "Standard screening of a natural plant flavonoid (chrysin) on cancer cell lines and chorioallantoic membrane models showing generic ROS modulation and apoptosis.",
+      "angle": "Evaluating the redox-modulating effects of propolis-derived chrysin in tumor cell models.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "85ba97903483d8eed9a0a0cd",
+    "59688806974502bbf0fa2fac"
+  ],
+  "held_back": [
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "b547f23a10cfee24fb9cc8ef",
+    "01303360b406aea8fab0d93b",
+    "3bff94dc3d001c3a105e6219",
+    "9404da098bb029ddba1c98c8",
+    "28fb157805b2d694c7791fd1"
+  ],
+  "mode": "agent"
+}
