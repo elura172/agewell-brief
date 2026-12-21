@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Schisandra Berry Carbohydrate Protects Mitochondria and Reshapes Gut Microbiota in Aging Mice. A purified heteropolysaccharide from Schisandra chinensis lowered cellular senescence markers, restored mitochondrial voltage, and shifted gut microbial populations in D-galactose-treated mice. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://pubmed.ncbi.nlm.nih.gov/43014582/",
-  "trend": null,
+  "trend": {
+    "rank": 5,
+    "reader_visits": 3
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#D98A2B",
   "stroke_color": "#181A1B",
