@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "d08b2e6b7f50e8a643554cf8",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "f6e42c8ae3c5b457",
+        "source": "Dr. Douglas C. Wallace (2005) — A Mitochondrial Bioenergetic Etiology of Complex Aging Diseases",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 26
+      },
+      {
+        "source_id": "669f3413522efc26",
+        "source": "Dr. Roeland van Wijk (2014) — Light in Shaping Life: Biophotonics in Human Bio-Assessment",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 24
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]
