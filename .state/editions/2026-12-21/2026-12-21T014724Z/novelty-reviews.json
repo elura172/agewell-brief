@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "29f65d80fbe8cf7a3beef5b4": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "methodological review",
+      "reason": "This is a meta-methodological review evaluating self-report dream questionnaires. It lacks a concrete biological mechanism or actionable physiological discovery for healthspan.",
+      "angle": "Why self-report surveys fail to accurately quantify dream consciousness across sleep stages.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Observational epidemiological association between home cooking and lower dementia risk. Lacks a concrete cellular, biophysical, or neurobiological mechanism.",
+      "angle": "How cognitive engagement during meal preparation correlates with cognitive resilience in older adults.",
+      "mode": "agent"
+    },
+    "b547f23a10cfee24fb9cc8ef": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "clinical case report",
+      "reason": "A single clinical case report on hypernatremia in an Alzheimer's patient. While clinically illustrative of electrolyte risks, it lacks novel biological mechanisms or broad-scale practical novelty.",
+      "angle": "How severe hypernatremia acutely exacerbates central nervous system dysfunction in Alzheimer's patients.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "observational study without data",
+      "reason": "The provided candidate summary contains no abstract text or findings, and represents routine observational sleep duration association data.",
+      "angle": "Evaluating sleep duration's impact on intrinsic capacity measures in older cohorts.",
+      "mode": "agent"
+    },
+    "3bff94dc3d001c3a105e6219": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "systematic review of screening tools",
+      "reason": "A review of clinical screening tools for sarcopenia and malnutrition. Lacks biological mechanism testing or novel physiological interventions.",
+      "angle": "The diagnostic overlap and clinical limitations of current bedside sarcopenia screening tools in acute care.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology / toxicology",
+      "reason": "Plant science study evaluating microplastics and cadmium toxicity in cucumber seedlings. Irrelevant to human healthspan, aging biology, or clinical practice.",
+      "angle": "Using LA-ICP-MS imaging to map microplastic uptake pathways in crop seedlings.",
+      "mode": "agent"
+    },
+    "59688806974502bbf0fa2fac": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "neurophysiological mechanism",
+      "reason": "Identifies a distinct neural architecture in frontoparietal cortices (PRR and PMd) where proactive action selection for uncertain future outcomes occupies independent neural dimensions from immediate movement plans.",
+      "angle": "How frontoparietal neural circuits maintain parallel, independent dimensions to plan for uncertain future actions.",
+      "mode": "agent"
+    },
+    "28fb157805b2d694c7791fd1": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "in vitro polyphenol study",
+      "reason": "In vitro and in ovo cell culture study of propolis-derived chrysin on cancer lines. Standard preclinical cell line work without human translation or novel longevity mechanisms.",
+      "angle": "How chrysin modulates redox enzyme expression to suppress proliferation in cultured cancer cells.",
+      "mode": "agent"
+    },
+    "29606073dc5f54be127171c9": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Generic observational finding linking years of education with lower dementia risk. Standard social epidemiology lacking direct neurobiological mechanism testing.",
+      "angle": "How educational attainment interacts with polygenic risk scores in long-term dementia outcomes.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "59688806974502bbf0fa2fac"
+  ],
+  "held_back": [
+    "29f65d80fbe8cf7a3beef5b4",
+    "1a1a7c9b27d0733b679eb6e2",
+    "b547f23a10cfee24fb9cc8ef",
+    "01303360b406aea8fab0d93b",
+    "3bff94dc3d001c3a105e6219",
+    "9404da098bb029ddba1c98c8",
+    "28fb157805b2d694c7791fd1",
+    "29606073dc5f54be127171c9"
+  ],
+  "mode": "agent"
+}
