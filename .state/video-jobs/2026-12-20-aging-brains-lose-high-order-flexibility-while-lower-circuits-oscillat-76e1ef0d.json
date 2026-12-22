@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control. A study of 36,861 adults reveals that brain aging splits neural communication, dampening adaptive frontoparietal networks while driving sensorimotor circuits into chaotic destabilization. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 15
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
