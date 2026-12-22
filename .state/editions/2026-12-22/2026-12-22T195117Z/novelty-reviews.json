@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "da0b9c66b55bf9e504d63eaf": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "specific new finding",
+      "reason": "Offers concrete neural network mapping (7T fMRI/DWI) explaining a specific clinical phenomenon in AD: the selective loss of recent episodic memory recency gradients paired with hippocampal-vmPFC functional reorganization.",
+      "angle": "How Alzheimer's alters brain wiring to erase recent memories while leaving childhood recollections intact.",
+      "mode": "agent"
+    },
+    "fee6271235f3ac1215d1c203": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "named cellular mechanism",
+      "reason": "Examines a specific molecular pathway (SIRT1 up-regulation and TNF-alpha suppression) combining curcumin with endurance exercise specifically in an aged female animal model.",
+      "angle": "Combining exercise with curcumin boosts SIRT1 and endurance in aged female models.",
+      "mode": "agent"
+    },
+    "cda9d2a0dc17cde68b6218c0": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "unusual result",
+      "reason": "Identifies a distinct cognitive phenome ('confidence leak' from prior trials) paired with fronto-thalamic network alteration in longitudinal human aging datasets.",
+      "angle": "Why aging brains leak confidence from past decisions to current ones due to altered fronto-thalamic circuits.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Generic overview of observational/clinical literature on menopausal hormone therapy and dementia risk without presenting a novel biological mechanism or definitive trial outcome.",
+      "angle": "Re-evaluating the timing of hormone replacement therapy and long-term cognitive risk.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Observational epidemiological correlation (sleep duration/insomnia and intrinsic capacity metrics) lacking mechanistic depth and lacking abstract details.",
+      "angle": "The link between sleep disruption and decline in intrinsic capacity among older adults.",
+      "mode": "agent"
+    },
+    "c7d537291cb5e94700b2bafe": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Cross-sectional epidemiological correlation showing association between vitamin D deficiency and self-reported sleep quality in a specialized hospital subset, lacking novel pathway verification.",
+      "angle": "Vitamin D status and sleep quality in acute heart failure patients.",
+      "mode": "agent"
+    },
+    "4a2674ae32f7969037f98ba3": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Public health policy and food labeling marketing consumer-perception survey without biological or healthspan mechanism relevance.",
+      "angle": "How front-of-pack nutrition labels influence consumer purchasing decisions.",
+      "mode": "agent"
+    },
+    "f96c4c1b3ebe92ffcfd9a7a1": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "named cellular mechanism",
+      "reason": "Uses fNIRS to show DLPFC activation during exercise recovery post-sleep deprivation, but study population consists entirely of young college students with no direct relevance to aging/healthspan.",
+      "angle": "Acute exercise restores prefrontal cortex activation and executive function after sleep loss.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "none",
+      "reason": "Agricultural toxicology study on microplastics and heavy metals in cucumber seedlings, off-topic for human healthspan and aging.",
+      "angle": "Imaging microplastic and heavy metal bioaccumulation in crop species.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "da0b9c66b55bf9e504d63eaf",
+    "fee6271235f3ac1215d1c203",
+    "cda9d2a0dc17cde68b6218c0"
+  ],
+  "held_back": [
+    "eee9bb6cf5e05df24f2d2400",
+    "01303360b406aea8fab0d93b",
+    "c7d537291cb5e94700b2bafe",
+    "4a2674ae32f7969037f98ba3",
+    "f96c4c1b3ebe92ffcfd9a7a1",
+    "9404da098bb029ddba1c98c8"
+  ],
+  "mode": "agent"
+}
