@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "b89084d3a3522d23f40c62fb": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "narrative review",
+      "reason": "This is a narrative literature review summarizing existing concepts of immunonutrition and cancer cachexia without presenting novel experimental data, specific cellular breakthroughs, or a newly discovered biological mechanism.",
+      "angle": "How targeted immunonutrients like glutamine and omega-3s alter inflammatory pathways in cancer care.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Purely behavioral and epidemiological association between cooking frequency and dementia risk. It lacks a rigorous, isolated cellular or physiological mechanism tested in experimental models.",
+      "angle": "The cognitive mechanics of kitchen work: how everyday physical and mental coordination protects the aging brain.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty summary",
+      "reason": "The article summary is empty, and the title points to observational epidemiological findings on sleep duration and intrinsic capacity.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "ceb1727871c4288926e5062f": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "bioinformatics framework",
+      "reason": "Introduces a statistical machine learning framework (DML-BM) to address block-wise missingness in multi-modal biobank data. While methodologically useful for proteomics and MRI integration, it is computational rather than a direct cellular or physiological mechanism.",
+      "angle": "Double machine learning unlocks hidden plasma protein and visual-network signatures of Alzheimer's risk.",
+      "mode": "agent"
+    },
+    "f96c4c1b3ebe92ffcfd9a7a1": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "behavioral intervention cohort",
+      "reason": "Examines exercise intensity and inhibitory control recovery after sleep deprivation in a young college student cohort, lacking direct translation to aging biology or long-term healthspan mechanisms.",
+      "angle": "Why moderate-intensity cycling outperforms rest in restoring prefrontal cortex activation after sleep deprivation.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "environmental toxicology",
+      "reason": "Focuses on microplastics and cadmium co-exposure in cucumber seedlings (plant biology/environmental toxicology), which falls well outside human aging, healthspan, or biophysical longevity mechanisms.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "efdfb10904817980de0cb4c7": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "cellular disease model",
+      "reason": "Establishes a human in vitro transdifferentiation model converting patient dermal fibroblasts directly into functional neurons to reveal intrinsic pathogenic vulnerabilities in sporadic Parkinson's disease.",
+      "angle": "Turning skin cells into active neurons exposes the hidden, pre-motor cellular vulnerabilities of sporadic Parkinson's.",
+      "mode": "agent"
+    },
+    "e90db4e57eae551e2ae71135": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "transcriptomic clock analysis",
+      "reason": "Applies single-nucleus RNA sequencing glial transcriptomic clocks to late-life human brain cohorts, revealing that predicted age gaps decouple from chronological age in advanced octogenarian and non-pathologic brains.",
+      "angle": "Why single-cell brain clocks stop tracking chronological age in late life—and what that reveals about Alzheimer's.",
+      "mode": "agent"
+    },
+    "5025fe5fa6c3ea928b09b3bb": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "associational biomarker study",
+      "reason": "Examines toxic metal concentrations, oxidative stress biomarkers, and genetic polymorphisms in patients with radiographic axial spondyloarthritis. Primarily clinical rheumatology associations rather than a novel mechanistic aging pathway.",
+      "angle": "Unraveling the intersection of heavy metal accumulation, oxidative stress, and genetic susceptibility in autoimmune arthritis.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "efdfb10904817980de0cb4c7",
+    "e90db4e57eae551e2ae71135"
+  ],
+  "held_back": [
+    "b89084d3a3522d23f40c62fb",
+    "1a1a7c9b27d0733b679eb6e2",
+    "01303360b406aea8fab0d93b",
+    "ceb1727871c4288926e5062f",
+    "f96c4c1b3ebe92ffcfd9a7a1",
+    "9404da098bb029ddba1c98c8",
+    "5025fe5fa6c3ea928b09b3bb"
+  ],
+  "mode": "agent"
+}

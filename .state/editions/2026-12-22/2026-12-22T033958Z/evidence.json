@@ -1,0 +1,22 @@
+[
+  {
+    "article_id": "efdfb10904817980de0cb4c7",
+    "study_type": "in vitro study",
+    "key_claims": [
+      "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by accumulation of alpha-synuclein protein, degeneration of midbrain dopaminergic neurons, and motor impairments.",
+      "PD presents with multisystemic non-motor symptoms including sleep disorders, sweating, constipation, hyposmia, and skin disease appearing years before motor symptoms.",
+      "Most PD cases are sporadic and lack a family history, highlighting the potential role of age and environmental factors.",
+      "An in vitro transdifferentiation model can directly convert patient-derived dermal fibroblasts into functionally active pan-neuronal cells (tNeurons).",
+      "Combining A53T-GFP tagged lentivirus overexpression with PD-pre-formed fibrils results in significant neuronal death specifically in PD tNeurons compared to control tNeurons."
+    ],
+    "limitations": [
+      "The model relies on in vitro transdifferentiation of dermal fibroblasts rather than native central nervous system tissue.",
+      "Disease modeling required the induction of a Parkinson's disease-like signature via lentivirus overexpression and pre-formed fibrils."
+    ],
+    "what_not_to_say": [
+      "Surrogate clock scores do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits.",
+      "This study proves that environmental factors definitively cause Parkinson's disease in humans."
+    ],
+    "confidence": "high"
+  }
+]
