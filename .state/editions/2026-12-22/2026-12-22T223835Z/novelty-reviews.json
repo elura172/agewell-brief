@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "da0b9c66b55bf9e504d63eaf": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "biophysical mechanism",
+      "reason": "Provides specific 7T fMRI structural and functional neuroimaging showing the collapse of the temporal recency gradient via hippocampal-vmPFC reorganization in early AD, replacing the generic belief that memory loss is uniform.",
+      "angle": "Why Alzheimer's Erases Yesterday Before Childhood: Ultra-High-Field Imaging Reveals the Disrupted Fronto-Hippocampal Circuitry Behind Recency Loss",
+      "mode": "agent"
+    },
+    "a36c08c0a46cc1c7f587d202": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "recycled advice",
+      "reason": "Broad, non-specific review of probiotics and healthy aging with generalized claims about gut dysbiosis and inflammaging without reporting a distinct, novel experimental mechanism.",
+      "angle": "Can Probiotics Slow Systemic Aging? A Review of Gut-Organ Crosstalk",
+      "mode": "agent"
+    },
+    "0494e1a679d0d4877b80a094": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "named physiological pathway",
+      "reason": "Identifies a specific bacterial lineage (Parabacteroides, including P. merdae) driven by fecal sialic acid (Neu5Ac) that directly strengthens gut barrier integrity in older adults to attenuate inflammaging.",
+      "angle": "The Sialic Acid-Parabacteroides Axis: How a Specific Gut Microbe Strengthens the Intestinal Barrier to Fight Age-Related Inflammation",
+      "mode": "agent"
+    },
+    "5c5f79b6f151405089aa9fdb": {
+      "score": 85,
+      "decision": "commission",
+      "novelty_type": "cellular mechanism breakthrough",
+      "reason": "Pinpoints the precise molecular mechanism of APOE2 protection: raising translation factor EIF4A1 to rebalance neuronal protein synthesis, prune excess synapses, and lower AD pathology.",
+      "angle": "The APOE2 Secret: How Raising EIF4A1 Rebalances Neuronal Protein Synthesis to Protect Against Alzheimer's",
+      "mode": "agent"
+    },
+    "cda9d2a0dc17cde68b6218c0": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "circuit-level mechanism",
+      "reason": "Combines longitudinal behavioral data (10-year cohort) with neuroimaging to reveal the 'confidence leak' phenomenon in aging, driven by reduced fronto-thalamic circuit engagement during metamemory processing.",
+      "angle": "Confidence Leaks in the Aging Brain: Reduced Fronto-Thalamic Activation Makes Older Adults Rely on Past Doubts Over Present Facts",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "empty abstract",
+      "reason": "The candidate entry lacks any abstract content or detailed findings to evaluate.",
+      "angle": "Insomnia, Sleep Duration, and Intrinsic Capacity in Older Adults",
+      "mode": "agent"
+    },
+    "c7d537291cb5e94700b2bafe": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Observational cross-sectional association between vitamin D levels and self-reported sleep quality in a specialized acute heart failure cohort; lacks causal proof or novel molecular mechanism.",
+      "angle": "Vitamin D Deficiency and Sleep Impairment in Acute Decompensated Heart Failure Patients",
+      "mode": "agent"
+    },
+    "4a2674ae32f7969037f98ba3": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "survey research",
+      "reason": "Consumer preference and label format survey in a specific regional regulatory context; contains no biophysical or physiological aging pathways.",
+      "angle": "Evaluating Consumer Perception of Front-of-Pack Nutrition Labels in India",
+      "mode": "agent"
+    },
+    "f96c4c1b3ebe92ffcfd9a7a1": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "young athlete / non-aging cohort",
+      "reason": "Study focuses on sleep-deprived healthy young college students rather than an aging or clinical population, limiting its relevance to healthy longevity.",
+      "angle": "Moderate-Intensity Cycling Restores Prefrontal DLPFC Activation and Inhibitory Control After Total Sleep Deprivation in Young Adults",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "da0b9c66b55bf9e504d63eaf",
+    "0494e1a679d0d4877b80a094",
+    "5c5f79b6f151405089aa9fdb",
+    "cda9d2a0dc17cde68b6218c0"
+  ],
+  "held_back": [
+    "a36c08c0a46cc1c7f587d202",
+    "01303360b406aea8fab0d93b",
+    "c7d537291cb5e94700b2bafe",
+    "4a2674ae32f7969037f98ba3",
+    "f96c4c1b3ebe92ffcfd9a7a1"
+  ],
+  "mode": "agent"
+}
