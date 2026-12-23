@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "41494807184696f1a3341842": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "conceptual framework",
+      "reason": "It proposes a framework for examining dietary phytochemicals and cognitive resilience in osteoarthritis, but lacks new primary empirical data or a specific biophysical breakthrough.",
+      "angle": "How systemic joint inflammation impacts cognitive resilience through dietary phytochemical interactions.",
+      "mode": "agent"
+    },
+    "d6b0b76dc640d955f846f07b": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "botanical plant biology",
+      "reason": "Focuses on heavy metal toxicity in wild plant seedlings (Dittrichia viscosa), which is agricultural/botanical research with no human health or aging relevance.",
+      "angle": "Plant stress responses and redox homeostasis under heavy metal exposure.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "negative clinical finding",
+      "reason": "Provides a useful clinical negative (MHT around menopause does not reduce long-term dementia risk), but it is broad observational news without an identified biological pathway.",
+      "angle": "Why timing menopausal hormone therapy fails to protect against long-term cognitive decline.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Lacks text beyond the title and represents routine cohort correlation work without mechanism.",
+      "angle": "Investigating how sleep duration and insomnia correlate with intrinsic capacity decline in older adults.",
+      "mode": "agent"
+    },
+    "6f8092fcd76dc5696114333d": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "public policy econometrics",
+      "reason": "Evaluates Chinese urban digital infrastructure programs against dietary indexes; contains no biological mechanisms or actionable clinical insights.",
+      "angle": "The impact of municipal digital service infrastructure on regional dietary habits.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural environmental science",
+      "reason": "Examines microplastic and heavy metal toxicity in cucumber seedlings using LA-ICP-MS imaging, which falls outside human healthspan and aging.",
+      "angle": "Using elemental imaging to map microplastic and heavy metal co-accumulation in crop plants.",
+      "mode": "agent"
+    },
+    "9ed379db7ff0de822409320e": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "cellular mechanism",
+      "reason": "Demonstrates a concrete cellular pathway where green tea extract (EGCG) restores extracellular hepcidin and clears intracellular iron overload in hepatocytes.",
+      "angle": "How green tea extract restores extracellular hepcidin to reduce hepatocyte iron overload and oxidative stress.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "review summary",
+      "reason": "Represents older literature (2023 review title) on early Alzheimer's sleep disruption with no abstract provided to assess new mechanistics.",
+      "angle": "Early sleep and circadian disruptions as biological drivers of Alzheimer's onset.",
+      "mode": "agent"
+    },
+    "522af23b6eac7fe2c41e43cc": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "human clinical trial mechanism",
+      "reason": "A small human intervention study evaluating how polyphenol/fiber-rich cloudy apple juice specifically alters faecal alkaline phosphatase (ALP) activity and gut homeostasis.",
+      "angle": "Daily cloudy apple juice alters gut alkaline phosphatase activity: micro-nutritional impacts on intestinal homeostasis.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "9ed379db7ff0de822409320e",
+    "522af23b6eac7fe2c41e43cc"
+  ],
+  "held_back": [
+    "41494807184696f1a3341842",
+    "d6b0b76dc640d955f846f07b",
+    "eee9bb6cf5e05df24f2d2400",
+    "01303360b406aea8fab0d93b",
+    "6f8092fcd76dc5696114333d",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
