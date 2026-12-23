@@ -1,0 +1,91 @@
+{
+  "scores": {
+    "41494807184696f1a3341842": {
+      "score": 34,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "observational or screening correlation without a concrete cellular/biophysical mechanism",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "d6b0b76dc640d955f846f07b": {
+      "score": 54,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "concrete cellular or biophysical pathway",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "No strong novelty signal detected.",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "familiar wellness framing with limited editorial surprise",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "familiar wellness framing with limited editorial surprise",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "6f8092fcd76dc5696114333d": {
+      "score": 39,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "observational or screening correlation without a concrete cellular/biophysical mechanism; specific result or population detail",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 69,
+      "decision": "commission",
+      "novelty_type": "frontier_signal",
+      "reason": "specific frontier signal or meaningful new mechanism; concrete cellular or biophysical pathway; specific result or population detail",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "9ed379db7ff0de822409320e": {
+      "score": 69,
+      "decision": "commission",
+      "novelty_type": "frontier_signal",
+      "reason": "specific frontier signal or meaningful new mechanism; concrete cellular or biophysical pathway; specific result or population detail",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "contextual_update",
+      "reason": "No strong novelty signal detected.",
+      "angle": "Report the specific change, mechanism, or consequence rather than repeating generic advice.",
+      "mode": "deterministic_fallback"
+    }
+  },
+  "commissioned_ids": [
+    "9404da098bb029ddba1c98c8",
+    "9ed379db7ff0de822409320e"
+  ],
+  "held_back": [
+    "41494807184696f1a3341842",
+    "d6b0b76dc640d955f846f07b",
+    "eee9bb6cf5e05df24f2d2400",
+    "d4018a08049e4ccb1eeedfee",
+    "01303360b406aea8fab0d93b",
+    "6f8092fcd76dc5696114333d",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "deterministic_fallback",
+  "error": "novelty editor did not score every candidate"
+}

@@ -1,0 +1,16 @@
+{
+  "edition_angle": "Investigating how dietary compounds modulate cellular iron homeostasis and systemic regulatory pathways like hepcidin to reduce intracellular oxidative damage.",
+  "assignments": [
+    {
+      "article_id": "9ed379db7ff0de822409320e",
+      "role": "lead",
+      "angle": "Evaluating how epigallocatechin-3-gallate-rich green tea extract restores hepcidin levels and drives intracellular iron mobilization in hepatocytes, mitigating oxidative stress.",
+      "confidence": 0.88,
+      "reason": "This paper presents a concrete cellular and biophysical mechanism showing how EGCG-rich green tea extract regulates hepcidin expression and mobilizes intracellular iron in hepatocytes to reduce oxidative stress, fitting well within the Inner Garden domain."
+    }
+  ],
+  "held_back": [
+    "9404da098bb029ddba1c98c8"
+  ],
+  "mode": "agent"
+}
