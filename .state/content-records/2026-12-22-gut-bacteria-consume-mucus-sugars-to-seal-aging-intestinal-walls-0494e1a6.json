@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T22:46:08.465251+00:00",
+  "generated_at": "2026-12-23T13:55:49.928208+00:00",
   "article": {
     "article": "2026-12-22-gut-bacteria-consume-mucus-sugars-to-seal-aging-intestinal-walls-0494e1a6",
     "url": "https://agewellbrief.com/brief/2026-12-22-gut-bacteria-consume-mucus-sugars-to-seal-aging-intestinal-walls-0494e1a6/",
     "category": "gut health",
-    "trend": null,
+    "trend": {
+      "rank": 1,
+      "reader_visits": 37
+    },
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
     "content_record": {
       "article_id": "2026-12-22-gut-bacteria-consume-mucus-sugars-to-seal-aging-intestinal-walls-0494e1a6",
@@ -23,7 +26,10 @@
       "voice_name": "en-US-AvaNeural",
       "script": "From Agewell Brief: Gut Bacteria Consume Mucus Sugars to Seal Aging Intestinal Walls. A commensal microbe feeds on host sialic acid, tightening the intestinal lining and curbing systemic inflammatory markers in older adults. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
-      "trend": null,
+      "trend": {
+        "rank": 1,
+        "reader_visits": 37
+      },
       "text_fore_color": "#FAF6EE",
       "highlight_color": "#6E9B77",
       "stroke_color": "#181A1B",

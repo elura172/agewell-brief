@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Gut Bacteria Consume Mucus Sugars to Seal Aging Intestinal Walls. A commensal microbe feeds on host sialic acid, tightening the intestinal lining and curbing systemic inflammatory markers in older adults. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 37
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#6E9B77",
   "stroke_color": "#181A1B",
