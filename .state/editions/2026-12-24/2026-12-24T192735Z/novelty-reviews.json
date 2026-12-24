@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "3b5bab57a5c4df82bccb0392": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "It is a standard meta-analysis confirming that combined nutritional strategies (vitamin D plus co-nutrients) offer modest functional benefits for sarcopenia. It lacks a specific novel cellular mechanism or transformative clinical takeaway.",
+      "angle": "Why combining vitamin D with synergistic co-nutrients beats monotherapy for age-related muscle mass retention.",
+      "mode": "agent"
+    },
+    "d6b0b76dc640d955f846f07b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical_agriculture",
+      "reason": "Focuses on heavy metal phytoremediation and toxicity responses in a wild plant species (Dittrichia viscosa). It has no direct relevance to human healthspan, aging, or longevity.",
+      "angle": "How wild plants manage heavy metal stress through specialized root sequestration.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "clinical_trial_negative_result",
+      "reason": "Provides a useful clinical clarification regarding MHT timing and dementia risk, but it reports a null outcome without uncovering a novel biological pathway.",
+      "angle": "Debunking the 'window of opportunity': Why peri-menopausal hormone therapy fails to alter long-term dementia risk.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Re-iterates a standard U-shaped epidemiological correlation between sleep duration (6.4-7.8 hours) and longevity without offering new cellular or biophysical mechanisms.",
+      "angle": "The 7-hour sweet spot: How optimal sleep duration correlates with reduced biological aging markers.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "Reviews the gut metabolite TMAO and cognitive decline, but the meta-analysis concludes with very low certainty of evidence and inconsistent prospective findings.",
+      "angle": "TMAO and cognitive decline: Evaluating the weak prospective link between gut-derived metabolites and brain aging.",
+      "mode": "agent"
+    },
+    "f96c4c1b3ebe92ffcfd9a7a1": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "physiological_mechanism",
+      "reason": "Uses fNIRS neuroimaging to show that a specific, actionable intervention (20 minutes of moderate-intensity cycling) directly restores left DLPFC activation and reverses sleep-deprivation-induced executive function deficits.",
+      "angle": "Bypassing sleep debt: How brief moderate exercise selectively reactivates the left prefrontal cortex to restore executive control.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "plant_toxicology",
+      "reason": "Investigates microplastic and cadmium co-exposure in agricultural crops (cucumber seedlings). Lacks human aging or longevity application.",
+      "angle": "LA-ICP-MS imaging uncovers how irregular microplastics accelerate heavy metal damage in plant vascular tissues.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "review",
+      "reason": "A 2023 review article covering the well-established link between circadian rhythm breakdown and early-stage Alzheimer's disease. Lacks novel data or recent primary findings.",
+      "angle": "Circadian rhythm disruption as an early functional marker of preclinical Alzheimer's degeneration.",
+      "mode": "agent"
+    },
+    "ce48a73d2cddca3f9a3b4b49": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "clinical_guideline_review",
+      "reason": "A broad narrative review on managing clinical dysphagia in neuromuscular diseases. While useful for specialized care, it lacks novel scientific discovery or high stop-power for general healthspan readers.",
+      "angle": "Early detection of silent dysphagia in progressive neuromuscular disorders to prevent aspiration pneumonia.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "f96c4c1b3ebe92ffcfd9a7a1"
+  ],
+  "held_back": [
+    "3b5bab57a5c4df82bccb0392",
+    "d6b0b76dc640d955f846f07b",
+    "eee9bb6cf5e05df24f2d2400",
+    "d4018a08049e4ccb1eeedfee",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "ce48a73d2cddca3f9a3b4b49"
+  ],
+  "mode": "agent"
+}
