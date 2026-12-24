@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "3b5bab57a5c4df82bccb0392": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "meta-analysis / incremental clinical trial synthesis",
+      "reason": "This is a network meta-analysis evaluating Vitamin D combined with other nutrients and exercise for sarcopenia. While it synthesizes existing randomized trials, it presents expected clinical results rather than a novel, specific cellular or biophysical mechanism.",
+      "angle": "Why Vitamin D alone falls short for muscle loss unless combined with multi-nutrient strategies.",
+      "mode": "agent"
+    },
+    "d6b0b76dc640d955f846f07b": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical stress response",
+      "reason": "Focuses on plant physiology and heavy metal/lithium toxicity in wild false yellowhead seedlings (Dittrichia viscosa). It lacks any direct application to human healthspan, gerontology, or aging biology.",
+      "angle": "How wild plants manage heavy metal stress in polluted soils.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational human epidemiology",
+      "reason": "Reports a study finding no clear dementia benefit for menopausal hormone therapy around menopause. While clinically relevant to menopausal care, it relies on observational cohort data without probing a specific cellular or physiological mechanism.",
+      "angle": "Why timing hormone replacement therapy around menopause may not offer the anticipated dementia protection.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational sleep duration correlation",
+      "reason": "Recycled public health press coverage repeating the broad observation that 6.4 to 7.8 hours of sleep correlates with healthy aging. It lacks cellular or biological mechanism details and duplicates familiar sleep recommendations.",
+      "angle": "The epidemiological correlation between 7 hours of sleep and biological aging markers.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "systematic review / meta-analysis",
+      "reason": "A systematic review looking at circulating TMAO and cognitive decline. The authors note the certainty of evidence is very low, prospective cohorts show no clear link with incident dementia, and the paper lacks mechanistic validation.",
+      "angle": "Why the gut metabolite TMAO may be a weaker biomarker for dementia risk than previously thought.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "agricultural / botanical toxicology",
+      "reason": "Investigates microplastic and cadmium uptake in cucumber seedlings using imaging technology. Lacks direct application to human health, aging, or longevity biophysics.",
+      "angle": "How microplastics alter heavy metal uptake in crop plants.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "broad review / older study link",
+      "reason": "A generic link to a 2023 review paper regarding circadian and sleep disruptions in early Alzheimer's disease. The topic is well-established, frequently covered, and lacks a fresh, specific mechanical breakthrough in this entry.",
+      "angle": "How early Alzheimer's pathology disrupts central circadian oscillators.",
+      "mode": "agent"
+    },
+    "ce48a73d2cddca3f9a3b4b49": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "clinical review / diagnostic protocols",
+      "reason": "A narrative review of diagnostic tools (FEES, VFSS) and nutritional management for dysphagia in neuromuscular diseases. Useful for clinical care, but lacks a novel basic biological finding or breakthrough mechanism.",
+      "angle": "Instrumental screening protocols for insidious swallowing dysfunction in neuromuscular disorders.",
+      "mode": "agent"
+    },
+    "03a8c050ed541ea68f2cbf26": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "imaging biophysics / glymphatic function",
+      "reason": "Demonstrates an immediate, measurable change in directional water diffusivity along the perivascular space (DTI-ALPS index)—a non-invasive proxy for brain glymphatic fluid flow—following a single session of GV20 acupuncture in humans.",
+      "angle": "Can targeted acupuncture acutely stimulate brain glymphatic clearance? What DTI-ALPS imaging reveals about immediate perivascular fluid dynamics.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "03a8c050ed541ea68f2cbf26"
+  ],
+  "held_back": [
+    "3b5bab57a5c4df82bccb0392",
+    "d6b0b76dc640d955f846f07b",
+    "eee9bb6cf5e05df24f2d2400",
+    "d4018a08049e4ccb1eeedfee",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "ce48a73d2cddca3f9a3b4b49"
+  ],
+  "mode": "agent"
+}
