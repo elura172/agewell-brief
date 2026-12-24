@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:55:49.874598+00:00",
+  "generated_at": "2026-12-24T13:58:55.297467+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
@@ -11,7 +11,7 @@
       "category": "gut health",
       "trend": {
         "rank": 1,
-        "reader_visits": 37
+        "reader_visits": 17
       },
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
       "content_record": {
@@ -32,7 +32,7 @@
         "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
         "trend": {
           "rank": 1,
-          "reader_visits": 37
+          "reader_visits": 17
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#6E9B77",
@@ -72,7 +72,7 @@
       "category": "brain health",
       "trend": {
         "rank": 2,
-        "reader_visits": 25
+        "reader_visits": 10
       },
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
       "content_record": {
@@ -93,7 +93,7 @@
         "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
         "trend": {
           "rank": 2,
-          "reader_visits": 25
+          "reader_visits": 10
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -128,36 +128,36 @@
       }
     },
     {
-      "article": "2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a",
-      "url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
-      "category": "brain health",
+      "article": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
+      "url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+      "category": "metabolic health",
       "trend": {
         "rank": 3,
-        "reader_visits": 10
+        "reader_visits": 8
       },
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
       "content_record": {
-        "article_id": "2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a",
-        "article_url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
-        "title": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
-        "editorial_body": "A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. To store an acoustic pattern, neural networks in the auditory cortex and frontal lobes must sustain steady electrical firing to hold a frequency or rhythm across silent gaps. Researchers evaluated how this mental storage withstands environmental noise by asking 60 adults aged 20 to 71 to retain the amplitude-modulation rate of a sound burst over a 6.75-second delay and reproduce it using a continuous controller. During this interval, participants encountered either a background sound they were told to ignore or an interrupting sound that required them to listen for a specific target tone. Both forms of interference disrupted the stored memory, with the active task causing the largest drop in recall precision. While baseline auditory working memory precision declined continuously with age, a decay that persisted after accounting for hair-cell loss and peripheral hearing thresholds, the relative precision drop caused by distraction or interruption remained stable across every decade. These findings challenge the long-held model that aging selectively destroys the inhibitory neural circuits that filter out external background noise. Instead, the baseline precision of stored auditory memories drops as underlying cortical representations degrade over time, but the brain maintains its ability to shield those memories from outside disruption. Crucially, neither baseline memory precision nor resilience to distraction predicted performance on standard speech-in-noise tests. This disconnect indicates that isolating a voice in a crowded room depends on specialized brainstem and midbrain auditory processing rather than central prefrontal memory storage. Because the study evaluated a specific modulation-matching task in adults with minimal hearing loss, its cross-sectional design cannot plot individual aging trajectories or explain the cognitive consequences of severe hearing impairment. Auditory working memory precision degrades steadily across adulthood, independent of age-related changes in inner-ear hearing thresholds. Active tasks that interrupt retention degrade stored sound memories far more severely than passive background distraction across all age groups. Vulnerability to acoustic interference remains stable across age and does not predict how well an individual understands speech in noisy environments. Reported from Effects of distraction and interruption on auditory working memory across the adult lifespan (bioRxiv neuroscience, genetics, physiology)."
+        "article_id": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
+        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "category": "metabolic health",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
+        "editorial_body": "A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. However, a rigorous pharmacological appraisal in Frontiers in Pharmacology demonstrates that these preparations act as fundamentally distinct chemical exposures. When ingested, complex polyphenols like punicalagin undergo extensive intestinal and microbial processing, breaking down into urolithin intermediates that liver enzymes swiftly tag with glucuronide molecules. Cell-culture studies frequently apply free, un-tagged urolithin A to vascular tissue at concentrations between 10 and 50 micromolar. In human biology, these test doses exceed the predicted peak levels of unbound, circulating urolithin A by more than three orders of magnitude. Furthermore, phase-II conjugation changes how these molecules behave: urolithin glucuronides exhibit vastly different signaling activity in endothelial cells and macrophages compared to their free counterparts, meaning raw dish assays cannot predict vascular responses. While animal models show that pomegranate extracts and urolithins alter plaque area and lipid accumulation at specific vascular sites, these experiments fail to prove a target-mediated mechanism within arterial walls. In human trials, oral interventions yield minor exploratory imaging and physiological signals, but they provide no replicated evidence of reducing clinical cardiovascular events or preventing atherosclerotic disease progression. When studies evaluate blood biomarkers or intermediate surrogates, these markers do not measure organ-level inflammation, joint cartilage protection, hepatic glutathione synthesis, or gut barrier repair. Translating these findings into human healthspan requires future clinical trials that measure unbound metabolite concentrations directly inside arterial tissue while tracking hard clinical endpoints. Complex pomegranate ellagitannins rely on gut microbes to yield urolithins, which enter the blood in structurally altered forms. Laboratory dish studies expose vascular cells to un-conjugated urolithin A at concentrations over one thousand times higher than human blood levels. Phase-II liver enzymes append glucuronide groups to urolithins, muting their interactions with inflammatory macrophages and blood vessel walls. Reported from Pomegranate ellagitannins and urolithins in atherosclerosis: chemical exposure, plaque phenotypes, and human evidence (Frontiers in Pharmacology (Ethnopharmacology & Botanicals))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "article_url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
+        "subject": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
+        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
         "trend": {
           "rank": 3,
-          "reader_visits": 10
+          "reader_visits": 8
         },
         "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
+        "highlight_color": "#D98A2B",
         "stroke_color": "#181A1B",
         "stroke_width": 2,
         "font_size": 46,
@@ -172,19 +172,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise\n\nA study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/"
+        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries\n\nA pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/"
       },
       "tiktok": {
-        "hook": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "script": "From Agewell Brief: Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
+        "hook": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "description": "From Agewell Brief: Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "description": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     },
@@ -194,7 +194,7 @@
       "category": "brain health",
       "trend": {
         "rank": 4,
-        "reader_visits": 9
+        "reader_visits": 7
       },
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
       "content_record": {
@@ -215,7 +215,7 @@
         "source_url": "https://pubmed.ncbi.nlm.nih.gov/43039256/",
         "trend": {
           "rank": 4,
-          "reader_visits": 9
+          "reader_visits": 7
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -250,33 +250,33 @@
       }
     },
     {
-      "article": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
-      "url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+      "article": "2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d",
+      "url": "https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/",
       "category": "metabolic health",
       "trend": {
         "rank": 5,
-        "reader_visits": 7
+        "reader_visits": 6
       },
-      "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1993482",
       "content_record": {
-        "article_id": "2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d",
-        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
-        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
+        "article_id": "2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d",
+        "article_url": "https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/",
+        "title": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells",
         "category": "metabolic health",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
-        "editorial_body": "A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. However, a rigorous pharmacological appraisal in Frontiers in Pharmacology demonstrates that these preparations act as fundamentally distinct chemical exposures. When ingested, complex polyphenols like punicalagin undergo extensive intestinal and microbial processing, breaking down into urolithin intermediates that liver enzymes swiftly tag with glucuronide molecules. Cell-culture studies frequently apply free, un-tagged urolithin A to vascular tissue at concentrations between 10 and 50 micromolar. In human biology, these test doses exceed the predicted peak levels of unbound, circulating urolithin A by more than three orders of magnitude. Furthermore, phase-II conjugation changes how these molecules behave: urolithin glucuronides exhibit vastly different signaling activity in endothelial cells and macrophages compared to their free counterparts, meaning raw dish assays cannot predict vascular responses. While animal models show that pomegranate extracts and urolithins alter plaque area and lipid accumulation at specific vascular sites, these experiments fail to prove a target-mediated mechanism within arterial walls. In human trials, oral interventions yield minor exploratory imaging and physiological signals, but they provide no replicated evidence of reducing clinical cardiovascular events or preventing atherosclerotic disease progression. When studies evaluate blood biomarkers or intermediate surrogates, these markers do not measure organ-level inflammation, joint cartilage protection, hepatic glutathione synthesis, or gut barrier repair. Translating these findings into human healthspan requires future clinical trials that measure unbound metabolite concentrations directly inside arterial tissue while tracking hard clinical endpoints. Complex pomegranate ellagitannins rely on gut microbes to yield urolithins, which enter the blood in structurally altered forms. Laboratory dish studies expose vascular cells to un-conjugated urolithin A at concentrations over one thousand times higher than human blood levels. Phase-II liver enzymes append glucuronide groups to urolithins, muting their interactions with inflammatory macrophages and blood vessel walls. Reported from Pomegranate ellagitannins and urolithins in atherosclerosis: chemical exposure, plaque phenotypes, and human evidence (Frontiers in Pharmacology (Ethnopharmacology & Botanicals))."
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1993482",
+        "editorial_body": "A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. In 1944, biophysicist Erwin Schrödinger proposed that living systems maintain structural and functional integrity by continuously exporting entropy, a principle that illuminates how delicate biological polymers resist degradation. The human circulatory system relies on a gel-like carbohydrate meshwork known as the endothelial glycocalyx to line blood vessels and shield them from the mechanical and osmotic friction of flowing blood. This microscopic matrix is packed with extensively sulfated glycosaminoglycan chains, predominantly heparan sulfate, which carry a dense negative charge. That polyanionic charge acts as an electrostatic sponge, reversibly trapping sodium ions to buffer local concentrations and prevent the mineral from directly reaching underlying endothelial cells. When oxidative stress, inflammation, or simple chronological aging degrades this carbohydrate brush, the vascular wall loses its buffering capacity. High dietary sodium further strips the protective gel, accelerating structural wear and elevating the salt sensitivity of blood pressure. Investigating this fragility directly inside human blood vessels remains extraordinarily difficult, prompting researchers to seek accessible cellular surrogates that mirror the biophysical properties of the vascular lining. To test whether plant-derived polyphenols can modify this vulnerability, investigators at the University of Würzburg recruited seventy-six healthy participants across two age cohorts spanning young adults aged twenty-three to thirty-four and older adults aged fifty to sixty-five. Participants consumed three hundred milligrams of Pycnogenol, a standardized extract derived from the bark of the French maritime pine Pinus pinaster, once daily for seven days. Researchers tracked the primary endpoint by measuring erythrocyte salt sensitivity, a capillary blood assay that gauges how readily red blood cells aggregate and sediment when exposed to a standardized sodium chloride solution. Because erythrocytes carry a negatively charged surface glycocalyx containing heparan sulfate and sialic acids similar to those found on endothelial walls, their sedimentation rate serves as a direct proxy for surface charge density. Following the seven-day intervention, the salt sensitivity of the erythrocyte glycocalyx dropped significantly from a baseline of 118.7 percent down to 100.5 percent, representing an average individual decrease of approximately fifteen percent. The magnitude of this reduction appeared consistent across both younger and older cohorts, accompanied by an exploratory twenty-one percent decline in salivary heparan sulfate that occurred independently of the changes in cellular salt sensitivity. The molecular machinery behind this response centers on the high concentration of oligomeric procyanidins contained within maritime pine bark extract, which consist primarily of catechin and epicatechin subunits. Once ingested, gut microbial fermentation breaks down these complex oligomers into bioactive metabolites such as gamma-valerolactone derivatives that enter the systemic circulation and exert localized antioxidant and anti-inflammatory activity. These compounds act as chemical reducing agents that neutralize reactive oxygen species capable of cleaving glycosaminoglycan chains from cell surfaces. In physical terms, preserving the integrity of surface heparan sulfate and sialic acid residues maintains the dense negative charge required to repel adjacent cells and bind sodium ions without collapsing the structural meshwork. By reinforcing the polyanionic barrier against ionic shear stress, the extract helps red blood cells retain their normal Zeta potential and prevents the premature aggregation that typically characterizes a damaged, salt-vulnerable glycocalyx. While these findings demonstrate a rapid downward shift in erythrocyte salt sensitivity following short-term botanical supplementation, the evidentiary boundary of the work requires careful interpretation. Because this investigation was conducted as an open-label pre-post study without a parallel placebo control group, the observed changes cannot yet be definitively ascribed to the active extract alone rather than behavioral shifts or trial participation effects. Furthermore, measuring red blood cell sedimentation and salivary markers provides a surrogate window into surface charge dynamics rather than a direct quantification of tissue-level organ protection or long-term cardiovascular outcomes. It is critical to note that surrogate cellular assays of this type do not measure joint cartilage preservation, hepatic detoxification capacity, mucosal barrier repair, or clinical disease prevention. Establishing true causality and determining whether these biophysical alterations translate into sustained reductions in salt-sensitive hypertension will require rigorous, randomized, double-blind, placebo-controlled clinical trials with extended follow-up durations. Seventy-six healthy participants took three hundred milligrams of French maritime pine bark extract daily for seven days. Erythrocyte salt sensitivity decreased significantly from 118.7 percent to 100.5 percent across the study cohort. Salivary heparan sulfate levels declined by approximately twenty-one percent independently of changes in cellular salt sensitivity. Reported from Dietary supplementation with French maritime pine bark extract Pycnogenol is associated with reduced sodium sensitivity of the erythrocyte glycocalyx: a pre-post study (Frontiers in Pharmacology (Ethnopharmacology & Botanicals))."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "article_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+        "subject": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells",
+        "article_url": "https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2028480",
+        "script": "From Agewell Brief: Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1993482",
         "trend": {
           "rank": 5,
-          "reader_visits": 7
+          "reader_visits": 6
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#D98A2B",
@@ -294,19 +294,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries\n\nA pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/"
+        "title": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells\n\nA seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/"
       },
       "tiktok": {
-        "hook": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "script": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/",
+        "hook": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells",
+        "script": "From Agewell Brief: Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries",
-        "description": "From Agewell Brief: Pomegranate Metabolites Fall Short of Anti-Atherosclerotic Claims in Human Arteries. A pharmacological audit shows cell culture studies of pomegranate compounds use doses a thousand times higher than levels found in human blood. Pomegranate juice, peel extracts, and isolated urolithin supplements are frequently sold as unified anti-aging therapies for arterial health. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-12-pomegranate-metabolites-fall-short-of-anti-atherosclerotic-claims-in-h-588e7b3d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells",
+        "description": "From Agewell Brief: Pine Bark Extract Lowers Salt Sensitivity in Human Blood Cells. A seven-day trial shows a French maritime pine bark extract decreases the salt-induced sedimentation of red blood cells, pointing to preserved surface charge. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-07-pine-bark-extract-lowers-salt-sensitivity-in-human-blood-cells-de893d8d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
