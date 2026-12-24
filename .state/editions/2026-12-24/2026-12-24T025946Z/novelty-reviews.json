@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "41494807184696f1a3341842": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational review",
+      "reason": "This is a literature review discussing potential joint-brain pathways and dietary phytochemicals in osteoarthritis, lacking a novel experimental mechanism or trial result.",
+      "angle": "How Asian dietary phytochemicals might simultaneously soothe arthritic joints and protect the aging brain.",
+      "mode": "agent"
+    },
+    "d6b0b76dc640d955f846f07b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "plant biology/toxicology",
+      "reason": "Focuses on heavy metal tolerance and antioxidant plasticity in a specific plant (Dittrichia viscosa), which lacks translational healthspan or aging relevance for humans.",
+      "angle": "Cellular heavy-metal compartmentalization in hyperaccumulating plants.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Broad population-level sleep duration correlation with healthy aging, missing a concrete cellular or molecular mechanism.",
+      "angle": "Why the seven-hour sleep window appears to be the biological sweet spot for longevity clocks.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "behavioral correlation",
+      "reason": "Observational correlation between cooking habits and dementia risk without investigating the specific underlying neurological or biochemical pathway.",
+      "angle": "The cognitive stimulus of domestic cooking as an unexpected shield against neurodegeneration.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "epidemiological association",
+      "reason": "An epidemiological study linking sleep duration and insomnia to intrinsic capacity markers in older adults, lacking direct physical pathway data.",
+      "angle": "Tracking how sleep disturbances erode functional intrinsic capacity in aging cohorts.",
+      "mode": "agent"
+    },
+    "6f8092fcd76dc5696114333d": {
+      "score": 22,
+      "decision": "hold",
+      "novelty_type": "socio-economic policy study",
+      "reason": "Examines a digital city pilot program's impact on diet quality and body mass index via differences-in-differences, which falls outside cellular or physiological mechanisms.",
+      "angle": "Can municipal digital infrastructure programs measurably improve population dietary diversity and BMI?",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "plant toxicology",
+      "reason": "Investigates microplastics and cadmium co-exposure in cucumber seedlings, offering no direct relevance to human aging or healthspan.",
+      "angle": "LA-ICP-MS imaging reveals tissue-specific microplastic and heavy-metal synergism in plants.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "literature overview",
+      "reason": "An older overview detailing circadian and sleep rhythm dysfunctions in early Alzheimer's disease stages without a novel breakthrough finding.",
+      "angle": "Mapping how early circadian breakdown precedes cognitive decline in Alzheimer's disease.",
+      "mode": "agent"
+    },
+    "f513e243f3965c6d4f202bcf": {
+      "score": 28,
+      "decision": "hold",
+      "novelty_type": "methodological imaging",
+      "reason": "Presents an open-source wave-CAIPI sequence implementation for accelerated neuroimaging, which is a technical physics advance rather than a biological discovery.",
+      "angle": "Open-source wave-CAIPI algorithms slash noise amplification in ultra-high-field neuroimaging.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "41494807184696f1a3341842",
+    "d6b0b76dc640d955f846f07b",
+    "d4018a08049e4ccb1eeedfee",
+    "1a1a7c9b27d0733b679eb6e2",
+    "01303360b406aea8fab0d93b",
+    "6f8092fcd76dc5696114333d",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "f513e243f3965c6d4f202bcf"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
