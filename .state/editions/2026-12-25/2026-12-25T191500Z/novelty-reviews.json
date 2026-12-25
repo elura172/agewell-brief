@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0724bc937ae6c056c9bf848c": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "mechanistic synthesis",
+      "reason": "Provides a precise biophysical breakdown comparing how trace metals (Cu, Fe, Zn) distinctly trigger specialized cell-death pathways (ferroptosis vs cuproptosis vs indirect metallothionein suppression) despite sharing downstream ROS outcomes.",
+      "angle": "Beyond generalized oxidative stress: detailed breakdown of how copper-driven cuproptosis differs biophysically from iron-driven ferroptosis in organ toxicity.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "incremental clinical observation",
+      "reason": "Addresses the ongoing debate surrounding Menopausal Hormone Therapy (MHT) and cognitive outcomes, but offers a null observational correlation without exposing a novel biological mechanism.",
+      "angle": "Why timing estrogen therapy at menopause fails to alter long-term dementia trajectories in observational cohorts.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Standard observational sleep-duration finding with generic lifespan framing; lacks explicit cellular or metabolic pathways.",
+      "angle": "The 6.4 to 7.8 hour sleep sweet-spot for healthy longevity.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "meta-analysis null result",
+      "reason": "Systematic review examining gut metabolite TMAO and cognitive decline, but concludes with very low certainty evidence and conflicting cross-sectional vs prospective cohort data.",
+      "angle": "Why gut-derived TMAO remains an unproven biomarker for incident dementia despite cross-sectional correlations.",
+      "mode": "agent"
+    },
+    "0754a4b0eac43d68440531de": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "supplement formulation trial",
+      "reason": "Open-label decentralized trial evaluating a multi-ingredient blend for menopausal sleep disturbance; vulnerable to high placebo effect without mechanistic depth.",
+      "angle": "Evaluating multi-ingredient GABA and SAMe supplementation for perimenopausal sleep and cognitive function.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "repetitive topic / low detail snippet",
+      "reason": "Title-only submission covering the well-established link between early-stage Alzheimer's disease and circadian rhythm breakdown. Also overlaps heavily with existing historical coverage.",
+      "angle": "How circadian rhythm fragmentation signals pre-symptomatic Alzheimer's pathology.",
+      "mode": "agent"
+    },
+    "9842fb8971ff5218cb31fbaa": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "unusual result / comparative biophysics",
+      "reason": "Tests realistic low-dose microplastic exposure combined with intestinal inflammation in vivo, directly benchmarking three common biotic interventions and demonstrating probiotic superiority over sodium butyrate in restoring gut-liver redox balance.",
+      "angle": "Microplastics at real-world intake levels interact with colitis to drive systemic inflammation—and live probiotics beat sodium butyrate in reversing the damage.",
+      "mode": "agent"
+    },
+    "6850f39e60997728d7fc44bb": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "frontier methodology / biophysical mechanism",
+      "reason": "Uses dynamic proteomics and heavy water labeling to demonstrate that muscle cell synchronisation specifically controls the fractional synthesis rates of structural proteins like filamin A and tropomyosin 4.",
+      "angle": "How skeletal muscle clocks select which structural proteins to repair throughout the 24-hour cycle.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "out of scope engineering",
+      "reason": "Telecommunications and visible light communication engineering; zero biological, health, or aging relevance.",
+      "angle": "Deep learning frameworks for massive MIMO optical wireless networks.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "0724bc937ae6c056c9bf848c",
+    "9842fb8971ff5218cb31fbaa",
+    "6850f39e60997728d7fc44bb"
+  ],
+  "held_back": [
+    "eee9bb6cf5e05df24f2d2400",
+    "d4018a08049e4ccb1eeedfee",
+    "741d3ae6017a9d659b19814c",
+    "0754a4b0eac43d68440531de",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906"
+  ],
+  "mode": "agent"
+}

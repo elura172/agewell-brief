@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "6850f39e60997728d7fc44bb",
+    "study_type": "In vitro cell culture study",
+    "key_claims": [
+      "Dexamethasone synchronisation of C2C12 myotubes resulted in a 9.7% higher protein-mass-weighted fractional synthesis rate across 149 consistently quantified proteins at the 40-44 h window compared to non-synchronised myotubes, while no significant difference was observed at the 24-28 h window.",
+      "Multiple-testing correction identified five significant interactions in a sub-analysis of 63 proteins quantified using high-intensity peptide features, specifically highlighting filamin A, myosin regulatory light chain 12B, and tropomyosin 4.",
+      "Exploratory functional analysis demonstrated that cytoskeletal and contractile proteins displayed a distinct synthesis response, shifting from a lower median protein-specific synthesis rate at 24-28 h to a higher rate at 40-44 h post-synchronisation.",
+      "Weak correlations were found between protein synthesis rates and overall protein abundance responses."
+    ],
+    "limitations": [
+      "The research was conducted exclusively in vitro using differentiated mouse C2C12 myotubes and may not directly reflect in vivo skeletal muscle physiology.",
+      "No individual protein synthesis interactions retained statistical significance after multiple-testing correction within the broader dataset of 334 proteins.",
+      "Analysis was restricted to two specific 4 h time windows (24-28 h and 40-44 h) post-synchronisation."
+    ],
+    "what_not_to_say": [
+      "Do not claim that circadian synchronisation improves human muscle growth, athletic performance, or clinical muscle recovery.",
+      "Do not assert definitive circadian control over all individual muscle proteins given the lack of statistically significant individual protein interactions in the full 334-protein dataset after correction.",
+      "Do not imply causal health outcomes or human dietary/exercise timing recommendations based on these cell culture findings."
+    ],
+    "confidence": "moderate"
+  }
+]
