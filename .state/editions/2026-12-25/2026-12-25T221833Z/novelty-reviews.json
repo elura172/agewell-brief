@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0724bc937ae6c056c9bf848c": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "mechanism",
+      "reason": "While it detail-maps distinct cellular pathways (Fenton chemistry for iron vs cuproptosis for copper), it is a broad theoretical literature review without a novel primary empirical discovery.",
+      "angle": "How metal-specific cell death pathways (ferroptosis vs cuproptosis) distinctively damage aging tissue.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "unusual result",
+      "reason": "Provides a practical update on the 'critical window hypothesis' for MHT and dementia risk, but lacks novel biophysical or molecular mechanism details in the summary.",
+      "angle": "Re-evaluating the 'window of opportunity': Why midlife hormone therapy falls short on dementia prevention.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "A meta-analysis showing weak, low-certainty epidemiological correlations between circulating TMAO and cognitive decline without new mechanistic validation.",
+      "angle": "Evaluating TMAO as a microbiome-derived marker for cognitive aging.",
+      "mode": "agent"
+    },
+    "0754a4b0eac43d68440531de": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "change in practice",
+      "reason": "Tests a multi-ingredient commercial supplement mixture using open-label patient-reported outcomes (PROMIS/PSQI) without mechanistic biomarkers or blinded control.",
+      "angle": "Dissecting multi-neurotransmitter botanical supplements for postmenopausal sleep disturbance.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "irrelevant population",
+      "reason": "Agricultural study on microplastics and heavy metal toxicity in cucumber seedlings; lacks human healthspan or aging relevance.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "recycled topic",
+      "reason": "Duplicate topic of an old paper (2023) without actionable content or detailed text provided in the entry.",
+      "angle": "Early sleep-wake rhythm disruptions as clinical heralds of Alzheimer's disease.",
+      "mode": "agent"
+    },
+    "9842fb8971ff5218cb31fbaa": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "mechanism",
+      "reason": "Examines a low-dose, environmentally realistic microplastic exposure model and pinpoints how a specific probiotic combination blocks microplastic-induced SOD/CAT imbalance, 8-OHdG oxidative DNA damage, and inflammatory cytokines.",
+      "angle": "Probiotic intervention against dietary microplastics: Restoring intestinal redox balances and systemic inflammation.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "irrelevant field",
+      "reason": "Telecommunications biophysics paper focused on optical wireless networks, industrial IoT, and MIMO channel estimation.",
+      "angle": "None",
+      "mode": "agent"
+    },
+    "925da72f79a46d9714a832c4": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "frontier technology",
+      "reason": "Demonstrates real-time parietal fNIRS neurofeedback to train intrinsic brain activity and modify executive response strategies during erratic vigilance tasks.",
+      "angle": "Self-regulating brain waves: How real-time fNIRS neurofeedback reshapes executive control and prevents attention lapses.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "9842fb8971ff5218cb31fbaa",
+    "925da72f79a46d9714a832c4"
+  ],
+  "held_back": [
+    "0724bc937ae6c056c9bf848c",
+    "eee9bb6cf5e05df24f2d2400",
+    "741d3ae6017a9d659b19814c",
+    "0754a4b0eac43d68440531de",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906"
+  ],
+  "mode": "agent"
+}
