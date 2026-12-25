@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "3b5bab57a5c4df82bccb0392": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "This is a standard systematic review and network meta-analysis examining Vitamin D paired with additional nutrients or exercise for sarcopenia. While moderate evidence supports added nutrients for appendicular skeletal muscle mass and sit-to-stand performance, the broad intervention cocktail lacks a precise, novel cellular or biophysical mechanism.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "d6b0b76dc640d955f846f07b": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant_physiology",
+      "reason": "Focuses strictly on heavy metal toxicity responses in the plant Dittrichia viscosa, which has no relevance to human aging, longevity, or clinical biophysics.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "null_finding",
+      "reason": "Reports a null clinical observation regarding menopausal hormone therapy and long-term dementia risk. While relevant to clinical practice, it lacks molecular or biological mechanism details in the summary and covers a highly retreaded epidemiological debate.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "A high-level summary of observational sleep duration data (6.4–7.8 hours) linked to healthy aging. It lacks biological pathway detail and repeats generic lifestyle guidance.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "Systematic review on TMAO and cognitive impairment showing very low certainty of evidence and inconsistent prospective findings. The absence of clear prospective causation or new physiological mechanisms makes it a weak candidate.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical_toxicology",
+      "reason": "Investigates microplastic and cadmium co-exposure in cucumber seedlings. Irrelevant to human biophysics, healthspan, or clinical aging.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "dated_publication",
+      "reason": "Represents an older 2023 paper on circadian/sleep dysfunction in early Alzheimer's without new experimental detail provided in the snippet.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "ce48a73d2cddca3f9a3b4b49": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "narrative_review",
+      "reason": "A clinical narrative review covering standard diagnostic workflows (FEES, VFSS) and management for dysphagia across various neuromuscular diseases. It lacks a novel biophysical discovery or mechanistically distinct angle for general healthy aging.",
+      "angle": "Find the specific change or consequence.",
+      "mode": "agent"
+    },
+    "f4555bebc6727ec1bd3e9210": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "theoretical_framework",
+      "reason": "Presents a novel neurobiological framework translating animal models of environmental enrichment (complexity, novelty, voluntary activity, predictability) to pediatric neurodevelopmental co-morbidities (ASD/ADHD), detailing intracortical circuit modulation.",
+      "angle": "How translating rodent environmental enrichment parameters—specifically calibrated challenge and predictable novelty—provides a circuit-level mechanism for non-pharmacological neurodevelopmental interventions.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "f4555bebc6727ec1bd3e9210"
+  ],
+  "held_back": [
+    "3b5bab57a5c4df82bccb0392",
+    "d6b0b76dc640d955f846f07b",
+    "eee9bb6cf5e05df24f2d2400",
+    "d4018a08049e4ccb1eeedfee",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "ce48a73d2cddca3f9a3b4b49"
+  ],
+  "mode": "agent"
+}

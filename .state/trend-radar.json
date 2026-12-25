@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:20:36.143788+00:00",
+  "generated_at": "2026-12-25T02:53:04.522179+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
     {
@@ -136,7 +136,7 @@
       "topic": "affairs agency elderly healthy kaua offering programs",
       "headline": "Kauaʻi Agency on Elderly Affairs offering healthy aging programs - Kauai Now",
       "category": "general wellness",
-      "score": 17.82,
+      "score": 17.35,
       "mention_count": 2,
       "source_count": 2,
       "sources": [
@@ -161,6 +161,38 @@
           "published": "Thu, 24 Dec 2026 10:03:00 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "care framework healthy improving",
+      "headline": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity - Frontiers",
+      "category": "general wellness",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Dartmouth Geisel School of Medicine",
+        "Frontiers"
+      ],
+      "newest": "2026-11-23T14:04:22+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Healthy Aging: A Framework for Improving Care of Older Adults - Dartmouth Geisel School of Medicine",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjVYSWZGNUI5c21McnlEeExjdUcyRUZJUkZRemMzNGpmRm95NmpaZVI5U2JmMWFlTW51NXlqbmRLVmVKNzhkRVRkLTh3UmlnYUlkMUxIRzhYcFVrS1I4VkVGLTZhM2l5aFhnemRDX0t5UXBJZC1lUkpEdEFvM05oOHhRc1Z3RFViaTc2ODM2OHhRZkh6bXhObVhhRk1lN3BiczFxTEpR?oc=5",
+          "source": "Dartmouth Geisel School of Medicine",
+          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
+        },
+        {
+          "title": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWw4VURqcm1xS0REMFY0VVNEb29VNzJEVzA2SXlLQ3VDbV9zMlVzS2c1eFNhN1RLcXdubXpKLVFEQWQ1dHlJdVR5YlZYeEx6akxsN3FzTGJXcERJcE03M3dlaTRKTy1jTGcweDIzSkFrMFFEQkR2aW1jSzFEWEFMY0ljTHUyMklxaWlF?oc=5",
+          "source": "Frontiers",
+          "published": "Mon, 23 Nov 2026 14:04:22 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
         }
       ]
     },
@@ -358,14 +390,14 @@
     },
     {
       "topic": "everything experts know need",
-      "headline": "What older adults need to know before taking a GLP-1 medication to lose weight - WPSD Local 6",
+      "headline": "What older adults need to know before taking a GLP-1 medication to lose weight - CNN",
       "category": "general wellness",
       "score": 14.0,
       "mention_count": 2,
       "source_count": 2,
       "sources": [
-        "Fortune",
-        "WPSD Local 6"
+        "CNN",
+        "Fortune"
       ],
       "newest": "2026-07-01T07:00:00+00:00",
       "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
@@ -379,9 +411,9 @@
           "category": "general wellness"
         },
         {
-          "title": "What older adults need to know before taking a GLP-1 medication to lose weight - WPSD Local 6",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS1o1eFRtUzR4MXlIYmw3dEx5U2RWTEZjbXZlRGk0aWRXMkp4Y3M2V2N2OFJQT2xmZzJxc3otdWUzRndfRG1OM3ZrMUJKNDRfNVY2d3RYMVV0bmIwSkV5N2Q3elFpUkJ0TE1Menlsejh1T29PMGc0YVpTZV84S2ExUVdlZWR4VDcyTEFVUENrVUd4ZzdMUjRKSWRHb21XbktjVnpuc0dXRGZNcGtnYTFXZDVjaWVuTUtKT2I0bHlydmkxdktHMmFqYzVxT2tDVDZVSENqSEhKTkZmZ2tJRnk1NVE3SUdfUlVPbzlsR3dpWWJxdw?oc=5",
-          "source": "WPSD Local 6",
+          "title": "What older adults need to know before taking a GLP-1 medication to lose weight - CNN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ablYyZ0lwWTByWFFEY3FyNERNR01yR1Fkb1lWeEIyV08tTTBYWkRPZnYzV0hxc2haMGFRbWNaQWtTeTBOQzFMOThtV1EtODVaQ3lxVkd4cnZiUkl6cDhEdTZMaWhITklyTnUzN0dXVFRWVlM3aFE?oc=5",
+          "source": "CNN",
           "published": "Wed, 01 Jul 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
@@ -579,7 +611,7 @@
       "topic": "capacity intrinsic linked social support",
       "headline": "Social Support Linked to Intrinsic Capacity in Older Adults With HIV - Bioengineer.org",
       "category": "general wellness",
-      "score": 10.56,
+      "score": 10.08,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
@@ -602,7 +634,7 @@
       "topic": "changes mental",
       "headline": "How Mental Health Changes in Old Age - The New York Times",
       "category": "general wellness",
-      "score": 8.21,
+      "score": 7.74,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
@@ -616,29 +648,6 @@
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX3FJeUI4YmFXOGJjdjZtR1lJNjMwZGN2cUNMS1BEZnJIY0hhTG1maV9ManFjemRuaWFMdFAtclJVQ011d1E3SWdxVGl5S3NZdERIcWdFSC16N3dHekRUOWVBcGtwd001Snp1V0V0MDVuVnpnTVByVE1sRzFlNVgyRzJJOXFRMTZMdVM2YTBncw?oc=5",
           "source": "The New York Times",
           "published": "Wed, 23 Dec 2026 10:00:22 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "care framework healthy improving",
-      "headline": "Healthy Aging: A Framework for Improving Care of Older Adults - Dartmouth Geisel School of Medicine",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Dartmouth Geisel School of Medicine"
-      ],
-      "newest": "2026-09-17T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Healthy Aging: A Framework for Improving Care of Older Adults - Dartmouth Geisel School of Medicine",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjVYSWZGNUI5c21McnlEeExjdUcyRUZJUkZRemMzNGpmRm95NmpaZVI5U2JmMWFlTW51NXlqbmRLVmVKNzhkRVRkLTh3UmlnYUlkMUxIRzhYcFVrS1I4VkVGLTZhM2l5aFhnemRDX0t5UXBJZC1lUkpEdEFvM05oOHhRc1Z3RFViaTc2ODM2OHhRZkh6bXhObVhhRk1lN3BiczFxTEpR?oc=5",
-          "source": "Dartmouth Geisel School of Medicine",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
         }
@@ -944,23 +953,23 @@
       ]
     },
     {
-      "topic": "brain helping omega supplement take your",
-      "headline": "The omega-3 supplement you take may not be helping your brain - CNN",
+      "topic": "boost exercise memory skills thinking your",
+      "headline": "Exercise can boost your memory and thinking skills - Harvard Health",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "CNN"
+        "Harvard Health"
       ],
-      "newest": "2026-06-18T07:00:00+00:00",
+      "newest": "2026-04-17T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "The omega-3 supplement you take may not be helping your brain - CNN",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYU5DWWlpSGlYZ29mbzJkZmhUOGY5bGlvU2VwNTFUUFJMQ2ZQRjh4SEtXWWNSZ1lMS2tXVFhkMTV5SnN0MWI3b3h4Tl84VG1oX3U0amViTndpYTRQMm5oVS1kLWY0Vjd6RERYVEtlYml3V0J3WGNsU0FvLUx2MnQ1UV80ZUpjUjg?oc=5",
-          "source": "CNN",
-          "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "title": "Exercise can boost your memory and thinking skills - Harvard Health",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmd0V3dLY2FxdmNwVmNxUFZXLUJDT3JxRjNYQ2lYNGRCQ29RVlhtTzJqN3BlUnNsWUZuNnVCZ2FOX1pWQ29hcVNFRDJTaVB0T1lhNjNlclItWGlIYzZQQzM2RGhSdlhUbzNmVmREelN6QWVhQ0JtVjBaUGt4Q1NYRE1IYm1JZVZjcWpXUU9ZVWhLOFJIWWNtQTh3?oc=5",
+          "source": "Harvard Health",
+          "published": "Fri, 17 Apr 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
         }
@@ -1749,29 +1758,6 @@
       ]
     },
     {
-      "topic": "axis brain cognitive creatine exercise impact muscle narrative physical review supplementation",
-      "headline": "Creatine supplementation and exercise in aging: a narrative review of the muscle–brain axis and its impact on cognitive and physical health - Frontiers",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Frontiers"
-      ],
-      "newest": "2026-01-11T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Creatine supplementation and exercise in aging: a narrative review of the muscle–brain axis and its impact on cognitive and physical health - Frontiers",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0t1Z3YtbGNtV2s3VTdhUjVzQllsUjhmLXpyNzZsR3FWZUROZFRUQUpnSFRwX3hWNEhhUGNXVjB6d0R6OEMzSGpQeUpTXzl5UzdhUkI5UnR4UndEYTJ3UmhWTmlSSnFaT3FtWkdjNEhrcTA4UnBDSWJ5TW9VRzVSTXhFN1pGU3drTXh6NTNDOA?oc=5",
-          "source": "Frontiers",
-          "published": "Sun, 11 Jan 2026 08:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "down really slow supplements they",
       "headline": "NAD+ Supplements: Can They Really Slow Down Aging? - Cleveland Clinic Health Essentials",
       "category": "general wellness",
@@ -1841,6 +1827,52 @@
       ]
     },
     {
+      "topic": "ageing biological current dietary evidence healthy nucleotides rationale",
+      "headline": "Dietary nucleotides and healthy ageing: biological rationale and current evidence - Frontiers",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Frontiers"
+      ],
+      "newest": "2026-10-16T23:19:40+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Dietary nucleotides and healthy ageing: biological rationale and current evidence - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFhMR2ktYldXOEllZlI2T3pLakJhNWNmNEZDbndnY0J3a0k0VjlRdU9QQld0dVlTb21IZUg3aXpVZEZqSzZGOTNvTE1oRFcwNlBoOW1ySTNlM0RkUmhsR1oxTmR4eldKT0FsSkptdFlZOVNSOFFralBtTl9sRGJRYzlOVGF6ZG5sazJsQ2xRNA?oc=5",
+          "source": "Frontiers",
+          "published": "Fri, 16 Oct 2026 23:19:40 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "brain into supplements",
+      "headline": "Don't buy into brain health supplements - Harvard Health",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Harvard Health"
+      ],
+      "newest": "2026-02-20T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Don't buy into brain health supplements - Harvard Health",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzBESS1OLVpOSWg5WjIwM29mN3p1cUxoTjZzTWQ0RWFYWjJSUVRpZ3ZoLWI2VGRuZFFsZWZNRUtOc1JJUTBYYXJLcWk0SkkwTldMQXVVajhnZlo0NW9oV3htMXd4elE4M1NEV0JOTlhHV2FrUXI4cHZKdmpqRmhOa1N3VGREWkhX?oc=5",
+          "source": "Harvard Health",
+          "published": "Fri, 20 Feb 2026 08:00:00 GMT",
+          "seed": "dietary supplements",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
       "topic": "dietitian dioxide evidence explains food nutritionist registered safe silicon",
       "headline": "Is Silicon Dioxide Safe in Food? A Registered Dietitian Nutritionist Explains the Evidence - Verywell Health",
       "category": "general wellness",
@@ -1860,52 +1892,6 @@
           "published": "Fri, 03 Jul 2026 07:00:00 GMT",
           "seed": "dietary supplements",
           "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "between comprehensive interactions medications nutritional pharmacological prescription review supplements",
-      "headline": "Pharmacological Interactions Between Nutritional Supplements and Prescription Medications in Older Adults: A Comprehensive Review - Cureus",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Cureus"
-      ],
-      "newest": "2025-05-15T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Pharmacological Interactions Between Nutritional Supplements and Prescription Medications in Older Adults: A Comprehensive Review - Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOUhNeHN6MFM3SndkbTJJLTdmaUh6YVVTdk5GaEllZV82bFhNRmU0WWd2Wm9nTDNSRGw5UTRmX3lLdU40QkpDd0JNX053NjBVa3g0dWlrZGxHeUFyWFBXY0RybkhVTmd4aFB2RFhxMHhoYWVmRDNTdEJDWFQtcExtQkVpejZtbG1UbUdHZE5tblNnZ0pjRW1UbU8wUVRHZmdoNnlzWU9IRGpWVzJ4ekd2VWN4eDdaaFFESS1URlA2N1hNRndubEEzaVp2N0lpT3hONmFRT2dvcWhhYmJvcE1ER0R2bENIbXZ2cHdkRDdjM1lYQ2tMMTJVLXA0VQ?oc=5",
-          "source": "Cureus",
-          "published": "Thu, 15 May 2025 07:00:00 GMT",
-          "seed": "dietary supplements",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
-      "topic": "across architecture biology brain dementia pathways phenotype physiology risk sleep specific",
-      "headline": "Sleep physiology and the biology of brain aging: phenotype-specific pathways across the dementia risk architecture - Frontiers",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Frontiers"
-      ],
-      "newest": "2026-11-16T16:00:24+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Sleep physiology and the biology of brain aging: phenotype-specific pathways across the dementia risk architecture - Frontiers",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3BsVVZCNGhrZ0ZBUVota2hCbjRjbFhTMWVQaDNLVjZIeFdFVUp6NXFRVVpwME9tYm5fLTR0RHVwVnFoaWg5bEdXWjdDUUVpSXM3UzBXWUt1MDlRUGJrOWtHN0tkdG9hQ1dMdHFNbktJdVZvaDhfTmdUT2NhODRSdkdHdnNWMXBDaFB3d05aUEh6cVZxQzdkWWk4UlM?oc=5",
-          "source": "Frontiers",
-          "published": "Mon, 16 Nov 2026 16:00:24 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
         }
       ]
     },
@@ -1979,29 +1965,6 @@
       ]
     },
     {
-      "topic": "dementia less move nearly poorly risk show sleep twice",
-      "headline": "Older adults who move less and sleep poorly show nearly twice the dementia risk - Medical Xpress",
-      "category": "brain health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Medical Xpress"
-      ],
-      "newest": "2026-12-07T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Older adults who move less and sleep poorly show nearly twice the dementia risk - Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5X3RQcWlfY1ZicVlvMmN1TWZyYnBiUURNMmU1Ql9ObHZRRzMtZGhqd3I0QmhmbmoyNWpRckdxVXJKWl9ra1FzSExzNG9QQzNHaFZKZ2E1YWpzb05WUmZham4tYVpkQ0ZxZ2JpSXVWcE5DUEpzQm1jMzZwcEc?oc=5",
-          "source": "Medical Xpress",
-          "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
       "topic": "activity biological commercial digital longitudinal phenotyping rhythms using wearables",
       "headline": "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables - Nature",
       "category": "brain health",
@@ -2019,6 +1982,29 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSmpGelZrMmVVWEZLcFZHSHZLNkZzMGZxRGNjbDZwWFdVM0hNR1NydnFHcEx4cG5UZG1yU2RSZzJzLW1xLWFBaEE3UVQxXzg4VjhyZXAyRjl5WXJfUlNv?oc=5",
           "source": "Nature",
           "published": "Sat, 22 Aug 2026 07:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "dementia less move nearly poorly risk show sleep twice",
+      "headline": "Older adults who move less and sleep poorly show nearly twice the dementia risk - Medical Xpress",
+      "category": "brain health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Xpress"
+      ],
+      "newest": "2026-12-07T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Older adults who move less and sleep poorly show nearly twice the dementia risk - Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5X3RQcWlfY1ZicVlvMmN1TWZyYnBiUURNMmU1Ql9ObHZRRzMtZGhqd3I0QmhmbmoyNWpRckdxVXJKWl9ra1FzSExzNG9QQzNHaFZKZ2E1YWpzb05WUmZham4tYVpkQ0ZxZ2JpSXVWcE5DUEpzQm1jMzZwcEc?oc=5",
+          "source": "Medical Xpress",
+          "published": "Mon, 07 Dec 2026 08:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
         }
@@ -2301,29 +2287,6 @@
       ]
     },
     {
-      "topic": "device extending promising results sleep suggests tactile time total wearable",
-      "headline": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "PsyPost"
-      ],
-      "newest": "2026-07-18T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjh5Qm5oTWdIQS1MY1VfX1BtakVKSFdsTFVUcndic2Zxa2VocmJNVF81cTgwZ08zanh4UHVSMTdjR0t0ckY3T3NOdHZiTDVoUF9Pcjk2LWpwMjRGTk12bXZBRVZsb2lya2J1djdWaGQySXYtRE9DcHRoNFhVM25jNDdXbjZKZ2U4bjJ5dko0S1RNZzZ0aS1tdGVtTW9yTnM3MTVZYzk0dFNyTHFS?oc=5",
-          "source": "PsyPost",
-          "published": "Sat, 18 Jul 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "digital ecosystem interventions into microbiome mood neuroimmune precision signals sleep translating twin",
       "headline": "AI digital-twin ecosystem translating gut-microbiome–neuroimmune signals into precision sleep–mood interventions - Frontiers",
       "category": "sleep health",
@@ -2341,6 +2304,29 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSV9uVzdVS2tMX21ZZWJKUERmaWhfRkVsZUR0emJMa09ZeEpSU2wwQVhNVk9DZ0FEQUdrNE9xM0x5bExIdy1ldi0tVkkwWU1iYlBxZmpDWTJfbmVxdlhjSTREMWR0bVpIdWNOWjlkZTZTQzZCUk1RUkxUMC1CNTVvam14RFBZdmNlb3BjUDQ2WktCQQ?oc=5",
           "source": "Frontiers",
           "published": "Wed, 25 Mar 2026 20:01:01 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "device extending promising results sleep suggests tactile time total wearable",
+      "headline": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "PsyPost"
+      ],
+      "newest": "2026-07-18T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjh5Qm5oTWdIQS1MY1VfX1BtakVKSFdsTFVUcndic2Zxa2VocmJNVF81cTgwZ08zanh4UHVSMTdjR0t0ckY3T3NOdHZiTDVoUF9Pcjk2LWpwMjRGTk12bXZBRVZsb2lya2J1djdWaGQySXYtRE9DcHRoNFhVM25jNDdXbjZKZ2U4bjJ5dko0S1RNZzZ0aS1tdGVtTW9yTnM3MTVZYzk0dFNyTHFS?oc=5",
+          "source": "PsyPost",
+          "published": "Sat, 18 Jul 2026 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2387,29 +2373,6 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjhoSEFlbFJoQmE1TEFGR0g5ZVhETHZVZXJJMUxZUlZlYU9aTEtyV05NV0lLR3duM1dHSVdtNFVZUGJZZC1ldWFCRmtFdkZ1WGRlQXdkZ294dmZYUGZxSlZ0bFRuVERvMW9xcndqMC1VVjVuX2pNNlZ2Vm1OV0lhVlVJcUJFcHpNbWZ1aVNOdUlkQXRNbmRvcGcteFBlcDhKOHFPM2NzNFZxbHZ3Q05UVmZCNA?oc=5",
           "source": "Mintz",
           "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "anti benefits fight inflammation longevity",
-      "headline": "GLP-1 Anti-Aging and Longevity Benefits: A Way to Fight Inflammation? - Healthline",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Healthline"
-      ],
-      "newest": "2026-06-29T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "GLP-1 Anti-Aging and Longevity Benefits: A Way to Fight Inflammation? - Healthline",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkpCODF1RHNmcGNYVEN2T2xFUldlQlA3RUR5VXc5TG00eTB5NkYzRGRxeF84b0tJM2NMVjhTdTg1YVZIZXBuelpUNkVDZ3pGTDJZT184Y2JHQTh4ek1iUjhsbF9sNlY5eHktRTQ2czhlQXlvdTNVRjVqTTd5blJUSzBjYjF2Zw?oc=5",
-          "source": "Healthline",
-          "published": "Mon, 29 Jun 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2508,29 +2471,6 @@
       ]
     },
     {
-      "topic": "2026 biohacks habits healthy matter more proven survey than that",
-      "headline": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - Health US News",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health US News"
-      ],
-      "newest": "2026-09-01T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - Health US News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2lTQXhFVC1kTnBFZUduX3RSUFdrWHhfWVYwcVJheHVyYkFhdHVVTTNOYWlLSUlzUktNODcwRm04a05kUkducUc2c1NuZUliUWloSzhkOXBRdW5QWjhhS0VJWEhKUWFuM1lJd2tEZVVlQVZWVWtfUXl6X3NtUkdLYzFwS1hTQnU4eDNZV2JGeUdjd29aSlNzNzNjLVR0c2wwczR1LXVlQ3VlcDdlYWRsaWVaUV9BM3c?oc=5",
-          "source": "Health US News",
-          "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "alzheimer clues daily dogs dose drugs high hits loss medicare offer record show signs slowing support weight",
       "headline": "Daily Dose: Medicare-for-All support hits record high, weight-loss drugs show signs of slowing aging and dogs offer new clues to Alzheimer's - 9News",
       "category": "metabolic health",
@@ -2554,6 +2494,29 @@
       ]
     },
     {
+      "topic": "2026 biohacks habits healthy matter more proven survey than that",
+      "headline": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - Health US News",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Health US News"
+      ],
+      "newest": "2026-09-01T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "2026 Healthy Aging Survey: 5 Proven Habits That Matter More Than Biohacks - Health US News",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2lTQXhFVC1kTnBFZUduX3RSUFdrWHhfWVYwcVJheHVyYkFhdHVVTTNOYWlLSUlzUktNODcwRm04a05kUkducUc2c1NuZUliUWloSzhkOXBRdW5QWjhhS0VJWEhKUWFuM1lJd2tEZVVlQVZWVWtfUXl6X3NtUkdLYzFwS1hTQnU4eDNZV2JGeUdjd29aSlNzNzNjLVR0c2wwczR1LXVlQ3VlcDdlYWRsaWVaUV9BM3c?oc=5",
+          "source": "Health US News",
+          "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
       "topic": "associations between healthy lifestyle multimorbidity socioeconomic status",
       "headline": "Associations Between Socioeconomic Status, Healthy Lifestyle, and Multimorbidity in the US - The American Journal of Managed Care",
       "category": "metabolic health",
@@ -2571,6 +2534,29 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjBWUDFzOHNGRUJVOGhSQjVvZUJMYlk5Z0tVYWlIY2dJR0xBWXhsRFV4ampQa2JzY3l5V2g3d1dwVU02WElJZFR2VExIdjdDSndkM2V1aW5vcDBBYjkySjFfOW5wQllvWDBRMFU2QkxJbm1tYWYzWWhvUkI5ZVhuWnRGVUF1TExfMTQ4Z2lXWnFOME56dFBlVEUxMVVxYm4tZjkwZkZJSkdLOEtTdnJ0Q2hsS1Y?oc=5",
           "source": "The American Journal of Managed Care",
           "published": "Fri, 05 Jun 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "americans drugs experts medicare millions safety specific standards starting under without",
+      "headline": "Millions of Older Americans Are Starting GLP-1 Drugs Under Medicare Without Age-Specific Safety Standards, Experts Say - Medical Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Daily"
+      ],
+      "newest": "2026-07-24T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Millions of Older Americans Are Starting GLP-1 Drugs Under Medicare Without Age-Specific Safety Standards, Experts Say - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NLVWJrMEoyNUtZQlRoR2ZPbTVOWlltTS1iamswc1ZUaWVGV3Nhak5mWHA0eHJINW9mbFVVRzZsaTNhM0NEN3NVLVp0ZDFaNmlvNGROdk5sQ05NS2tGZzFieUItLVAzTkZIY2M0bkdnQ2VISjJJbzczMTQtMkd5anczQldkVWJqLWNrY3YwX0dJR0FvTGpKOXRGeC1DSHhxOC03UmZLbm44V0I1WUw4?oc=5",
+          "source": "Medical Daily",
+          "published": "Fri, 24 Jul 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
