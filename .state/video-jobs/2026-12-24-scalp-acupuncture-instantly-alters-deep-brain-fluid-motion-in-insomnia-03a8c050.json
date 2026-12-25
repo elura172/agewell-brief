@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Scalp Acupuncture Instantly Alters Deep Brain Fluid Motion in Insomnia. A 15-minute needle insertion at the crown of the head triggered an immediate increase in an MRI metric of brain water diffusion. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.2052286",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 495
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
