@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "0724bc937ae6c056c9bf848c": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "mechanistic synthesis",
+      "reason": "Provides a precise biophysical breakdown comparing upstream triggers across metal toxicity pathways, contrasting iron-driven ferroptosis and Fenton chemistry against copper-driven cuproptosis and mitochondrial proteotoxicity.",
+      "angle": "How distinct metal-redox pathways trigger cuproptosis versus ferroptosis in multi-organ aging",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "null finding",
+      "reason": "Re-examines the timing hypothesis of menopausal hormone therapy and dementia risk without offering a novel biological mechanism or definitive new clinical direction.",
+      "angle": "Why peri-menopausal hormone timing fails to show a clear protective benefit against dementia",
+      "mode": "agent"
+    },
+    "d4018a08049e4ccb1eeedfee": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Generic U-shaped sleep duration observation without any concrete biophysical or cellular mechanism explored.",
+      "angle": "Optimal sleep windows and longevity: what epidemiological data shows",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "systematic review with low evidence",
+      "reason": "Meta-analysis showing inconclusive/very low certainty evidence for circulating TMAO and cognitive decline, lacking novelty or strong mechanistic clarity.",
+      "angle": "Evaluating TMAO as a gut-derived cognitive biomarker: low certainty and high confounding",
+      "mode": "agent"
+    },
+    "0754a4b0eac43d68440531de": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "open-label intervention",
+      "reason": "Uncontrolled open-label trial of a proprietary multi-ingredient supplement blend (GABA, L-theanine, SAMe, Mg) reporting subjective patient outcomes without control comparisons or underlying pathway validation.",
+      "angle": "Evaluating multi-ingredient neurotransmitter supplements for perimenopausal sleep disturbance",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical / plant toxicology",
+      "reason": "Exclusively covers agricultural plant physiology (cucumber seedlings) and microplastic/cadmium co-exposure with no relevance to human healthspan or aging.",
+      "angle": "Imaging microplastic and heavy metal translocations in plant tissues",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled narrative review",
+      "reason": "Broad 2023 paper outlining general sleep and circadian disruptions in early Alzheimer's disease without presenting a novel mechanism.",
+      "angle": "Circadian rhythm disturbances as early indicators in Alzheimer's progression",
+      "mode": "agent"
+    },
+    "fd1eb644c5753697944d5bd7": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "cross-sectional observational epidemiology",
+      "reason": "Small cross-sectional cohort analysis showing null overall association between diet scores and gait speed, with weak sex-stratified exploratory correlations.",
+      "angle": "Diet quality and physical performance metrics in South American older adults",
+      "mode": "agent"
+    },
+    "1a2f27f5efe914be08b99add": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "recycled overview",
+      "reason": "Older broad review paper covering well-established connections between sleep disorders and neurodegeneration.",
+      "angle": "Sleep fragmentation and circadian misalignment in neurodegenerative disease",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "0724bc937ae6c056c9bf848c"
+  ],
+  "held_back": [
+    "eee9bb6cf5e05df24f2d2400",
+    "d4018a08049e4ccb1eeedfee",
+    "741d3ae6017a9d659b19814c",
+    "0754a4b0eac43d68440531de",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "fd1eb644c5753697944d5bd7",
+    "1a2f27f5efe914be08b99add"
+  ],
+  "mode": "agent"
+}
