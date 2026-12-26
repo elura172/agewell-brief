@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: DNA Repair Deficiency Disrupts Sleep Architecture and Dulls Neural Electrical Power. Mice missing the DNA repair gene Xpg show disrupted sleep schedules and diminished brain wave power, revealing how genomic instability alters neurophysiology beyond normal aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773243v1?rss=1",
-  "trend": null,
+  "trend": {
+    "rank": 5,
+    "reader_visits": 7
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
