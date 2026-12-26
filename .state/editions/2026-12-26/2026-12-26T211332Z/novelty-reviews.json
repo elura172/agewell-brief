@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "null_epidemiological_result",
+      "reason": "Observational trial/review looking at menopausal hormone therapy and dementia risk without demonstrating or investigating a concrete neurobiological mechanism. Null associations in observational cohorts are common and lack mechanistic novelty.",
+      "angle": "Why midlife estrogen replacement fails to protect against late-life neurodegeneration: analyzing the window-of-opportunity hypothesis.",
+      "mode": "agent"
+    },
+    "c80a2625d40dcb5c1e5478d6": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "sports_nutrition_narrative_review",
+      "reason": "Exclusively focused on young athletes and sports recovery using non-alcoholic beer; lacks aging, biophysical, or longevity relevance.",
+      "angle": "Nutritional evaluation of non-alcoholic beer as a post-exercise rehydration fluid.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "meta_analysis_observational",
+      "reason": "Systematic review/meta-analysis of observational TMAO correlations with low certainty of evidence and no experimental biological pathway testing.",
+      "angle": "Evaluating circulating gut-microbiome metabolite TMAO as a candidate biomarker for vascular dementia.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_agricultural_toxicology",
+      "reason": "Focuses on microplastics and cadmium toxicity in cucumber seedlings; pure plant toxicology with no human aging or healthspan angle.",
+      "angle": "Imaging microplastic and heavy metal uptake pathways in crop seedlings using LA-ICP-MS.",
+      "mode": "agent"
+    },
+    "3fd7f00c8c867299f5255a2b": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "exploratory_clinical_supplement",
+      "reason": "Exploratory non-randomized trial evaluating a leucine and omega-3 oral supplement in metastatic cancer cachexia. Standard clinical nutrition parameters without a novel deep biophysical discovery.",
+      "angle": "Targeting cancer cachexia and muscle loss via leucine and omega-3 enriched medical nutrition.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "recycled_topic_stub",
+      "reason": "Extremely sparse record lacking detail, and the topic (circadian dysfunction in early Alzheimer's) overlaps heavily with already covered recent stories.",
+      "angle": "Circadian rhythm breakdown as an early indicator of neurodegenerative pathology.",
+      "mode": "agent"
+    },
+    "182393d19d83defe6c344bcb": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "rational_drug_design_biophysics",
+      "reason": "Presents specific rational chemical modification (replacing benzylidene with cycloalkylidene) to reduce electrophilic cytotoxicity while preserving catechol-based radical scavenging, supported by DFT modeling and rat liver microsomal lipid peroxidation assays.",
+      "angle": "Decoupling antioxidant potency from electrophilic toxicity: Synthetic catechol-thiazoles as targeted lipid peroxidation inhibitors.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "telecommunications_engineering",
+      "reason": "Pure engineering study on optical wireless communication and massive MIMO deep learning frameworks; entirely out of scope for biological aging and healthspan.",
+      "angle": "Deep learning frameworks for massive MIMO optical wireless networks.",
+      "mode": "agent"
+    },
+    "925da72f79a46d9714a832c4": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "cognitive_neuroscience_neurofeedback",
+      "reason": "Demonstrates parietal fNIRS neurofeedback altering executive control strategies during attention tasks, but tested in a general population cohort without targeted aging or biological mechanism focus.",
+      "angle": "Using fNIRS real-time parietal neurofeedback to train cognitive control and prevent vigilance decrements.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "182393d19d83defe6c344bcb"
+  ],
+  "held_back": [
+    "eee9bb6cf5e05df24f2d2400",
+    "c80a2625d40dcb5c1e5478d6",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "3fd7f00c8c867299f5255a2b",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906",
+    "925da72f79a46d9714a832c4"
+  ],
+  "mode": "agent"
+}
