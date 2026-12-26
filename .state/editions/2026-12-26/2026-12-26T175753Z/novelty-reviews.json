@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "null_result",
+      "reason": "Evaluates menopausal hormone therapy for long-term dementia risk, but yields a null result without uncovering a novel biological mechanism. Disconfirms a common belief, but lacks the mechanistic novelty required for selection.",
+      "angle": "Why hormone replacement therapy resolves acute menopausal symptoms without altering long-term neurodegenerative trajectories.",
+      "mode": "agent"
+    },
+    "c80a2625d40dcb5c1e5478d6": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "young_cohort_sports_nutrition",
+      "reason": "Focuses on non-alcoholic beer for post-exercise recovery in young athletes. Lacks any aging, longevity, or clinical healthspan application.",
+      "angle": "Evaluating non-alcoholic beer as a post-workout carbohydrate source in high-performance sports.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "observational_meta_analysis",
+      "reason": "A systematic review and meta-analysis of TMAO levels and cognitive decline with low certainty of evidence and prospective cohorts showing no clear association. Lacks a direct, proven mechanistic trial.",
+      "angle": "The weak, inconsistent link between gut-derived TMAO and clinical cognitive impairment.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant_agricultural_science",
+      "reason": "Examines microplastics and cadmium co-exposure in cucumber seedlings. It is a plant toxicology study with no relevance to human healthspan or aging biological pathways.",
+      "angle": "How laser ablation imaging tracks microplastic and heavy metal uptake in agricultural crop tissues.",
+      "mode": "agent"
+    },
+    "3fd7f00c8c867299f5255a2b": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "clinical_trial_exploratory",
+      "reason": "Explores an oral nutritional supplement enriched with leucine, omega-3s, and olive oil for advanced cancer patients. While clinically relevant to muscle preservation, the study relies on a non-randomized design with mostly historical controls.",
+      "angle": "Targeting cancer cachexia: How leucine- and omega-3-enriched formulas modulate muscle loss during active chemotherapy.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "recycled_topic",
+      "reason": "Title-only entry from 2023 on circadian/sleep rhythm disruption in early Alzheimer's. The relationship between sleep disruption and early AD pathology is widely covered and lacks fresh data here.",
+      "angle": "Circadian rhythm breakdown as an early diagnostic feature of Alzheimer's progression.",
+      "mode": "agent"
+    },
+    "182393d19d83defe6c344bcb": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "chemical_design_and_mechanism",
+      "reason": "Demonstrates rational design of alkylidene-hydrazinyl-thiazole catechol derivatives that alter singlet oxygen quenching and lipid peroxidation without generating electrophilic hydrazone toxicities. Outlines precise radical-scavenging biophysics.",
+      "angle": "Decoupling antioxidant potency from cytotoxicity: How replacing benzylidene groups preserves catechol radical-scavenging while reducing cellular toxicity.",
+      "mode": "agent"
+    },
+    "c83c785909689bfad1a21edb": {
+      "score": 75,
+      "decision": "commission",
+      "novelty_type": "immunological_mechanism",
+      "reason": "Longitudinal decade-long tracking of human CD8+ T cells reveals that long-term memory does not depend on a single constrained pathway. Instead, distinct mTORC1-driven effector trajectories coexist and narrow over decades to preserve immunological memory.",
+      "angle": "Decade-long cellular memory: How distinct CD8+ T cell trajectories converge to preserve adaptive immunity without exhausting memory pools.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "out_of_scope_engineering",
+      "reason": "A telecommunications and optical physics paper focused on indoor optical wireless communication and massive MIMO channel estimation. Completely outside the scope of biology or longevity.",
+      "angle": "Deep learning models for improving indoor visible light communication spectrum efficiency.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "182393d19d83defe6c344bcb",
+    "c83c785909689bfad1a21edb"
+  ],
+  "held_back": [
+    "eee9bb6cf5e05df24f2d2400",
+    "c80a2625d40dcb5c1e5478d6",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "3fd7f00c8c867299f5255a2b",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906"
+  ],
+  "mode": "agent"
+}
