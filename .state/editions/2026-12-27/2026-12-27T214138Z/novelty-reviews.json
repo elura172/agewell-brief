@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "72af861fdf612bd52d876955": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "broad review",
+      "reason": "This is a high-level literature review summarizing nearly 200 small-molecule AD candidates across well-known target pathways without presenting a single, novel empirical discovery or mechanistic breakthrough.",
+      "angle": "None. Lacks actionable focus for an individual study.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "null finding / familiar topic",
+      "reason": "Reports a null clinical result regarding menopausal hormone therapy and long-term dementia risk. While relevant, it largely re-enters a decades-long clinical debate without introducing a fresh biological mechanism.",
+      "angle": "Why peri-menopausal MHT fails to alter long-term neurodegenerative trajectories.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "meta-analysis / low certainty evidence",
+      "reason": "A meta-analysis showing weak, highly variable observational links between gut-derived TMAO and cognitive decline, concluding with very low certainty of evidence.",
+      "angle": "Reassessing TMAO as a systemic biomarker for brain health amidst contradictory human data.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant biology / agricultural contamination",
+      "reason": "Focuses on microplastics and heavy metal uptake in hydroponic cucumber seedlings. Fails basic relevance criteria for human aging and healthy longevity.",
+      "angle": "None relevant to human longevity.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "outdated article / stub title",
+      "reason": "Contains minimal abstract metadata for a paper published in 2023. Circadian disruption in early Alzheimer's is an established topic already covered extensively.",
+      "angle": "How early circadian rhythm breakdown heralds neurodegenerative protein accumulation.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "irrelevant field",
+      "reason": "A technical paper on massive MIMO optical wireless communication networks for indoor IoT positioning. Entirely outside the domain of biological aging or health.",
+      "angle": "None.",
+      "mode": "agent"
+    },
+    "b86607eb0bbde485b94c69ad": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "clinical risk stratification / physiological phenotyping",
+      "reason": "Identifies distinct preoperative biological profiles—specifically clustering subclinical inflammation, muscle depletion, and frailty—to predict post-surgical wound healing failure.",
+      "angle": "How pre-surgical immune-metabolic profiling flags older adults at high risk for catastrophic post-operative wound failures.",
+      "mode": "agent"
+    },
+    "4af0dd0c60d4423f615112e8": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational sleep association",
+      "reason": "Standard media report on U-shaped observational sleep duration correlations with biological aging clocks. Highly duplicate topic already well covered in recent archives.",
+      "angle": "The physiological upper and lower limits where sleep duration triggers epigenetic aging shifts.",
+      "mode": "agent"
+    },
+    "0287455b3c4fb20f81ee1d0b": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational sleep association",
+      "reason": "Repeats the same observational association between sleep duration extremes and biological aging markers. Highly redundant against recent titles.",
+      "angle": "Why cellular clock disruptions accelerate biological aging metrics during short or long sleep.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "b86607eb0bbde485b94c69ad"
+  ],
+  "held_back": [
+    "72af861fdf612bd52d876955",
+    "eee9bb6cf5e05df24f2d2400",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906",
+    "4af0dd0c60d4423f615112e8",
+    "0287455b3c4fb20f81ee1d0b"
+  ],
+  "mode": "agent"
+}
