@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "null_epidemiological_result",
+      "reason": "Observational data evaluating MHT and dementia risk without uncovering a new biological mechanism. The finding of no clear benefit is a familiar, ongoing clinical debate rather than a mechanistic breakthrough.",
+      "angle": "Why midlife estrogen therapy fails to alter late-life neurodegenerative trajectory in observational cohorts.",
+      "mode": "agent"
+    },
+    "c80a2625d40dcb5c1e5478d6": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "young_athlete_cohort",
+      "reason": "Focuses on post-exercise recovery beverages (non-alcoholic beers) in young athletic/sports populations without healthspan, aging, or biophysical mechanisms relevant to older adults.",
+      "angle": "Nutritional and polyphenol profiles of non-alcoholic beers as post-exercise rehydration fluids.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "inconclusive_meta_analysis",
+      "reason": "Systematic review and meta-analysis of observational studies showing low certainty of evidence and mixed results for gut-derived TMAO and cognitive decline, lacking direct mechanistic validation.",
+      "angle": "Evaluating the conflicting observational link between gut-microbiome metabolite TMAO and cognitive decline.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "botanical_agricultural",
+      "reason": "Focuses on microplastic and heavy metal toxicity imaging in cucumber seedlings, falling under agricultural plant toxicology with no human healthspan or aging application.",
+      "angle": "LA-ICP-MS imaging of microplastic and cadmium uptake in agricultural crop models.",
+      "mode": "agent"
+    },
+    "3fd7f00c8c867299f5255a2b": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "exploratory_clinical_trial",
+      "reason": "Evaluates targeted nutritional supplementation (leucine, omega-3, olive oil) for muscle preservation in advanced cancer, but relies on a non-randomized exploratory design with small sample sizes.",
+      "angle": "Combining leucine and omega-3s to preserve muscle architecture during cancer cachexia.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 5,
+      "decision": "hold",
+      "novelty_type": "out_of_scope_engineering",
+      "reason": "Pure telecommunications engineering paper on massive MIMO channel estimation for indoor optical wireless communication; completely out of scope for biological aging or health.",
+      "angle": "Deep learning frameworks for visible light communication in indoor industrial IoT.",
+      "mode": "agent"
+    },
+    "925da72f79a46d9714a832c4": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "physiological_neurofeedback_mechanism",
+      "reason": "Demonstrates a specific neural intervention: using real-time fNIRS visual neurofeedback from the right superior parietal lobule (rSPL) to modulate executive response strategy and overcome vigilance decrements.",
+      "angle": "Parietal fNIRS-neurofeedback: Direct self-regulation of parietal cortex activity to counteract cognitive fatigue during irregular tasks.",
+      "mode": "agent"
+    },
+    "4af0dd0c60d4423f615112e8": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "epidemiological_association",
+      "reason": "Generic press summary of epidemiological association linking non-optimal sleep duration to biological age clocks, lacking novel cellular mechanism detail in the text.",
+      "angle": "The non-linear relationship between sleep duration and biological age acceleration.",
+      "mode": "agent"
+    },
+    "0287455b3c4fb20f81ee1d0b": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "epidemiological_association",
+      "reason": "Observational study associating sleep disturbances with epigenetic/biological clocks without providing novel mechanistic intervention pathways.",
+      "angle": "How sleep duration extremes register on epigenetic biological clocks.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "925da72f79a46d9714a832c4"
+  ],
+  "held_back": [
+    "eee9bb6cf5e05df24f2d2400",
+    "c80a2625d40dcb5c1e5478d6",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "3fd7f00c8c867299f5255a2b",
+    "3dc29b5766f7ad0fe062c906",
+    "4af0dd0c60d4423f615112e8",
+    "0287455b3c4fb20f81ee1d0b"
+  ],
+  "mode": "agent"
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "925da72f79a46d9714a832c4",
+    "enabled": true,
+    "hits": [
+      {
+        "source_id": "0ab8467caacde078",
+        "source": "Dr. Mae-Wan Ho (1993) — The Rainbow and the Worm: The Physics of Organisms & Living Rainbow H2O",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 16
+      },
+      {
+        "source_id": "e7e2d20dc3405c28",
+        "source": "Dr. Maiken Nedergaard (2012) — The Glymphatic System & Astrocyte-Mediated Sleep Clearance",
+        "source_kind": "biophysics_lineage",
+        "provenance": "/home/runner/work/agewell-brief/agewell-brief/config/biophysics-lineage.json",
+        "score": 14
+      }
+    ],
+    "policy": "Background framing only; never current medical evidence."
+  }
+]
