@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "72af861fdf612bd52d876955": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "broad narrative review",
+      "reason": "This is a broad literature review summarizing known small-molecule AD targets without introducing a single novel empirical finding or definitive mechanism breakthrough.",
+      "angle": "Reviewing 200 small-molecule candidates for Alzheimer's: Where multi-target drug design is heading next.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "null finding / observational",
+      "reason": "Reports a null result on menopausal hormone therapy and long-term dementia risk. While clinically relevant for clarifying misconceptions, it lacks direct biophysical mechanism depth.",
+      "angle": "Why midlife hormone replacement therapy doesn't change long-term dementia risk.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "meta-analysis / observational correlation",
+      "reason": "Purely observational meta-analysis examining gut metabolite TMAO and cognitive decline, concluding with very low certainty evidence and no clear prospective association.",
+      "angle": "TMAO and brain aging: Why gut metabolite links to cognitive decline remain uncertain.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural / plant toxicology",
+      "reason": "Focuses on microplastic and heavy metal toxicity in cucumber seedlings. Lacks human aging or clinical healthspan relevance.",
+      "angle": "How microplastics and heavy metals synergize to impair plant tissue growth.",
+      "mode": "agent"
+    },
+    "9720aff8ff8b1415c1e5110a": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "clinical mechanism / physical performance outcome",
+      "reason": "Identifies a specific preoperative immunonutritional biomarker (PNI) that directly predicts functional physical recovery (strength, gait speed) following major mechanical heart implant (LVAD).",
+      "angle": "Fueling mechanical recovery: How preoperative nutritional status dictates physical strength gains after LVAD surgery.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "stub / recycled topic",
+      "reason": "Article metadata is a bare stub entry without detailed text or novel experimental data.",
+      "angle": "How early-stage Alzheimer's alters circadian and sleep rhythms.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "engineering / telecommunications",
+      "reason": "Focuses on indoor optical wireless communication and massive MIMO positioning systems, completely outside health and aging domains.",
+      "angle": "Deep learning models for optimizing indoor optical wireless communications.",
+      "mode": "agent"
+    },
+    "b86607eb0bbde485b94c69ad": {
+      "score": 60,
+      "decision": "commission",
+      "novelty_type": "physiological phenotyping / clinical risk stratification",
+      "reason": "Derives distinct physiological phenotypes combining systemic inflammation, sarcopenia, and frailty to predict surgical wound healing failure, demonstrating a concrete pathway for targeted perioperative care.",
+      "angle": "Beyond single-marker surgery risks: How systemic frailty and inflammation phenotypes predict severe wound healing failure.",
+      "mode": "agent"
+    },
+    "0287455b3c4fb20f81ee1d0b": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "stub / broad lifestyle correlation",
+      "reason": "Title-only stub linking sleep duration to biological aging clocks, lacking clear mechanistic detail in the provided text.",
+      "angle": "Connecting sleep duration patterns to biological aging clocks.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "9720aff8ff8b1415c1e5110a",
+    "b86607eb0bbde485b94c69ad"
+  ],
+  "held_back": [
+    "72af861fdf612bd52d876955",
+    "eee9bb6cf5e05df24f2d2400",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906",
+    "0287455b3c4fb20f81ee1d0b"
+  ],
+  "mode": "agent"
+}
