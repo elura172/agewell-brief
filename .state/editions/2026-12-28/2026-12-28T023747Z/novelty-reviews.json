@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "72af861fdf612bd52d876955": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "review_article",
+      "reason": "This is a broad narrative review summarizing nearly 200 small-molecule candidates across multi-target strategies for Alzheimer's disease. It lacks a single, novel primary experimental finding.",
+      "angle": "Comprehensive review of small-molecule chemical scaffolds targeting multi-pathway Alzheimer's mechanisms.",
+      "mode": "agent"
+    },
+    "eee9bb6cf5e05df24f2d2400": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "null_result",
+      "reason": "Reports a key observational clinical finding that early menopausal hormone therapy does not alter long-term dementia risk, challenging a common window hypothesis. However, it lacks a specific novel biological mechanism.",
+      "angle": "Clinical trial re-evaluation finds midlife menopausal hormone therapy offers no protection against late-life dementia.",
+      "mode": "agent"
+    },
+    "741d3ae6017a9d659b19814c": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "meta_analysis",
+      "reason": "A meta-analysis showing weak, highly variable associations between circulating gut-derived TMAO levels and cognitive impairment, with very low certainty of evidence.",
+      "angle": "Systematic evaluation of circulating gut metabolite TMAO as a candidate biomarker for age-related cognitive decline.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 18,
+      "decision": "hold",
+      "novelty_type": "agricultural_study",
+      "reason": "Focuses on environmental microplastics and heavy metal toxicity in cucumber seedlings. Irrelevant to human healthy aging and lifespan biology.",
+      "angle": "Imaging tissue distribution of microplastics and heavy metals in agricultural crop models.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty_stub",
+      "reason": "Contains no substantive abstract or descriptive body text, providing only repeated title metadata.",
+      "angle": "Circadian rhythm breakdown in early stages of neurodegenerative decline.",
+      "mode": "agent"
+    },
+    "3dc29b5766f7ad0fe062c906": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "out_of_scope",
+      "reason": "Focuses entirely on deep-learning framework applications for optical wireless communication networks, outside the scope of biology or longevity.",
+      "angle": "Deep learning models for channel estimation in massive MIMO optical wireless systems.",
+      "mode": "agent"
+    },
+    "4af0dd0c60d4423f615112e8": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "headline_stub",
+      "reason": "Duplicate headline-only stub with no text or granular mechanistic data provided.",
+      "angle": "U-shaped relationship between sleep duration and biological age acceleration.",
+      "mode": "agent"
+    },
+    "0287455b3c4fb20f81ee1d0b": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "headline_stub",
+      "reason": "Headline-only stub without summary detail or biological pathway description.",
+      "angle": "Analyzing how deviations in sleep duration impact epigenetic aging clocks.",
+      "mode": "agent"
+    },
+    "df2f72f800b246bb5e2da22f": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "high_level_roundup",
+      "reason": "Generic year-end highlight compilation covering broad NIH research topics without deep focus on a specific novel biological mechanism.",
+      "angle": "Broad overview of annual NIH medical research breakthroughs across diagnostics and environmental exposures.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "72af861fdf612bd52d876955",
+    "eee9bb6cf5e05df24f2d2400",
+    "741d3ae6017a9d659b19814c",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "3dc29b5766f7ad0fe062c906",
+    "4af0dd0c60d4423f615112e8",
+    "0287455b3c4fb20f81ee1d0b",
+    "df2f72f800b246bb5e2da22f"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
