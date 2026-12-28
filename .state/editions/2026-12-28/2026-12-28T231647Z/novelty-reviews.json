@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1c58511eddd9229c18304bd4": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "specific biological mechanism",
+      "reason": "Identifies alpha-ketoglutarate as the specific downstream effector metabolite of XOS and Akkermansia muciniphila that alleviates gestational diabetes via the OXGR1-ROCK1/MLCK-p-MLC-2 signaling axis.",
+      "angle": "How prebiotic-microbe pairs generate downstream metabolites like alpha-ketoglutarate to repair gut barrier integrity and modulate metabolic disease.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "broad review",
+      "reason": "Generic academic review covering nearly 200 small-molecule Alzheimer's drugs without presenting a novel primary empirical finding or paradigm shift.",
+      "angle": "A high-level catalog of small-molecule targets in Alzheimer's disease research.",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Observational study linking neighborhood night light exposure to brain aging without detailing a novel cellular or biophysical pathway.",
+      "angle": "Why outdoor night lighting correlates with brain aging markers in urban environments.",
+      "mode": "agent"
+    },
+    "6ef1b72e5adb79ebe066cfc6": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "anatomical and biomarker resolution",
+      "reason": "Dissects cognitive subcomponents to link specific medial temporal lobe subregions (e.g., hippocampal tail vs. entorhinal cortex) to distinct tasks and p-tau217 dynamics.",
+      "angle": "Granular mapping of how subtle hippocampal tail and entorhinal atrophy independently affect distinct memory sub-processes.",
+      "mode": "agent"
+    },
+    "e5230fb067e63db3e64fbb5a": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "biophysical modeling / generalizable framework",
+      "reason": "Proposes a linear transformation model showing that 72% of molecular variance across different cell types and modalities stems from a single underlying donor-specific molecular state.",
+      "angle": "A unified mathematical model reveals that individual brain cell profiles are governed by a single shared molecular state across aging and Alzheimer's progression.",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "bibliometric metadata analysis",
+      "reason": "Pure bibliometric literature mapping of GLIM criteria publications rather than a clinical trial or biological study.",
+      "angle": "Trends and publishing patterns in Global Leadership Initiative on Malnutrition research.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant science / agricultural environmental toxicity",
+      "reason": "Focuses on microplastics and cadmium co-exposure in cucumber seedlings, which falls outside human biological aging and healthspan.",
+      "angle": "How microplastics and heavy metals interact within plant vascular tissues.",
+      "mode": "agent"
+    },
+    "bcbd22f157282da18b62b450": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "neuroimaging association",
+      "reason": "Examines within-cerebellar functional connectivity across psychosis groups, but lacks diagnostic specificity or a precise cellular mechanism.",
+      "angle": "The link between intrinsic cerebellar network connectivity and working memory performance.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "recycled topic / lack of detailed text",
+      "reason": "Empty citation stub lacking study specifics, covering well-trodden ground regarding circadian and sleep disruption in early Alzheimer's.",
+      "angle": "Circadian rhythm breakdown as an early indicator of neurodegenerative decline.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "1c58511eddd9229c18304bd4",
+    "6ef1b72e5adb79ebe066cfc6",
+    "e5230fb067e63db3e64fbb5a"
+  ],
+  "held_back": [
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "9404da098bb029ddba1c98c8",
+    "bcbd22f157282da18b62b450",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}

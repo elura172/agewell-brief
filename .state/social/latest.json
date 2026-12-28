@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-28T02:39:44.545060+00:00",
+  "generated_at": "2026-12-28T23:30:50.119041+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c",
-      "url": "https://agewellbrief.com/brief/2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c/",
+      "article": "2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e",
+      "url": "https://agewellbrief.com/brief/2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e/",
       "category": "brain health",
       "trend": null,
-      "source_url": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776383v1?rss=1",
       "content_record": {
-        "article_id": "2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c",
-        "article_url": "https://agewellbrief.com/brief/2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c/",
-        "title": "Menopausal hormone therapy shows no clear protective effect against dementia",
+        "article_id": "2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e",
+        "article_url": "https://agewellbrief.com/brief/2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e/",
+        "title": "Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers",
         "category": "brain health",
-        "source_url": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html",
-        "editorial_body": "A recent analysis in Alzheimer's & Dementia explores whether restoring estrogen during the menopausal transition alters long-term cognitive trajectories, finding no definitive shift in dementia risk. As women navigate the menopausal transition, declining ovarian function curtails the systemic production of 17beta-estradiol. This sudden hormonal shift frequently triggers vasomotor symptoms like hot flashes and night sweats alongside subjective complaints of brain fog and memory lapses. For decades, researchers have debated whether early endocrine interventions can alter the long-term trajectory of cognitive health. While cellular models show that estrogen modulates synaptic plasticity and mitochondrial respiration, translating these microscopic observations into clinical dementia prevention remains a persistent challenge in neuroendocrinology. To address these questions, investigators recently turned to epidemiological data published in Alzheimer's & Dementia. The study sought to determine whether initiating menopausal hormone therapy during midlife meaningfully alters a woman's future risk of developing dementia. Despite biological plausibility, the evaluation revealed no clear, uniform cognitive benefit associated with hormone therapy usage. The findings indicate that standard clinical indications for symptom management do not neatly translate into long-term neuroprotection. Because this summary focuses on observational epidemiological data rather than direct cellular assays, the precise microscopic mechanisms operating within the cerebral cortex during hormone administration were not directly measured in this specific cohort. Historical neurobiological models suggest that estrogen's efficacy depends heavily on the baseline bioenergetic health of neurons and surrounding glial networks. When metabolic stress or silent neurodegenerative pathology is already present, introducing systemic hormones may fail to restore homeostatic balance. This underlying biophysical reality helps explain why clinical trials often diverge from petri dish observations of neuronal survival. The neutral findings underscore the complex relationship between systemic endocrine restoration and the brain's structural resilience. Clinical decision-making during midlife remains centered on managing immediate quality-of-life symptoms rather than preventing cognitive decline. Future investigations must clarify how timing, formulation, and individual metabolic phenotypes interact with hormonal interventions. Until such stratification is possible, hormone therapy remains a targeted tool for symptom relief rather than a prophylactic shield against dementia. Menopausal hormone therapy effectively manages acute symptoms like hot flashes, sleep disturbances, and vaginal discomfort during the menopausal transition. A recent study published in Alzheimer's & Dementia investigated whether hormone therapy influences long-term cognitive changes and dementia risk. The analysis found no clear evidence that starting hormone therapy during midlife provides a definitive dementia benefit. Reported from Starting hormone therapy around menopause shows no clear dementia benefit (Medical Xpress Healthy Aging)."
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776383v1?rss=1",
+        "editorial_body": "Deep phenotyping maps distinct memory and navigation subcomponents onto separate medial temporal subregions, revealing how early tau accumulation selectively degrades visuospatial processing. To clarify how aging and early neurodegenerative pathology dismantle human memory, researchers performed ultra-high-resolution 7-Tesla MRI scans and measured plasma p-tau217 in 162 cognitively unimpaired older adults and 56 young adults. The team isolated four fine-grained cognitive processes within episodic memory and spatial navigation. In older adults, larger volume in the posterior hippocampal tail specifically correlated with superior performance in mnemonic discrimination, which is the capacity to distinguish between detailed, highly similar memories. Conversely, entorhinal cortex volume tracked both visuospatial memory and cognitive mapping. Higher blood concentrations of plasma p-tau217, an established marker of phosphorylated tau accumulation, correlated with structural volume loss in the right entorhinal cortex. Statistical mediation showed that this localized tissue loss explained the link between rising p-tau217 levels and declining visuospatial memory. None of these structural-cognitive pairings occurred in young adults, and higher formal education strengthened the volume-to-performance links in older individuals. These findings indicate that age-related cognitive decline does not hit the medial temporal lobe uniformly. Instead, subregional neurodegeneration targets distinct computational microcircuits, meaning broad cognitive batteries likely miss the earliest structural shifts in the brain. However, the study relies on a cross-sectional observational design in cognitively unimpaired individuals, meaning it cannot prove that entorhinal atrophy directly causes memory decline over time. Furthermore, because p-tau217 is a circulating fluid biomarker, it reflects systemic pathology rather than directly measuring organ-level inflammation, local microglial activation, or synaptic density within the entorhinal cortex itself. Longitudinal tracking remains essential to confirm whether these specific subregion-component pairs reliably forecast clinical progression toward dementia. Hippocampal tail volume specifically predicts mnemonic discrimination capacity in older adults, independent of plasma p-tau217 levels. Entorhinal cortex volume uniquely supports visuospatial memory and spatial mapping performance in cognitively healthy aging. Elevated plasma p-tau217 correlates with right entorhinal cortex shrinkage, which mediates poorer visuospatial memory performance. Reported from Episodic memory and spatial cognition subcomponents differentially relate to medial temporal subregion volumes and p-tau217 in old age (bioRxiv neuroscience, genetics, physiology)."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Menopausal hormone therapy shows no clear protective effect against dementia",
-        "article_url": "https://agewellbrief.com/brief/2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c/",
+        "subject": "Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers",
+        "article_url": "https://agewellbrief.com/brief/2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Menopausal hormone therapy shows no clear protective effect against dementia. A recent analysis in Alzheimer's & Dementia explores whether restoring estrogen during the menopausal transition alters long-term cognitive trajectories, finding no definitive shift in dementia risk. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html",
+        "script": "From Agewell Brief: Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers. Deep phenotyping maps distinct memory and navigation subcomponents onto separate medial temporal subregions, revealing how early tau accumulation selectively degrades visuospatial processing. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776383v1?rss=1",
         "trend": null,
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Menopausal hormone therapy shows no clear protective effect against dementia\n\nA recent analysis in Alzheimer's & Dementia explores whether restoring estrogen during the menopausal transition alters long-term cognitive trajectories, finding no definitive shift in dementia risk.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c/"
+        "title": "Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers\n\nDeep phenotyping maps distinct memory and navigation subcomponents onto separate medial temporal subregions, revealing how early tau accumulation selectively degrades visuospatial processing.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e/"
       },
       "tiktok": {
-        "hook": "Menopausal hormone therapy shows no clear protective effect against dementia",
-        "script": "From Agewell Brief: Menopausal hormone therapy shows no clear protective effect against dementia. A recent analysis in Alzheimer's & Dementia explores whether restoring estrogen during the menopausal transition alters long-term cognitive trajectories, finding no definitive shift in dementia risk. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Menopausal hormone therapy shows no clear protective effect against dementia. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c/",
+        "hook": "Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers",
+        "script": "From Agewell Brief: Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers. Deep phenotyping maps distinct memory and navigation subcomponents onto separate medial temporal subregions, revealing how early tau accumulation selectively degrades visuospatial processing. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Menopausal hormone therapy shows no clear protective effect against dementia",
-        "description": "From Agewell Brief: Menopausal hormone therapy shows no clear protective effect against dementia. A recent analysis in Alzheimer's & Dementia explores whether restoring estrogen during the menopausal transition alters long-term cognitive trajectories, finding no definitive shift in dementia risk. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-28-menopausal-hormone-therapy-shows-no-clear-protective-effect-against-de-eee9bb6c/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarker",
+        "description": "From Agewell Brief: Ultra-High-Resolution MRI Reveals How Specific Brain Subregions Track Early Alzheimer Biomarkers. Deep phenotyping maps distinct memory and navigation subcomponents onto separate medial temporal subregions, revealing how early tau accumulation selectively degrades visuospatial processing. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-28-ultra-high-resolution-mri-reveals-how-specific-brain-subregions-track--6ef1b72e/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
