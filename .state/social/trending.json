@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:27:30.299708+00:00",
+  "generated_at": "2026-12-28T16:49:51.173259+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
@@ -11,7 +11,7 @@
       "category": "sleep health",
       "trend": {
         "rank": 1,
-        "reader_visits": 112
+        "reader_visits": 59
       },
       "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.2052286",
       "content_record": {
@@ -32,7 +32,7 @@
         "source_url": "https://www.frontiersin.org/articles/10.3389/fnhum.2026.2052286",
         "trend": {
           "rank": 1,
-          "reader_visits": 112
+          "reader_visits": 59
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -67,73 +67,12 @@
       }
     },
     {
-      "article": "2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a",
-      "url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
-      "category": "brain health",
-      "trend": {
-        "rank": 2,
-        "reader_visits": 14
-      },
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
-      "content_record": {
-        "article_id": "2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a",
-        "article_url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
-        "title": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
-        "editorial_body": "A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. To store an acoustic pattern, neural networks in the auditory cortex and frontal lobes must sustain steady electrical firing to hold a frequency or rhythm across silent gaps. Researchers evaluated how this mental storage withstands environmental noise by asking 60 adults aged 20 to 71 to retain the amplitude-modulation rate of a sound burst over a 6.75-second delay and reproduce it using a continuous controller. During this interval, participants encountered either a background sound they were told to ignore or an interrupting sound that required them to listen for a specific target tone. Both forms of interference disrupted the stored memory, with the active task causing the largest drop in recall precision. While baseline auditory working memory precision declined continuously with age, a decay that persisted after accounting for hair-cell loss and peripheral hearing thresholds, the relative precision drop caused by distraction or interruption remained stable across every decade. These findings challenge the long-held model that aging selectively destroys the inhibitory neural circuits that filter out external background noise. Instead, the baseline precision of stored auditory memories drops as underlying cortical representations degrade over time, but the brain maintains its ability to shield those memories from outside disruption. Crucially, neither baseline memory precision nor resilience to distraction predicted performance on standard speech-in-noise tests. This disconnect indicates that isolating a voice in a crowded room depends on specialized brainstem and midbrain auditory processing rather than central prefrontal memory storage. Because the study evaluated a specific modulation-matching task in adults with minimal hearing loss, its cross-sectional design cannot plot individual aging trajectories or explain the cognitive consequences of severe hearing impairment. Auditory working memory precision degrades steadily across adulthood, independent of age-related changes in inner-ear hearing thresholds. Active tasks that interrupt retention degrade stored sound memories far more severely than passive background distraction across all age groups. Vulnerability to acoustic interference remains stable across age and does not predict how well an individual understands speech in noisy environments. Reported from Effects of distraction and interruption on auditory working memory across the adult lifespan (bioRxiv neuroscience, genetics, physiology)."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "article_url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
-        "trend": {
-          "rank": 2,
-          "reader_visits": 14
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise\n\nA study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/"
-      },
-      "tiktok": {
-        "hook": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "script": "From Agewell Brief: Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise",
-        "description": "From Agewell Brief: Aging Weakens Auditory Working Memory Without Increasing Vulnerability to Environmental Noise. A study spanning the adult lifespan reveals that while retaining acoustic details grows harder with age, the brain preserves its core ability to filter out background noise. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-19-aging-weakens-auditory-working-memory-without-increasing-vulnerability-30a9541a/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
       "article": "2026-12-25-targeted-probiotics-neutralize-gut-and-liver-toxicity-induced-by-low-d-9842fb89",
       "url": "https://agewellbrief.com/brief/2026-12-25-targeted-probiotics-neutralize-gut-and-liver-toxicity-induced-by-low-d-9842fb89/",
       "category": "gut health",
       "trend": {
-        "rank": 3,
-        "reader_visits": 14
+        "rank": 2,
+        "reader_visits": 10
       },
       "source_url": "https://www.mdpi.com/2072-6643/19/1/76",
       "content_record": {
@@ -153,8 +92,8 @@
         "script": "From Agewell Brief: Targeted Probiotics Neutralize Gut and Liver Toxicity Induced by Low-Dose Microplastics. A dual probiotic strain rescued intestinal membranes and liver tissue in rats exposed to everyday levels of ingested microplastics, outperforming isolated fiber and butyrate. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://www.mdpi.com/2072-6643/19/1/76",
         "trend": {
-          "rank": 3,
-          "reader_visits": 14
+          "rank": 2,
+          "reader_visits": 10
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#6E9B77",
@@ -189,73 +128,12 @@
       }
     },
     {
-      "article": "2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d",
-      "url": "https://agewellbrief.com/brief/2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d/",
-      "category": "brain health",
-      "trend": {
-        "rank": 4,
-        "reader_visits": 11
-      },
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
-      "content_record": {
-        "article_id": "2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d",
-        "article_url": "https://agewellbrief.com/brief/2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d/",
-        "title": "Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control",
-        "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
-        "editorial_body": "A study of 36,861 adults reveals that brain aging splits neural communication, dampening adaptive frontoparietal networks while driving sensorimotor circuits into chaotic destabilization. Using functional magnetic resonance imaging across 36,861 adults aged 44 to 82 from the UK Biobank, researchers mapped how dynamic neural communication shifts across decades. The team discovered two opposing trajectories of circuit variability. Higher-order frontoparietal networks, which coordinate working memory and abstract reasoning, lose their dynamic flexibility (termed Vneg) as individuals age. This decay in flexibility correlates with stripped myelin sheaths along frontoparietal axons, thinning cortical gray matter, and lower cognitive performance. Conversely, lower-order sensorimotor networks display hyperactive, erratic fluctuations (termed Vpos) that intensify with age. This sensorimotor destabilization tracks systemic inflammation, physical fatigue, cortical atrophy, and elevated circulating levels of prokineticin 1 (PROK1), a protein tied to inflammatory cascades and an intergenic locus near the PAX8 gene on chromosome 2q14.1. These network shifts carry real-world health consequences. Over a median follow-up of 4.34 years, participants displaying chaotic sensorimotor fluctuations were 32 percent more likely to develop incident anxiety disorders. Meanwhile, adults who preserved frontoparietal circuit flexibility maintained sharp cognitive processing and a healthier physiological baseline, marking neural adaptability as a central pillar of resilient aging. However, because lifestyle mediation analyses relied on cross-sectional snapshot data at the time of imaging, these findings reveal an altered wiring pattern rather than proving that circuit imbalances directly trigger mood disorders or cognitive decline. Aging dampens executive frontoparietal flexibility while driving unstable sensorimotor circuit fluctuations across mid-to-late adulthood. Higher sensorimotor instability correlates with neuroinflammation, elevated PROK1 levels, and increased risk of incident anxiety disorders. Preserving flexible frontoparietal connectivity tracks with dense axon myelination, superior cognitive performance, and healthier systemic physiology. Reported from Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults (bioRxiv neuroscience, genetics, physiology)."
-      },
-      "mpt_job": {
-        "status": "ready_for_mpt",
-        "subject": "Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control",
-        "article_url": "https://agewellbrief.com/brief/2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d/",
-        "video_aspect": "9:16",
-        "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control. A study of 36,861 adults reveals that brain aging splits neural communication, dampening adaptive frontoparietal networks while driving sensorimotor circuits into chaotic destabilization. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
-        "trend": {
-          "rank": 4,
-          "reader_visits": 11
-        },
-        "text_fore_color": "#FAF6EE",
-        "highlight_color": "#C98B3B",
-        "stroke_color": "#181A1B",
-        "stroke_width": 2,
-        "font_size": 46,
-        "subtitle_bottom_margin": 210,
-        "max_words_per_line": 4,
-        "active_word_scale": 1.06,
-        "uppercase_keywords": false,
-        "bold_keywords": true,
-        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
-        "subtitle_bg_padding": 12,
-        "subtitle_glow_enabled": false,
-        "requires_video_qa": false
-      },
-      "facebook": {
-        "title": "Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control\n\nA study of 36,861 adults reveals that brain aging splits neural communication, dampening adaptive frontoparietal networks while driving sensorimotor circuits into chaotic destabilization.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d/"
-      },
-      "tiktok": {
-        "hook": "Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control",
-        "script": "From Agewell Brief: Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control. A study of 36,861 adults reveals that brain aging splits neural communication, dampening adaptive frontoparietal networks while driving sensorimotor circuits into chaotic destabilization. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d/",
-        "media_status": "ready_for_mpt"
-      },
-      "youtube": {
-        "title": "Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control",
-        "description": "From Agewell Brief: Aging Brains Lose High-Order Flexibility While Lower Circuits Oscillate Out of Control. A study of 36,861 adults reveals that brain aging splits neural communication, dampening adaptive frontoparietal networks while driving sensorimotor circuits into chaotic destabilization. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-20-aging-brains-lose-high-order-flexibility-while-lower-circuits-oscillat-76e1ef0d/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
-        "media_status": "ready_for_mpt"
-      }
-    },
-    {
       "article": "2026-12-22-gut-bacteria-consume-mucus-sugars-to-seal-aging-intestinal-walls-0494e1a6",
       "url": "https://agewellbrief.com/brief/2026-12-22-gut-bacteria-consume-mucus-sugars-to-seal-aging-intestinal-walls-0494e1a6/",
       "category": "gut health",
       "trend": {
-        "rank": 5,
-        "reader_visits": 10
+        "rank": 3,
+        "reader_visits": 7
       },
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
       "content_record": {
@@ -275,8 +153,8 @@
         "script": "From Agewell Brief: Gut Bacteria Consume Mucus Sugars to Seal Aging Intestinal Walls. A commensal microbe feeds on host sialic acid, tightening the intestinal lining and curbing systemic inflammatory markers in older adults. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
         "source_url": "https://pubmed.ncbi.nlm.nih.gov/41665182/",
         "trend": {
-          "rank": 5,
-          "reader_visits": 10
+          "rank": 3,
+          "reader_visits": 7
         },
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#6E9B77",
@@ -307,6 +185,128 @@
       "youtube": {
         "title": "Gut Bacteria Consume Mucus Sugars to Seal Aging Intestinal Walls",
         "description": "From Agewell Brief: Gut Bacteria Consume Mucus Sugars to Seal Aging Intestinal Walls. A commensal microbe feeds on host sialic acid, tightening the intestinal lining and curbing systemic inflammatory markers in older adults. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-22-gut-bacteria-consume-mucus-sugars-to-seal-aging-intestinal-walls-0494e1a6/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe",
+      "url": "https://agewellbrief.com/brief/2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe/",
+      "category": "brain health",
+      "trend": {
+        "rank": 4,
+        "reader_visits": 6
+      },
+      "source_url": "https://link.springer.com/article/10.1007/s11357-026-02690-1",
+      "content_record": {
+        "article_id": "2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe",
+        "article_url": "https://agewellbrief.com/brief/2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe/",
+        "title": "Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory",
+        "category": "brain health",
+        "source_url": "https://link.springer.com/article/10.1007/s11357-026-02690-1",
+        "editorial_body": "Delivering targeted magnetic pulses across multiple daily sessions deepens neural coupling and delivers durable memory gains in healthy aging. As the human brain ages, structural and functional connections between the parietal cortex and the deeper memory hubs of the hippocampus gradually weaken, eroding the ability to form complex daily memories. In a recent randomized crossover trial published in GeroScience, researchers tested whether precise, non-invasive magnetic waves could restore this lost communication. By utilizing advanced tractography to map individual neural pathways, the team delivered intermittent theta-burst stimulation to custom parietal targets in cognitively unimpaired older adults. The trial revealed that delivering three targeted stimulation sessions within a single day produced significantly stronger and more durable improvements in associative memory compared to a single-session protocol. Biophysically, higher modeled electric field strength at the targeted cortical site correlated directly with greater memory gains, as the magnetic pulses successfully drove functional coupling across deep medial temporal and midline cortical networks. These findings demonstrate that the aging hippocampal network remains malleable and responsive to repeated neurophotonic and bioelectric pulses. Concentrating multiple sessions within one day appears to compound the local charge, coaxing distant, underactive brain regions back into synchronized rhythm. However, clear evidentiary boundaries limit these findings. The study focused exclusively on healthy, cognitively intact older adults, meaning the protocol has not been evaluated as a treatment for neurodegenerative conditions like Alzheimer's disease. Furthermore, the available data lacks larger statistical cohorts to determine how electric field intensity directly moderates the added benefits of multi-session protocols over extended timelines. Tractography-guided magnetic pulses delivered to parietal targets strengthened hippocampal network coupling in healthy older adults. Three daily theta-burst sessions yielded superior, longer-lasting associative memory improvements than a single targeted session. Higher modeled electric field strength at the stimulation site directly correlated with greater individual memory gains. Reported from Cumulative hippocampal network modulation and memory gains with accelerated, personalized theta‑burst stimulation in older adults (GeroScience)."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory",
+        "article_url": "https://agewellbrief.com/brief/2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory. Delivering targeted magnetic pulses across multiple daily sessions deepens neural coupling and delivers durable memory gains in healthy aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://link.springer.com/article/10.1007/s11357-026-02690-1",
+        "trend": {
+          "rank": 4,
+          "reader_visits": 6
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#C98B3B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory\n\nDelivering targeted magnetic pulses across multiple daily sessions deepens neural coupling and delivers durable memory gains in healthy aging.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe/"
+      },
+      "tiktok": {
+        "hook": "Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory",
+        "script": "From Agewell Brief: Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory. Delivering targeted magnetic pulses across multiple daily sessions deepens neural coupling and delivers durable memory gains in healthy aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory",
+        "description": "From Agewell Brief: Accelerated Magnetic Pulses Reconnect Aging Hippocampal Networks and Sharpen Memory. Delivering targeted magnetic pulses across multiple daily sessions deepens neural coupling and delivers durable memory gains in healthy aging. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-05-accelerated-magnetic-pulses-reconnect-aging-hippocampal-networks-and-s-014d2cbe/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "media_status": "ready_for_mpt"
+      }
+    },
+    {
+      "article": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
+      "url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+      "category": "brain health",
+      "trend": {
+        "rank": 5,
+        "reader_visits": 6
+      },
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+      "content_record": {
+        "article_id": "2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff",
+        "article_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "category": "brain health",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+        "editorial_body": "Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. The dentate gyrus acts as the brain's computational filter, performing pattern separation to convert overlapping sensory inputs into distinct memory representations. Hilar mossy cells, a specialized population of excitatory neurons, stretch across the septotemporal axis of the hippocampus, yet their specific control over dentate granule cells during spatial navigation has remained unclear. Using in vivo two-photon calcium imaging and targeted optogenetic manipulations in mice performing a spatial olfactory task, neuroscientists observed that dorsal and ventral mossy cells operate through distinct computational circuits. Both populations responded to spatial sensory cues, but dorsal mossy cells displayed a unique, long-latency firing response. When researchers optogenetically suppressed these circuits, they uncovered a structural divergence: inactivating local dorsal mossy cells disinhibited nearby granule cells, increasing overall firing. In contrast, inactivating ventral mossy cells reduced granule cell responses by severing long-range excitatory drive. This tuning depends on specific local interneuron networks, as ventral mossy cell activation consistently suppressed parvalbumin-expressing interneurons while actively recruiting somatostatin-expressing interneurons to shape the temporal window of granule cell firing. These findings demonstrate a dual-control architecture within the hippocampal circuit, where local mossy cells sharpen the precise timing of granule cell activity while distant counterparts integrate broad contextual features across the septotemporal axis. However, because these observations rely on optogenetic manipulations and real-time calcium imaging within controlled rodent spatial tasks, they map fundamental circuit mechanics rather than clinical cognitive outcomes. The study does not evaluate human memory performance, nor does it measure long-term behavioral changes or neurodegenerative disease progression over time. Further work must determine how these spatial tuning mechanisms adapt during age-related cognitive shift or structural network degeneration. Local dorsal mossy cells sharpen granule cell timing by disinhibiting local circuits during spatial tasks. Ventral mossy cells provide long-range excitation, recruiting somatostatin interneurons to integrate broad contextual features. Optogenetic inactivation reveals opposite functional roles for mossy cells along the hippocampal septotemporal axis. Reported from Dorsal and ventral mossy cells differentially regulate granule cell temporal precision and contextual integration in the hippocampal dentate gyrus (bioRxiv neuroscience, genetics, physiology)."
+      },
+      "mpt_job": {
+        "status": "ready_for_mpt",
+        "subject": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "article_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "video_aspect": "9:16",
+        "voice_name": "en-US-AvaNeural",
+        "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773612v1?rss=1",
+        "trend": {
+          "rank": 5,
+          "reader_visits": 6
+        },
+        "text_fore_color": "#FAF6EE",
+        "highlight_color": "#C98B3B",
+        "stroke_color": "#181A1B",
+        "stroke_width": 2,
+        "font_size": 46,
+        "subtitle_bottom_margin": 210,
+        "max_words_per_line": 4,
+        "active_word_scale": 1.06,
+        "uppercase_keywords": false,
+        "bold_keywords": true,
+        "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+        "subtitle_bg_padding": 12,
+        "subtitle_glow_enabled": false,
+        "requires_video_qa": false
+      },
+      "facebook": {
+        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways\n\nResearchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/"
+      },
+      "tiktok": {
+        "hook": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "script": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/",
+        "media_status": "ready_for_mpt"
+      },
+      "youtube": {
+        "title": "Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways",
+        "description": "From Agewell Brief: Dentate Gyrus Mossy Cells Control Memory Precision via Interneuron Pathways. Researchers revealed how distinct subregions of hilar mossy cells orchestrate local inhibition and long-range excitation to refine spatial memory encoding in mouse models. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-15-dentate-gyrus-mossy-cells-control-memory-precision-via-interneuron-pat-fdad6aff/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
