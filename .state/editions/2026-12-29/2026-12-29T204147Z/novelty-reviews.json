@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Observational cohort study linking antibody glycosylation patterns with dementia and mortality without isolating or testing the underlying biophysical mechanism.",
+      "angle": "How specific IgG glycosylation profiles reflect systemic immune aging, and whether altering them in animal models changes neurological outcomes.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad review",
+      "reason": "A high-level synthesis reviewing nearly 200 known small-molecule anti-AD strategies without reporting a single new primary experimental breakthrough.",
+      "angle": "Comparing computational docking models for multi-target small molecules to predict which chemical scaffolds survive late-stage AD clinical trials.",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "observational association",
+      "reason": "Correlates ambient neighborhood light pollution with accelerated brain aging indicators without establishing the direct physiological mechanism in human subjects.",
+      "angle": "The retinal-suprachiasmatic pathway: how outdoor light at night alters melatonin production and neurovascular integrity in aging brains.",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "meta-research / bibliometrics",
+      "reason": "A bibliometric analysis tracking publication output and author networks for a clinical screening tool, lacking any biological or mechanistic research.",
+      "angle": "Why bibliometric trends in malnutrition research highlight regional disparities in implementing clinical screening tools for elderly patients.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Observational study from the ELSA cohort examining sleep duration and intrinsic capacity; lacks biological details or experimental manipulation of pathways.",
+      "angle": "How chronic sleep disruption accelerates systemic decline by impairing metabolic recovery and intrinsic physiological reserves in older adults.",
+      "mode": "agent"
+    },
+    "2a490ee75b5f0d821f3182ea": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "cellular mechanism & behavior",
+      "reason": "Demonstrates specific bacterial strain (L. kefiranofaciens K6) and its cell-free supernatant reducing ROS, lowering IL-6, and reversing D-galactose-induced memory deficits in mice.",
+      "angle": "Postbiotics for memory: how cell-free supernatants from specific probiotic strains protect neurons from oxidative stress without requiring live bacterial colonization.",
+      "mode": "agent"
+    },
+    "d929e0bdea50de3531f468b7": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "biophysical mechanism & lifespan",
+      "reason": "Identifies a specific chemical class (galloylated EGCG/ECG dimers) and measures its transcriptomic and physiological impact on maintaining intestinal barrier integrity during aging.",
+      "angle": "Reinforcing the aging gut barrier: how galloylated catechin dimers alter transcriptomic networks to preserve intestinal integrity and extend lifespan.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural / plant toxicology",
+      "reason": "Focuses strictly on plant biology (cucumber seedlings), heavy metal co-exposure, and agricultural bioaccumulation, which falls outside human healthspan.",
+      "angle": "Using high-resolution LA-ICP-MS micro-imaging to track how microplastic shapes alter metal uptake in vascular tissues.",
+      "mode": "agent"
+    },
+    "bd88d4cf136234798c5eafb5": {
+      "score": 85,
+      "decision": "commission",
+      "novelty_type": "frontier technology & neuro-mechanism",
+      "reason": "Combines all-optical voltage imaging with single-cell optogenetics to identify a rapid endocannabinoid-mediated inhibitory synaptic plasticity mechanism gating memory formation.",
+      "angle": "Catching memory formation in real time: all-optical physiology reveals how seconds-long endocannabinoid signaling suppresses basket cells to permit place field creation.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "2a490ee75b5f0d821f3182ea",
+    "d929e0bdea50de3531f468b7",
+    "bd88d4cf136234798c5eafb5"
+  ],
+  "held_back": [
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "01303360b406aea8fab0d93b",
+    "9404da098bb029ddba1c98c8"
+  ],
+  "mode": "agent"
+}
