@@ -1,0 +1,17 @@
+{
+  "edition_angle": "Focusing on fundamental systems-biology models of brain aging and cell-type molecular organization.",
+  "assignments": [
+    {
+      "article_id": "e5230fb067e63db3e64fbb5a",
+      "role": "lead",
+      "angle": "Luminous Mind: Single linear transformation state captures 72% of multi-region molecular variation across healthy human brain tissue and neurodegenerative pathology.",
+      "confidence": 0.92,
+      "reason": "Provides a high-level biological framework mapping cell-type and modality-specific cross-talk in brain aging and Alzheimer's disease pathology using donor multi-omics dataset analysis."
+    }
+  ],
+  "held_back": [
+    "1c58511eddd9229c18304bd4",
+    "15e2099479d7809000ce5189"
+  ],
+  "mode": "agent"
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "article_id": "e5230fb067e63db3e64fbb5a",
+    "study_type": "computational genomics study",
+    "key_claims": [
+      "Brain transcriptional and chromatin accessibility data from 352 healthy donors and 84 donors spanning Alzheimer's disease pathology were analyzed across six major cell types and two modalities.",
+      "Molecular variation in any profile could be predicted from any other profile of the same donor using linear transformations common to all donors.",
+      "A model using a single shared molecular state alongside cell-type- and modality-specific linear mappings captured 72% of total reproducible molecular variance.",
+      "A single set of mappings applied across donors, cohorts, ages, sexes, Alzheimer's disease pathology levels, and brain regions, with donor-specific molecular states accounting for variations related to aging and Alzheimer's disease."
+    ],
+    "limitations": [
+      "The analysis relies on computational modeling of transcriptional and chromatin accessibility data rather than functional clinical interventions.",
+      "The findings are focused on brain molecular profiles and do not directly measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "what_not_to_say": [
+      "Do not claim this model provides clinical treatments or cures for Alzheimer's disease.",
+      "Do not extrapolate these brain molecular state mappings to measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1c58511eddd9229c18304bd4": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "specific biological mechanism",
+      "reason": "It identifies alpha-ketoglutarate as a specific microbial downstream effector metabolite produced by XOS and Akkermansia muciniphila, acting via the OXGR1-ROCK1/MLCK-p-MLC-2 axis to restore intestinal barrier integrity in GDM.",
+      "angle": "How prebiotics and Akkermansia generate alpha-ketoglutarate to repair gut barrier signaling in gestational diabetes.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "broad literature review",
+      "reason": "This is a generic landscape review covering nearly 200 small-molecule anti-AD agents without a single specific novel primary breakthrough or mechanism.",
+      "angle": "A high-level overview of small-molecule candidates in Alzheimer's disease development.",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational correlation",
+      "reason": "Observational correlation between artificial light at night and faster brain aging without detailing a specific cellular or biophysical pathway in the provided summary.",
+      "angle": "Evaluating the link between neighborhood nighttime light pollution and accelerated brain aging.",
+      "mode": "agent"
+    },
+    "e5230fb067e63db3e64fbb5a": {
+      "score": 74,
+      "decision": "commission",
+      "novelty_type": "frontier system dynamics model",
+      "reason": "Introduces a highly novel separable linear mapping model across 352 healthy and 84 AD brains, demonstrating that 72% of molecular variance across cell types and modalities is governed by a single shared individual donor state.",
+      "angle": "A unified mathematical state governs molecular variation across diverse brain cell types in health and Alzheimer's.",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "bibliometric meta-analysis",
+      "reason": "A purely meta-scientific bibliometric paper analyzing publication counts and author networks for the GLIM malnutrition criteria.",
+      "angle": "Tracking the global publication trends of malnutrition assessment tools in geriatrics.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "agricultural plant biology",
+      "reason": "Focuses on microplastics and heavy metal toxicity in cucumber seedlings; lacks human health, aging, or longevity relevance.",
+      "angle": "How microplastics and cadmium interact in agricultural plant tissues.",
+      "mode": "agent"
+    },
+    "bcbd22f157282da18b62b450": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "neuroimaging association",
+      "reason": "Examines within-cerebellar functional connectivity and working memory; found no significant diagnostic effects between groups and relies on basic neuroimaging correlations.",
+      "angle": "Intra-cerebellar connectivity patterns linked to cognitive composites in psychosis cohorts.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "stub entry / recycled topic",
+      "reason": "Metadata-only stub entry for a 2023 paper on familiar circadian rhythm disruption in early Alzheimer's.",
+      "angle": "Early sleep and circadian disruptions as markers of Alzheimer's onset.",
+      "mode": "agent"
+    },
+    "15e2099479d7809000ce5189": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "unexpected dimorphic biological finding",
+      "reason": "Demonstrates a sex-specific dichotomy where chemogenetic activation of lateral hypothalamus orexin/hypocretin neurons disrupts fear memory consolidation in female mice while having the opposite effect in males, despite identical sleep suppression.",
+      "angle": "Manipulating orexin neurons reveals opposite memory-consolidation effects in male versus female brains.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "1c58511eddd9229c18304bd4",
+    "e5230fb067e63db3e64fbb5a",
+    "15e2099479d7809000ce5189"
+  ],
+  "held_back": [
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "9404da098bb029ddba1c98c8",
+    "bcbd22f157282da18b62b450",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}

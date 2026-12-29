@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T01:26:27.552030+00:00",
+  "article": {
+    "article": "2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0",
+    "url": "https://agewellbrief.com/brief/2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0/",
+    "category": "brain health",
+    "trend": null,
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774981v1?rss=1",
+    "content_record": {
+      "article_id": "2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0",
+      "article_url": "https://agewellbrief.com/brief/2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0/",
+      "title": "Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's",
+      "category": "brain health",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774981v1?rss=1",
+      "editorial_body": "A study of hundreds of post-mortem human brains reveals that diverse molecular shifts across cell types stem from a single underlying baseline state filtered through rigid cell-type templates. The human brain relies on hundreds of billions of interconnected cells belonging to distinct lineages, including excitatory neurons, inhibitory interneurons, astrocytes, and microglia. For decades, neuroscientists assumed that aging and neurodegenerative conditions like Alzheimer's disease degraded these populations through isolated pathways. In this traditional view, microglial inflammation, astrocytic scar formation, and neuronal synaptic failure represented distinct biochemical cascades unfolding independently across different cell types. This assumed complexity created a major puzzle for computational biology. If every cell type alters its chromatin architecture and messenger RNA synthesis through unique rules during pathological decay, modeling brain aging across diverse individuals requires hundreds of disconnected variables. Yet despite their specialized identities, all cells in a single brain share the same tissue environment, bioenergetic history, and systemic baseline, raising the question of whether a shared organizational rule governs their collective decline. To map this underlying architecture, researchers analyzed transcriptional profiles and chromatin accessibility across six major brain cell types using post-mortem tissue from two cohorts. The dataset included 352 healthy donors and a multiregion cohort of 84 donors spanning the full clinical spectrum of Alzheimer's disease pathology. Using linear mathematical transformations, the team tested whether molecular profiles in one cell type could predict the molecular profiles of another cell type from the same individual. The analysis revealed a strikingly simple organizational architecture. The complex array of molecular changes across cell types collapsed into a separable model consisting of a single donor-specific molecular state coupled with invariant linear mappings. This model captured 72 percent of the total reproducible molecular variance across the dataset. The fixed linear mappings defined cell-type identity across all individuals, while the underlying donor state tracked how far a specific brain had shifted due to aging or Alzheimer's disease. Mechanistically, these findings redefine how neurodegenerative pathology manifests across different brain regions and cell populations. Rather than Alzheimer's disease triggering fundamentally unique molecular programs in every cell type, the disease alters a single global state unique to each donor. This baseline state reflects the shared physiological stress, metabolic decline, or genomic strain experienced by the individual's brain as a whole. This shared baseline projects through cell-type-specific linear mappings that act like rigid physical filters. An astrocyte and a neuron transform the underlying drift into distinct patterns of open chromatin and gene expression, but the rules governing that transformation remain constant across young, old, healthy, and diseased brains. This architecture echoes developmental landscapes proposed by early biologists, demonstrating that mature brain tissue maintains fixed structural pathways through which disparate cellular identities express a single unified aging trajectory. Understanding that molecular variation across cell types relies on an invariant linear template transforms how researchers interpret multi-omic brain data. Instead of searching for hundreds of isolated cell-specific disease drivers, scientists can focus on systemic factors that cause an individual's core molecular state to shift. If this separable model holds across wider populations, diagnostic tools could eventually estimate an individual's global brain state from accessible cellular subsets rather than requiring exhaustive profiling of every distinct neural region. However, these mathematical transformations rely on post-mortem human brain data, which capture stationary snapshots of late-stage disease rather than real-time dynamic shifts in living tissue. Translating this computational framework into clinical utility will require longitudinal validation in animal models and living human cohorts to determine how early in life an individual's molecular state begins its pathological trajectory. Post-mortem analysis of 436 human brains revealed that a single global molecular state dictates variation across six major cell types. A model using invariant linear transformations captured 72 percent of total reproducible molecular variance across healthy and Alzheimer's brains. Cellular identities act as fixed physical filters, transforming a donor's shared global state into distinct chromatin profiles and RNA transcripts. Reported from The Separable Organization of Molecular Variation in the Brain (bioRxiv immunology and cell biology)."
+    },
+    "mpt_job": {
+      "status": "ready_for_mpt",
+      "subject": "Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's",
+      "article_url": "https://agewellbrief.com/brief/2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0/",
+      "video_aspect": "9:16",
+      "voice_name": "en-US-AvaNeural",
+      "script": "From Agewell Brief: Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's. A study of hundreds of post-mortem human brains reveals that diverse molecular shifts across cell types stem from a single underlying baseline state filtered through rigid cell-type templates. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774981v1?rss=1",
+      "trend": null,
+      "text_fore_color": "#FAF6EE",
+      "highlight_color": "#C98B3B",
+      "stroke_color": "#181A1B",
+      "stroke_width": 2,
+      "font_size": 46,
+      "subtitle_bottom_margin": 210,
+      "max_words_per_line": 4,
+      "active_word_scale": 1.06,
+      "uppercase_keywords": false,
+      "bold_keywords": true,
+      "subtitle_bg_color": "rgba(24, 26, 27, 0.82)",
+      "subtitle_bg_padding": 12,
+      "subtitle_glow_enabled": false,
+      "requires_video_qa": false
+    },
+    "facebook": {
+      "title": "Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's\n\nA study of hundreds of post-mortem human brains reveals that diverse molecular shifts across cell types stem from a single underlying baseline state filtered through rigid cell-type templates.",
+      "link_url": "https://agewellbrief.com/brief/2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0/"
+    },
+    "tiktok": {
+      "hook": "Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's",
+      "script": "From Agewell Brief: Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's. A study of hundreds of post-mortem human brains reveals that diverse molecular shifts across cell types stem from a single underlying baseline state filtered through rigid cell-type templates. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+      "caption": "Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+      "link_in_bio": "https://agewellbrief.com/brief/2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0/",
+      "media_status": "ready_for_mpt"
+    },
+    "youtube": {
+      "title": "Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's",
+      "description": "From Agewell Brief: Fixed Cellular Filters Transform One Shared Brain State to Drive Aging and Alzheimer's. A study of hundreds of post-mortem human brains reveals that diverse molecular shifts across cell types stem from a single underlying baseline state filtered through rigid cell-type templates. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-29-fixed-cellular-filters-transform-one-shared-brain-state-to-drive-aging-e5230fb0/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+      "media_status": "ready_for_mpt"
+    }
+  },
+  "platforms": {
+    "facebook": {
+      "status": "pending",
+      "request_id": null,
+      "job_id": null,
+      "updated_at": "2026-12-29T01:26:27.552013+00:00"
+    },
+    "tiktok": {
+      "status": "pending",
+      "request_id": null,
+      "job_id": null,
+      "updated_at": "2026-12-29T01:26:27.552024+00:00"
+    },
+    "youtube": {
+      "status": "pending",
+      "request_id": null,
+      "job_id": null,
+      "updated_at": "2026-12-29T01:26:27.552028+00:00"
+    }
+  }
+}
