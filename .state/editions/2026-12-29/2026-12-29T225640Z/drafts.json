@@ -1,0 +1,56 @@
+[
+  {
+    "article_id": "d929e0bdea50de3531f468b7",
+    "content_type": "signal",
+    "source_title": "Exploratory investigation of a Camellia sinensis extract rich in galloylated catechin dimers during aging in Caenorhabditis elegans: effects on intestinal barrier integrity, survival, and transcriptional responses",
+    "draft": {
+      "headline": "Galloylated Tea Catechin Dimers Protect Nematode Intestinal Barriers and Extend Lifespan",
+      "dek": "A standardized Camellia sinensis extract rich in galloylated catechin dimers reduced age-related gut permeability and extended median lifespan in Caenorhabditis elegans.",
+      "bullets": [
+        "Continuous dietary exposure to a dimer-rich tea extract reduced age-related gut permeability in nematodes by 17.8 percent.",
+        "Treated worms exhibited a 9.1 percent increase in median lifespan under a natural-aging paradigm.",
+        "Transcriptomic profiling revealed shifted expression in gene clusters governing epithelial maintenance and cellular redox regulation."
+      ],
+      "caveat": "These findings are derived entirely from an invertebrate nematode model using surrogate aging metrics and require rigorous functional validation in mammalian systems.",
+      "sections": [],
+      "paragraphs": [
+        "Researchers evaluated the physiological and transcriptomic effects of a specialized Camellia sinensis extract enriched in galloylated catechin dimers, specifically dimers of epigallocatechin gallate and epicatechin gallate, using the nematode Caenorhabditis elegans. Administered continuously throughout adulthood via a microfluidic platform, the dimer-rich extract reduced age-related gut permeability by 17.8 percent and increased median lifespan by 9.1 percent compared with a placebo group. Whole-organism transcriptomic profiling revealed that the treatment altered the expression of genes governing cellular redox regulation, epithelial maintenance, and neuromodulatory signaling. Because these dimeric catechins possess multiple aromatic rings and abundant hydroxyl groups, their structural architecture provides enhanced redox-active properties that likely coordinate epithelial stress responses and protect intestinal barrier function during aging.",
+        "While these findings highlight the biological activity of complex tea polyphenols, the study relies on an invertebrate model and utilizes surrogate aging metrics that do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits in humans. Furthermore, certain compounds including the target dimers were quantified relative to a catechin monomer reference standard rather than absolute compound-specific concentrations, necessitating future functional validation in mammalian systems to establish translational relevance."
+      ],
+      "autoresearch_antecedents": [
+        {
+          "scientist": "Douglas C. Wallace",
+          "year": "2005",
+          "discovery": "Demonstrated that aging tracks the progressive erosion of mitochondrial bioenergetic capacity, providing the evolutionary and metabolic rationale for how dietary polyphenols like Camellia sinensis catechins can preserve cellular redox homeostasis and extend nematode lifespan."
+        },
+        {
+          "scientist": "Denham Harman",
+          "year": "1956",
+          "discovery": "Formulated the free radical theory of aging, establishing the foundational paradigm that exogenous antioxidants and polyphenolic compounds can mitigate cumulative oxidative damage to extend functional longevity and preserve barrier integrity."
+        }
+      ],
+      "evidence_position": "emerging"
+    },
+    "rules": [
+      "Keep the headline crisp (8-13 words) with a strong active verb and the specific finding; preserve its factual meaning.",
+      "Preserve all methodological caveats and return exactly three sharp bullets.",
+      "Preserve the exact count of sections when sections are present, and the exact count of paragraphs when paragraphs are present.",
+      "Translate dense textbook nominalizations into lucid, concrete physical English without losing mechanistic rigor.",
+      "Never add generic sleep, diet, or exercise advice to laboratory, animal, or post-mortem studies, and never invent claims or studies.",
+      "Never extrapolate a narrow surrogate biomarker (such as blood DNA methylation clocks) into a blanket dismissal of botanical, herbal, or nutritional supplements as a class; keep conclusions scoped to the exact compounds and markers tested.",
+      "Avoid em dashes where commas, colons, or periods read cleaner."
+    ],
+    "bullets": [
+      "Continuous dietary exposure to a dimer-rich tea extract reduced age-related gut permeability in nematodes by 17.8 percent.",
+      "Treated worms exhibited a 9.1 percent increase in median lifespan under a natural-aging paradigm.",
+      "Transcriptomic analysis showed differential expression in gene clusters tied to epithelial maintenance and redox regulation."
+    ],
+    "paragraphs": [
+      "Researchers evaluated the physiological and transcriptomic effects of a specialized Camellia sinensis extract enriched in galloylated catechin dimers, specifically dimers of epigallocatechin gallate and epicatechin gallate, using the nematode Caenorhabditis elegans. Administered continuously throughout adulthood via a microfluidic platform, the dimer-rich extract reduced age-related gut permeability by 17.8 percent and increased median lifespan by 9.1 percent compared with a placebo group. Whole-organism transcriptomic profiling revealed that the treatment altered the expression of genes governing cellular redox regulation, epithelial maintenance, and neuromodulatory signaling. Because these dimeric catechins possess multiple aromatic rings and abundant hydroxyl groups, their structural architecture provides enhanced redox-active properties that likely coordinate epithelial stress responses and protect intestinal barrier function during aging.",
+      "While these findings highlight the biological activity of complex tea polyphenols, the study relies on an invertebrate model and utilizes surrogate aging metrics that do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits in humans. Furthermore, certain compounds including the target dimers were quantified relative to a catechin monomer reference standard rather than absolute compound-specific concentrations, necessitating future functional validation in mammalian systems to establish translational relevance."
+    ],
+    "headline": "Tea Extract Rich in Galloylated Dimers Preserves Intestinal Barrier Integrity in Nematodes",
+    "dek": "A standardized Camellia sinensis extract rich in galloylated catechin dimers reduced age-related gut permeability and extended median lifespan in Caenorhabditis elegans.",
+    "caveat": "These findings are derived entirely from an invertebrate nematode model using surrogate aging metrics and require rigorous functional validation in mammalian systems."
+  }
+]

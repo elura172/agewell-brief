@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Tracks trajectories of immunoglobulin G glycosylation across cohorts in relation to mortality and dementia, lacking a detailed causal cellular mechanism or experimental intervention.",
+      "angle": "How specific glycan markers change during aging",
+      "mode": "agent"
+    },
+    "a36c08c0a46cc1c7f587d202": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "review overview",
+      "reason": "Broad review of the gut-organ axis and probiotics in healthy aging; offers standard general background rather than a specific novel mechanistic discovery.",
+      "angle": "Targeting microbial metabolites to reinforce the gut-brain barrier",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "pharmacological review",
+      "reason": "Extensive review summarizing nearly 200 small-molecule anti-Alzheimer's agents across multiple pathways, but represents a literature compilation rather than a breakthrough experimental finding.",
+      "angle": "Multi-target small molecules in neurodegeneration",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "observational association",
+      "reason": "Examines artificial outdoor light at night linked to accelerated brain aging, relying primarily on epidemiological patterns rather than tracking an isolated cellular mechanism.",
+      "angle": "Circadian disruption from urban light pollution",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "bibliometric analysis",
+      "reason": "Bibliometric mapping of GLIM malnutrition criteria literature trends; lacks direct biological or healthspan data.",
+      "angle": "Global research output on malnutrition criteria in older adults",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational cohort correlation",
+      "reason": "Investigates sleep duration and insomnia relative to impaired intrinsic capacity using population study data without a core cellular pathway analysis.",
+      "angle": "Sleep habits and functional capacity decline",
+      "mode": "agent"
+    },
+    "2a490ee75b5f0d821f3182ea": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "microbial metabolite mechanism",
+      "reason": "Demonstrates specific cytoprotective effects and oxidative stress mitigation in Neuro-2a cells and D-galactose-treated mice using Lactobacillus kefiranofaciens K6 cell-free supernatant.",
+      "angle": "Cell-free bacterial supernatants counter oxidative neuronal stress",
+      "mode": "agent"
+    },
+    "d929e0bdea50de3531f468b7": {
+      "score": 64,
+      "decision": "commission",
+      "novelty_type": "botanical polyphenol mechanism",
+      "reason": "Isolates and tests galloylated dimeric catechins (EGCG and ECG dimers) from Camellia sinensis in C. elegans, mapping intestinal barrier integrity protection and transcriptional pathways.",
+      "angle": "Tea-derived dimer catechins protect intestinal barrier integrity",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "archival review",
+      "reason": "Refers to a previously published review on circadian and sleep rhythm dysfunction in early Alzheimer's disease stages.",
+      "angle": "Early circadian dysfunction in neurodegeneration",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "2a490ee75b5f0d821f3182ea",
+    "d929e0bdea50de3531f468b7"
+  ],
+  "held_back": [
+    "af9a6aca9c684a1ec7ffc8bc",
+    "a36c08c0a46cc1c7f587d202",
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "01303360b406aea8fab0d93b",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
