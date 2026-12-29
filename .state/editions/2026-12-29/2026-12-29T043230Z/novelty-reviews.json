@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "1c58511eddd9229c18304bd4": {
+      "score": 68,
+      "decision": "commission",
+      "novelty_type": "biophysical_mechanism",
+      "reason": "Identifies alpha-ketoglutarate (α-KG) as the specific microbial effector metabolite downstream of XOS and Akkermansia, detailing its precise mechanism via OXGR1-ROCK1/MLCK-p-MLC-2 signaling to restore the intestinal barrier.",
+      "angle": "How a specific gut microbial metabolite (α-KG) directly repairs the intestinal barrier to reverse gestational metabolic dysfunction via OXGR1 signaling.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "literature_review",
+      "reason": "Broad narrative review summarizing nearly 200 known small-molecule AD targets and scaffolds without presenting a distinct, novel experimental finding.",
+      "angle": "Comprehensive overview of small-molecule drug development strategies targeting Alzheimer's disease pathways.",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational_association",
+      "reason": "Broad lifestyle/environmental news item linking artificial light at night to faster brain aging without detailing a novel, concrete cellular pathway in the text provided.",
+      "angle": "The hidden cost of bright urban night lights on circadian rhythms and brain aging.",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "bibliometric_analysis",
+      "reason": "Pure bibliometric meta-research analyzing publishing trends, country outputs, and author networks regarding the GLIM malnutrition criteria. Lacks biological or physiological mechanisms.",
+      "angle": "Mapping the rapid global rise in research on GLIM malnutrition criteria among older adults.",
+      "mode": "agent"
+    },
+    "2b88083adde0722bf733c917": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "observational_epidemiology",
+      "reason": "Observational cross-sectional study on cumulative lifestyle risk and adolescent obesity. Lacks healthy aging relevance for our target audience and relies on observational epidemiological associations.",
+      "angle": "How combined lifestyle risks non-linearly compound adolescent obesity risk.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 22,
+      "decision": "hold",
+      "novelty_type": "agricultural_toxicology",
+      "reason": "Focuses on agricultural plant toxicology (cucumber seedlings hydroponics) under microplastics and heavy metal exposure. Lacks human aging or clinical health relevance.",
+      "angle": "LA-ICP-MS imaging uncovers how irregular microplastics worsen heavy metal toxicity in crops.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "empty_summary",
+      "reason": "The candidate entry contains no abstract or substantial text summary to evaluate a new specific mechanism.",
+      "angle": "Early sleep-wake and circadian disruptors in pre-symptomatic Alzheimer's disease.",
+      "mode": "agent"
+    },
+    "15e2099479d7809000ce5189": {
+      "score": 72,
+      "decision": "commission",
+      "novelty_type": "unusual_result",
+      "reason": "Reveals a striking sex-dimorphic divergence where post-learning sleep disruption mediated by orexin/hypocretin neuron manipulation selectively impairs memory consolidation in females but not males.",
+      "angle": "Sex-specific vulnerability in memory consolidation: Why orexin-driven sleep disruptions impair memory in females while sparing males.",
+      "mode": "agent"
+    },
+    "ad7a3db1d3e8e16c7f8cc6d0": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "specific_neuroanatomical_signature",
+      "reason": "Identifies precise neuroanatomical markers (amygdala and middle temporal gyrus atrophy, alongside choroid plexus enlargement) that specifically define the transition from cognitive stability to Alzheimer's impairment in Down Syndrome.",
+      "angle": "Mapping the structural tipping point: Amygdala volume and choroid plexus changes mark the onset of Alzheimer's in Down Syndrome.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "1c58511eddd9229c18304bd4",
+    "15e2099479d7809000ce5189",
+    "ad7a3db1d3e8e16c7f8cc6d0"
+  ],
+  "held_back": [
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "2b88083adde0722bf733c917",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
