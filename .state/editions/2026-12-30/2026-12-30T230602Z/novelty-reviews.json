@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "Observational Biomarker Trajectory",
+      "reason": "Analyzes IgG glycosylation changes in cohort data, but lacks experimental intervention or concrete cellular mechanism explaining how altered glycans drive pathology.",
+      "angle": "IgG Glycosylation as a Longitudinal Biomarker for Mortality and Dementia Risk",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "Broad Literature Review",
+      "reason": "A high-level summary review of ~200 small molecules across established targets without presenting a single novel biological breakthrough or original experimental finding.",
+      "angle": "Comprehensive Review of Small-Molecule Pipeline and Chemical Scaffolds in Alzheimer's Therapy",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "Observational Environmental Epidemiology",
+      "reason": "Correlates outdoor artificial light at night with brain aging indicators, missing precise molecular/cellular mechanisms beyond general circadian disruption.",
+      "angle": "How Outdoor Light Pollution Correlates with Accelerated Brain Aging Markers",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "Bibliometric Analysis",
+      "reason": "Meta-research reporting publication counts and author networks for screening criteria (GLIM); offers no physiological, biological, or clinical mechanism.",
+      "angle": "Bibliometric Trends in Malnutrition Screening Criteria for Geriatric Care",
+      "mode": "agent"
+    },
+    "bd117b2f46474bcf45354cb3": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "Pediatric Behavioral Intervention",
+      "reason": "Focuses on primary school children and family educational toolkits without relevance to adult aging, cellular biology, or healthspan mechanisms.",
+      "angle": "Development of a Family-Centered Educational Toolkit for Childhood Lifestyle Habits",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "Observational Epidemiology",
+      "reason": "Lacks text details in submission, but title points to routine epidemiological association between sleep/insomnia and intrinsic capacity without biological mechanism.",
+      "angle": "Impact of Sleep Patterns on Intrinsic Capacity in Older Adults",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 22,
+      "decision": "hold",
+      "novelty_type": "Plant Toxicology",
+      "reason": "Focuses on agricultural plant exposure (cucumber seedlings to microplastics and cadmium), falling into the non-human/crop toxicity filter criteria.",
+      "angle": "Visualizing Microplastic and Heavy Metal Synergistic Toxicity in Plant Vascular Tissue",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "Historical / Broad Review Entry",
+      "reason": "Minimal content payload referencing a 2023 paper on early AD sleep disruption; redundant with existing coverage on circadian rhythms in neurodegeneration.",
+      "angle": "Early-Stage Circadian Rhythms Disruption in Alzheimer's Pathogenesis",
+      "mode": "agent"
+    },
+    "2b88083adde0722bf733c917": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "Adolescent Observational Cohort",
+      "reason": "Cross-sectional statistical analysis of lifestyle risks and obesity in school-aged adolescents; lacks aging context and physical mechanism.",
+      "angle": "Cumulative Lifestyle Risk Scoring for Adolescent Obesity",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "bd117b2f46474bcf45354cb3",
+    "01303360b406aea8fab0d93b",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35",
+    "2b88083adde0722bf733c917"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}
