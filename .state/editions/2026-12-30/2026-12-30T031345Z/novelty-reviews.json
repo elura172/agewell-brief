@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "epidemiological correlation",
+      "reason": "Observational cohort study examining antibody glycosylation patterns with dementia/mortality without probing or isolating a specific biological/cellular mechanism.",
+      "angle": "Investigate how specific post-translational modifications of immunoglobulins alter immune cell signaling in neurodegeneration.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "broad literature review",
+      "reason": "A generic, broad review of nearly 200 small molecules across established AD targets lacking a focused, groundbreaking single finding or new mechanistic pathway.",
+      "angle": "Focus on a specific novel multi-target small molecule candidate in clinical trials rather than a broad survey.",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Correlates light pollution/ALAN with brain aging; lacks direct experimental validation of biological pathways or molecular mechanisms in tissues.",
+      "angle": "Examine how specific spectrum night-light exposure disrupts pineal melatonin synthesis and microglial clearance pathways in animal models.",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "bibliometric metadata analysis",
+      "reason": "Bibliometric analysis measuring publication counts and author networks; lacks any biological, clinical, or mechanistic content.",
+      "angle": "Skip metadata summaries and report directly on clinical validation trials of the GLIM criteria in sarcopenia.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "epidemiological association",
+      "reason": "Observational cohort association linking sleep duration to intrinsic capacity scores; contains no molecular or cellular mechanism.",
+      "angle": "Examine the cellular pathways linking sleep fragmentation to glymphatic clearance failure in older human cohorts.",
+      "mode": "agent"
+    },
+    "2a490ee75b5f0d821f3182ea": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "specific probiotic strain mechanism",
+      "reason": "Demonstrates specific bacterial isolate (Lactobacillus kefiranofaciens K6) and its cell-free supernatant attenuating systemic/neuro-inflammation and ROS in a D-galactose accelerated aging model.",
+      "angle": "How metabolites from specific kefir strains shield neuro-2a cells and mouse hippocampus from oxidative damage.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "plant agricultural bioaccumulation",
+      "reason": "Commercial plant agriculture study examining microplastics and heavy metal toxicity in cucumber seedlings; no human aging relevance.",
+      "angle": "None relevant for an aging and longevity health brief.",
+      "mode": "agent"
+    },
+    "bcbd22f157282da18b62b450": {
+      "score": 50,
+      "decision": "hold",
+      "novelty_type": "functional neuroimaging correlation",
+      "reason": "Correlates cerebellar fMRI resting-state connectivity to working memory across psychosis; interesting functional neuroanatomy but lacks cellular or physiological intervention/mechanism.",
+      "angle": "Look for targeted neuromodulation trials that physically alter within-cerebellar circuits to improve cognitive flexibility.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "outdated review paper",
+      "reason": "Re-syndicated 2023 paper on circadian disruption in early AD; lacks fresh novel findings or actionable updates.",
+      "angle": "Focus on 2026 mechanistic breakthroughs connecting peripheral circadian clock genes directly to microglial amyloid clearance.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "2a490ee75b5f0d821f3182ea"
+  ],
+  "held_back": [
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "01303360b406aea8fab0d93b",
+    "9404da098bb029ddba1c98c8",
+    "bcbd22f157282da18b62b450",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
