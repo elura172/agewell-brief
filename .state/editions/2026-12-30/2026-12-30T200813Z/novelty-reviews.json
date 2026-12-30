@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Observational cohort study linking antibody glycosylation trajectories to mortality and dementia. Lacks a concrete, tested biological or biophysical mechanism demonstrating how specific IgG glycan structures directly drive neural or vascular pathology.",
+      "angle": "IgG glycosylation patterns as a biomarker trajectory for aging trajectories.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 32,
+      "decision": "hold",
+      "novelty_type": "literature review",
+      "reason": "A broad review covering nearly 200 small molecules across canonical Alzheimer's targets. It synthesizes existing literature rather than presenting a novel empirical discovery or a specific mechanistic breakthrough.",
+      "angle": "Systematic mapping of small-molecule strategies in Alzheimer's drug development.",
+      "mode": "agent"
+    },
+    "9a6bbf7e595bc3158527597e": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "observational association",
+      "reason": "Correlates outdoor artificial light at night (ALAN) with accelerated brain aging. While practically relevant, it relies on broad observational epidemiological tracking without investigating a specific cellular or biophysical mechanism in human tissue.",
+      "angle": "How light pollution intersects with circadian disruption and structural brain aging.",
+      "mode": "agent"
+    },
+    "78039312763796275e49b0c0": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "bibliometric analysis",
+      "reason": "This is a meta-research study analyzing publication output, citations, and geographic trends around the GLIM malnutrition criteria. It contains no primary physiological, clinical, or biological data.",
+      "angle": "Mapping the global growth of malnutrition research using GLIM criteria in geriatrics.",
+      "mode": "agent"
+    },
+    "bd117b2f46474bcf45354cb3": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "pediatric behavioral intervention",
+      "reason": "Describes an educational toolkit ('A spasso con Lupo') designed for primary school children and their families. It is completely off-target for adult healthspan, gerontology, or aging biology.",
+      "angle": "Family-centered behavioral change toolkits for childhood lifestyle habits.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Observational study examining sleep duration/insomnia and intrinsic capacity in older adults using ELSA cohort data. Lacks mechanistic depth or causal molecular pathways.",
+      "angle": "Evaluating sleep disturbances as longitudinal predictors of physical and cognitive intrinsic capacity.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 12,
+      "decision": "hold",
+      "novelty_type": "agricultural / botanical toxicity",
+      "reason": "Investigates microplastic and cadmium co-exposure in cucumber seedlings. It is a plant toxicology study with no direct human healthspan or aging translation.",
+      "angle": "Synergistic environmental toxicity of microplastics and heavy metals in agricultural crop seedlings.",
+      "mode": "agent"
+    },
+    "bcbd22f157282da18b62b450": {
+      "score": 62,
+      "decision": "commission",
+      "novelty_type": "specific neural mechanism / imaging",
+      "reason": "Uses rigorous high-resolution fMRI (CERFpipe pipeline targeting 34 subregions) across psychotic disorders and healthy controls. Identifies that global within-cerebellar functional connectivity directly correlates with cognitive composite scores (working memory in particular) across diagnostic boundaries.",
+      "angle": "Beyond the cerebrum: How within-cerebellar functional networks serve as a transdiagnostic engine for working memory and cognitive capacity.",
+      "mode": "agent"
+    },
+    "39c6dc6485c5ad778cf80f35": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "older publication / summary placeholder",
+      "reason": "Represents an older 2023 paper with no abstract provided in the metadata beyond a title repeating the paper citation. Too generic and outdated for immediate newsroom commissioning.",
+      "angle": "Circadian and sleep rhythm breakdowns in preclinical stage Alzheimer's disease.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "bcbd22f157282da18b62b450"
+  ],
+  "held_back": [
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "9a6bbf7e595bc3158527597e",
+    "78039312763796275e49b0c0",
+    "bd117b2f46474bcf45354cb3",
+    "01303360b406aea8fab0d93b",
+    "9404da098bb029ddba1c98c8",
+    "39c6dc6485c5ad778cf80f35"
+  ],
+  "mode": "agent"
+}
