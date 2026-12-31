@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Endogenous Electric Fields Scale With Contrast To Tune Neural Gain. Primate recordings reveal that local extracellular electric fields scale with visual contrast, demonstrating that endogenous biophysical forces actively tune neural responsiveness. Neuroscientists have long treated the brain's extracellular electric fields as passive exhaust. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776948v1?rss=1",
-  "trend": null,
+  "trend": {
+    "rank": 3,
+    "reader_visits": 49
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#C98B3B",
   "stroke_color": "#181A1B",
