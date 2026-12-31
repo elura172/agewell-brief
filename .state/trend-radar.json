@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:27:54.802057+00:00",
+  "generated_at": "2026-12-31T22:57:45.520881+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
     {
@@ -55,47 +55,6 @@
           "published": "Wed, 28 Jan 2026 12:04:50 GMT",
           "seed": "consumer safety",
           "category": "consumer safety"
-        }
-      ]
-    },
-    {
-      "topic": "dementia disruption everyday higher linked risk this",
-      "headline": "This Everyday Disruption Was Linked To A 50% Higher Dementia Risk - MindBodyGreen",
-      "category": "sleep health",
-      "score": 21.0,
-      "mention_count": 3,
-      "source_count": 3,
-      "sources": [
-        "Inside Precision Medicine",
-        "MindBodyGreen",
-        "UT Southwestern"
-      ],
-      "newest": "2026-12-13T08:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "This Everyday Disruption Was Linked To A 50% Higher Dementia Risk - MindBodyGreen",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDF1N3JFRkcyWk9jdW4tQWQ0Q3BfcDdQTTR4VjJHNjliaWYzNkhMdTJVU25UZFIwdHUyUExnUEw1LV9HUEYwaUFVNnRUOFdBbW41TXJ0Nm9yc21HRGtHQ001ekZCcm9YS244SzVMaW1iQmFHc0MwVEd1M0w2VzRJMWRtdWFlc3lXUlBpbGFtUllVUDhwSWd2N1BiRFVKQUhJR3A0OW5NLVh5clk2WUM3OTF2Nm5iV3lLalE?oc=5",
-          "source": "MindBodyGreen",
-          "published": "Sun, 13 Dec 2026 08:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        },
-        {
-          "title": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOG5nLXEwMEg0aDdOM3Q0eko3NkV5RUFXNGJ2SGZZTjRjaHBnV0lUSGl2NTY1Z2dzbTBVdGdMWnV3WXRfZVl3WENDRlFZbGdiS0VRdU1Oa1liM2Z0UU5wZ3hQWlZxQnVSalhRMWxzdWd0NDVvSlFOYzByZ2RwdlFCSU5rcGFaYlpDemQ0V1pmNTNmUFRoVWZlNDBWOFhmM2pYbkMweWxHUXVTdw?oc=5",
-          "source": "UT Southwestern",
-          "published": "Mon, 26 Jan 2026 08:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        },
-        {
-          "title": "Circadian Rhythm Disruption Linked to Higher Dementia Risk - Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1dUSzRJN1lSZGI4aVUtcmZzLUFsN016T3lMcVNIbWRXeWwxc3N2Q1RKTHRNV2plaXFHb2RfdTRTb1dmMFNIUlRKV3NTblJEVlhXcVlUM0IzcHZTSzlQa3Bzd0dXQXNQZUhoQXc1dWtwLURncGJiblp3bDlycU5aWWxlZTRjVi1tUVFEZWRoenZ5Q2M3NHk5cGtKbGFIWHd2VFFNXzFEb1U5THExUjZyYWdQa3BxSGJQZFdiR1MwQXdWazA?oc=5",
-          "source": "Inside Precision Medicine",
-          "published": "Mon, 05 Jan 2026 08:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
         }
       ]
     },
@@ -200,6 +159,70 @@
           "source": "Neuroscience News",
           "published": "Sat, 16 May 2026 07:00:00 GMT",
           "seed": "brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "dementia disruption everyday higher linked risk this",
+      "headline": "This Everyday Disruption Was Linked To A 50% Higher Dementia Risk - MindBodyGreen",
+      "category": "sleep health",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "MindBodyGreen",
+        "UT Southwestern"
+      ],
+      "newest": "2026-12-13T08:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "This Everyday Disruption Was Linked To A 50% Higher Dementia Risk - MindBodyGreen",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDF1N3JFRkcyWk9jdW4tQWQ0Q3BfcDdQTTR4VjJHNjliaWYzNkhMdTJVU25UZFIwdHUyUExnUEw1LV9HUEYwaUFVNnRUOFdBbW41TXJ0Nm9yc21HRGtHQ001ekZCcm9YS244SzVMaW1iQmFHc0MwVEd1M0w2VzRJMWRtdWFlc3lXUlBpbGFtUllVUDhwSWd2N1BiRFVKQUhJR3A0OW5NLVh5clk2WUM3OTF2Nm5iV3lLalE?oc=5",
+          "source": "MindBodyGreen",
+          "published": "Sun, 13 Dec 2026 08:00:00 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        },
+        {
+          "title": "Changes in circadian rhythms linked to higher dementia risk: Newsroom - UT Southwestern",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOG5nLXEwMEg0aDdOM3Q0eko3NkV5RUFXNGJ2SGZZTjRjaHBnV0lUSGl2NTY1Z2dzbTBVdGdMWnV3WXRfZVl3WENDRlFZbGdiS0VRdU1Oa1liM2Z0UU5wZ3hQWlZxQnVSalhRMWxzdWd0NDVvSlFOYzByZ2RwdlFCSU5rcGFaYlpDemQ0V1pmNTNmUFRoVWZlNDBWOFhmM2pYbkMweWxHUXVTdw?oc=5",
+          "source": "UT Southwestern",
+          "published": "Mon, 26 Jan 2026 08:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "alzheimer before body clock disruptions loss memory occur years",
+      "headline": "What Our Body Clocks May Say About Our Alzheimer’s Risk - Fisher Center for Alzheimer's Research Foundation",
+      "category": "sleep health",
+      "score": 14.0,
+      "mention_count": 2,
+      "source_count": 2,
+      "sources": [
+        "Fisher Center for Alzheimer's Research Foundation",
+        "WashU Medicine"
+      ],
+      "newest": "2026-01-14T08:00:00+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEFEei1UNEFRM1RuZnJUaE81VTJidTlLMm9iU3JsbUpYV3hkQnhLM3psOWZPRDRocFI0V09NZ0kzcmVSTE1IMUpGUGFNeXF6dFN0NjcyM0d6ejJ0TkpjVWJuTUFkUjJ5cUFHRXRyYzV1d3gyd0lSMzhNUG1ZWHlsTXh4aFo3NUdEbW5pQlkydng0OGhQdHRJ?oc=5",
+          "source": "WashU Medicine",
+          "published": "Sat, 05 Oct 2024 09:18:09 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        },
+        {
+          "title": "What Our Body Clocks May Say About Our Alzheimer’s Risk - Fisher Center for Alzheimer's Research Foundation",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1p2THhnTTY0WDZkSXBGZHdCdGpaclJnb0dCdkFxZ0dCUGRlMEltMnNVMlRZRkNLRXlVSzNBaV81emNwUzh0RlR5THZlSE9GZXZoSjFZN1QzcTlMYXVHcDhNaVd2MmRFVmxUeVczaGR3WHNncElmRTQ0Z3dJRXRSNzNrUGRERlR4NDJBWEw5NlZRdmVydy1nOVYxZUNlYW8?oc=5",
+          "source": "Fisher Center for Alzheimer's Research Foundation",
+          "published": "Wed, 14 Jan 2026 08:00:00 GMT",
+          "seed": "circadian brain health",
           "category": "brain health"
         }
       ]
@@ -828,6 +851,29 @@
       ]
     },
     {
+      "topic": "alzheimer decline fish prevent related supplements",
+      "headline": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
+      "category": "brain health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Keck Medicine of USC"
+      ],
+      "newest": "2026-06-18T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkdyLXc2aGFrSG4zRklEZHVGbWMxeXZOekwxX01uWlE4STBtY3NnQWhacU5HMUtNNk9sT292cV8wMXc3Rm1JMERNRWJqaU9xdXp1T0xwTjdGcU5hZklNR0xhanpfcElwSlJ5eTBZSkpOSTZKSlVxMmQxODhUcXItam5UajJqWDZvN0lFVGJ3R3pLMURzR3lEcUVn?oc=5",
+          "source": "Keck Medicine of USC",
+          "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "seed": "brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
       "topic": "advice basic cognition improved lifestyle more program than this",
       "headline": "This lifestyle program improved cognition 55% more than basic health advice - Science Daily",
       "category": "brain health",
@@ -874,29 +920,6 @@
       ]
     },
     {
-      "topic": "alzheimer decline fish prevent related supplements",
-      "headline": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
-      "category": "brain health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Keck Medicine of USC"
-      ],
-      "newest": "2026-06-18T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Fish oil supplements may not prevent Alzheimer’s-related decline - Keck Medicine of USC",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkdyLXc2aGFrSG4zRklEZHVGbWMxeXZOekwxX01uWlE4STBtY3NnQWhacU5HMUtNNk9sT292cV8wMXc3Rm1JMERNRWJqaU9xdXp1T0xwTjdGcU5hZklNR0xhanpfcElwSlJ5eTBZSkpOSTZKSlVxMmQxODhUcXItam5UajJqWDZvN0lFVGJ3R3pLMURzR3lEcUVn?oc=5",
-          "source": "Keck Medicine of USC",
-          "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-          "seed": "brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
       "topic": "cognitive dementia incidence later linked lower speed training years",
       "headline": "Cognitive Speed Training Linked to Lower Dementia Incidence Up To 20 Years Later - Johns Hopkins Medicine",
       "category": "brain health",
@@ -920,23 +943,23 @@
       ]
     },
     {
-      "topic": "boost brain foods fueling give memory that your",
-      "headline": "3 Memory-Fueling Foods That Give Your Brain a Boost - Cleveland Clinic Health Essentials",
+      "topic": "according boost brain doctors immediately simple ways your",
+      "headline": "8 Simple Ways You Can Boost Your Brain Health Immediately, According to Doctors - Women's Health",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Cleveland Clinic Health Essentials"
+        "Women's Health"
       ],
-      "newest": "2026-04-14T07:00:00+00:00",
+      "newest": "2026-09-29T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "3 Memory-Fueling Foods That Give Your Brain a Boost - Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BQjZaR2Z3bzdETDJWOHFPdkd4eTNzN3pWN0JjUml0MGRqRjdPaThjekloY3JoWlF2eFJmRDJvN0RVeEdrdERGZzMwakEtSGVzd0hocUZYRFFVQQ?oc=5",
-          "source": "Cleveland Clinic Health Essentials",
-          "published": "Tue, 14 Apr 2026 07:00:00 GMT",
+          "title": "8 Simple Ways You Can Boost Your Brain Health Immediately, According to Doctors - Women's Health",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNktBWVoybDJFaWZhS3FfODNySDZBM3pGVEZHVnFpMjJ1bmtmTF9LZGFhYVhDNVBRYVppUkh1WHphQmYya2F0Yk82OHRfSk8wT2JUNWIxWk1qeTFyYy1TdzVyUHhYdUpnelpnLVZybUpYT0FqaExwdHB2TGRHdnpuc2JsRHVoT2dGSEVrYnlxSGFWdzA?oc=5",
+          "source": "Women's Health",
+          "published": "Tue, 29 Sep 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
         }
@@ -1052,29 +1075,6 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZOEZLYWFxZTFDcVlHb0dBU01yMndIcGZiZF9LUHhDU0JtOU9oT3A3T3c3ZlZKeEV0dEhoUEl6R2k3R2JaYkdmTDBaWGl1d3p0N0VLbW94NGh6c1MzYjgw?oc=5",
           "source": "Nature",
           "published": "Tue, 02 Jun 2026 07:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
-      "topic": "alzheimer before body clock disruptions loss memory occur years",
-      "headline": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "WashU Medicine"
-      ],
-      "newest": "2024-10-05T09:18:09+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeEFEei1UNEFRM1RuZnJUaE81VTJidTlLMm9iU3JsbUpYV3hkQnhLM3psOWZPRDRocFI0V09NZ0kzcmVSTE1IMUpGUGFNeXF6dFN0NjcyM0d6ejJ0TkpjVWJuTUFkUjJ5cUFHRXRyYzV1d3gyd0lSMzhNUG1ZWHlsTXh4aFo3NUdEbW5pQlkydng0OGhQdHRJ?oc=5",
-          "source": "WashU Medicine",
-          "published": "Sat, 05 Oct 2024 09:18:09 GMT",
           "seed": "sleep health",
           "category": "sleep health"
         }
@@ -1978,8 +1978,8 @@
       ]
     },
     {
-      "topic": "alzheimer circadian clock disease dysfunction pathogenesis role",
-      "headline": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis - Nature",
+      "topic": "activity biological commercial digital longitudinal phenotyping rhythms using wearables",
+      "headline": "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables - Nature",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
@@ -1987,14 +1987,14 @@
       "sources": [
         "Nature"
       ],
-      "newest": "2026-11-27T08:00:00+00:00",
+      "newest": "2026-08-22T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cHhHOTBxcUU5SGR5YXo2QzI2c0owMEt4bS1tUk9hUXJCTUplSHpIZERuTDVWSUg5WndkNThhbVA5dWk5SEh5NnpXcTB2Q3RYd1ZScDJmQ296dWJKMTl3?oc=5",
+          "title": "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSmpGelZrMmVVWEZLcFZHSHZLNkZzMGZxRGNjbDZwWFdVM0hNR1NydnFHcEx4cG5UZG1yU2RSZzJzLW1xLWFBaEE3UVQxXzg4VjhyZXAyRjl5WXJfUlNv?oc=5",
           "source": "Nature",
-          "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "published": "Sat, 22 Aug 2026 07:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
         }
@@ -2047,8 +2047,8 @@
       ]
     },
     {
-      "topic": "activity biological commercial digital longitudinal phenotyping rhythms using wearables",
-      "headline": "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables - Nature",
+      "topic": "circadian differences endurance lifelong quality related runners sleep system timing young",
+      "headline": "Age-related differences in circadian timing system and sleep quality in young and older lifelong endurance runners - Nature",
       "category": "brain health",
       "score": 7.0,
       "mention_count": 1,
@@ -2056,14 +2056,14 @@
       "sources": [
         "Nature"
       ],
-      "newest": "2026-08-22T07:00:00+00:00",
+      "newest": "2026-06-04T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Longitudinal digital phenotyping of activity rhythms and biological aging using commercial wearables - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSmpGelZrMmVVWEZLcFZHSHZLNkZzMGZxRGNjbDZwWFdVM0hNR1NydnFHcEx4cG5UZG1yU2RSZzJzLW1xLWFBaEE3UVQxXzg4VjhyZXAyRjl5WXJfUlNv?oc=5",
+          "title": "Age-related differences in circadian timing system and sleep quality in young and older lifelong endurance runners - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RUm1XRHpobDBjZFd0R1dBcnp4ZTJ5b3lXZTBZTWxQMmF0dUR2WU9MOTRtaEZFVjk3UUJveTdZSUZyYkpISnhRQWxrUFk1UUdpVFNxaFNWOHNvaDUyVXFj?oc=5",
           "source": "Nature",
-          "published": "Sat, 22 Aug 2026 07:00:00 GMT",
+          "published": "Thu, 04 Jun 2026 07:00:00 GMT",
           "seed": "circadian brain health",
           "category": "brain health"
         }
@@ -2597,27 +2597,6 @@
       ]
     },
     {
-      "topic": "financial hardship medical memory midlife news persistent poorer processing speed tracks",
-      "headline": "Persistent financial hardship tracks with poorer memory and processing speed by midlife - News-Medical",
-      "category": "brain health",
-      "score": 4.0,
-      "mention_count": 1,
-      "source_count": 0,
-      "sources": [],
-      "newest": "2026-08-02T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Persistent financial hardship tracks with poorer memory and processing speed by midlife - News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbXc0T3J5ejg2MHYwNmNwLVdIeEdWc0V3eG5KYS1iOGhEeEFoWVpPNFZxMWloZU5UUl9mb1doYTZDWGRpanlvbFh0NEZDeGJCOVI1Smh4SFpuS2EwQXhLbXkxcFowd0xjUzcwTmg5dmUxb1U1dVdub3NJcVQyU19nanRLX3ZPam9rSWIzcmJwQzRPbFU3QndJVnpubVcxaDRYOG9aMUlMQmpOQ0FWRV9IZF83NDdOc0FEQURCWXZSOG9HdDdZdWJ4ajM4Z1A2bmpL?oc=5",
-          "source": "",
-          "published": "Sun, 02 Aug 2026 07:00:00 GMT",
-          "seed": "brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
       "topic": "brain care causes cedars down loss memory sinai slow",
       "headline": "Can You Slow Down Memory Loss? Causes, Care and Brain Health - Cedars-Sinai",
       "category": "brain health",
@@ -2633,6 +2612,27 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVdPVEs2b2JzbHRPVVl2aGZrUnVTbG1rQmNvdTllVzFBRlVwVEtFeER2RzVYTGlzVHhuS080bFVOYmNBdVE3NzBaS0VnZkdwM2xVM29SWjJ4V3JNZjJSR0Rybi05ZmtBck5UYkxNaklJeVVrMW1fSm4yM19DOTV3OGdoVlBLNVFseDdBOVJ4TnQ5WXB2VUtJRTd3?oc=5",
           "source": "",
           "published": "Thu, 16 Apr 2026 07:00:00 GMT",
+          "seed": "brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "financial hardship medical memory midlife news persistent poorer processing speed tracks",
+      "headline": "Persistent financial hardship tracks with poorer memory and processing speed by midlife - News-Medical",
+      "category": "brain health",
+      "score": 4.0,
+      "mention_count": 1,
+      "source_count": 0,
+      "sources": [],
+      "newest": "2026-08-02T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Persistent financial hardship tracks with poorer memory and processing speed by midlife - News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbXc0T3J5ejg2MHYwNmNwLVdIeEdWc0V3eG5KYS1iOGhEeEFoWVpPNFZxMWloZU5UUl9mb1doYTZDWGRpanlvbFh0NEZDeGJCOVI1Smh4SFpuS2EwQXhLbXkxcFowd0xjUzcwTmg5dmUxb1U1dVdub3NJcVQyU19nanRLX3ZPam9rSWIzcmJwQzRPbFU3QndJVnpubVcxaDRYOG9aMUlMQmpOQ0FWRV9IZF83NDdOc0FEQURCWXZSOG9HdDdZdWJ4ajM4Z1A2bmpL?oc=5",
+          "source": "",
+          "published": "Sun, 02 Aug 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
         }

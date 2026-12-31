@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-31T20:40:05.574701+00:00",
+  "generated_at": "2026-12-31T23:03:15.000191+00:00",
   "release_status": "published",
   "dry_run": false,
   "schema_version": 3,
   "includes_trending": false,
   "packages": [
     {
-      "article": "2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e",
-      "url": "https://agewellbrief.com/brief/2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e/",
+      "article": "2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b",
+      "url": "https://agewellbrief.com/brief/2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b/",
       "category": "brain health",
       "trend": null,
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777611v1?rss=1",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
       "content_record": {
-        "article_id": "2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e",
-        "article_url": "https://agewellbrief.com/brief/2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e/",
-        "title": "Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans",
+        "article_id": "2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b",
+        "article_url": "https://agewellbrief.com/brief/2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b/",
+        "title": "Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk",
         "category": "brain health",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777611v1?rss=1",
-        "editorial_body": "An open-source computational tool converts routine, low-resolution hospital MRI records into high-precision structural maps of human brain degeneration. Structural neuroimaging studies of brain aging typically rely on pristine, research-grade MRI scans collected under uniform scanner settings. This narrow focus leaves vast repositories of routine hospital scans unused. Clinical scans vary wildly in tissue contrast, slice thickness, and spatial coverage, which corrupts the boundary-tracing algorithms of classical software like FreeSurfer. To aggregate these fragmented archives, researchers engineered InstantSurfer, a deep learning architecture that segments subcortical structures and maps the folded human cortex in three seconds per image. Validated across 500,000 scans from 75,683 individuals, the network computes Bayesian uncertainty weights for every voxel. This spatial confidence map allows the system to stitch together longitudinal trajectories of cortical thinning and subcortical atrophy across 23 distinct disease conditions, matching the physical precision of dedicated research scanners while extending to low-field point-of-care instruments and postmortem tissue samples. By harmonizing imaging data collected across incompatible hardware, the software transforms noisy clinical archives into a unified observational dataset for human neurobiology. Measuring subtle anatomical changes across previously unstudied patient demographics allows neuroscientists to track patterns of neurodegeneration at a global scale. However, because the deep learning architecture interpolates missing spatial information across low-resolution or artifact-heavy clinical scans, edge-detection errors can still occur where tissue contrast drops significantly. InstantSurfer traces cortical surfaces and calculates subcortical volumes alongside pixel-level uncertainty metrics in three seconds per scan. Researchers trained the neural network on more than 500,000 real-world clinical scans across 23 distinct clinical phenotypes. The model preserved structural measurement accuracy across low-field portable scanners, high-resolution research systems, and postmortem tissue. Reported from Population brain anatomy from heterogeneous imaging (bioRxiv neuroscience, genetics, physiology)."
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+        "editorial_body": "Preparing a weekly meal from scratch linked to lower dementia rates in over 10,000 older adults, showing the strongest association among those with minimal culinary experience. Preparing a meal from scratch at least once a week correlates with a lower incidence of severe dementia in older adults, according to a six-year study tracking 10,978 participants aged 65 and older in the Japan Gerontological Evaluation Study. Researchers monitored cognitive health using public insurance care records, noting 1,195 new cases of severe cognitive impairment over the follow-up period. Men who cooked weekly experienced a 23% lower dementia risk compared to those who cooked less frequently, while women showed a 27% risk reduction. Crucially, the statistical benefit was most pronounced in individuals with low baseline cooking proficiency, who saw a 67% reduction in dementia risk when cooking from scratch weekly. Researchers propose that meal preparation engages a complex circuit of executive tasks: calculating ingredients, recalling multi-step instructions, adjusting timing, and coordinating fine motor control. For novice cooks, navigating these physical and mental steps requires significant cognitive demand, potentially building cognitive reserve by forcing the brain to adapt around neurological damage. While these statistical associations held even after adjusting for income, education, and involvement in other mentally stimulating hobbies like gardening or crafting, the study design leaves clear boundaries. Because this was an observational cohort, the data cannot establish that kitchen work directly preserves neuronal function or stops cognitive decline. The researchers relied on long-term care insurance registries, which capture severe cognitive impairment that disrupts daily independent living but miss mild cognitive impairment or early-stage neurodegeneration. Furthermore, the questionnaire used to grade culinary skill could not reliably separate individuals who cooked simple meals out of preference from those who genuinely lacked motor or organizational expertise. Finally, because dietary patterns, meal complexity, and social roles around food vary across cultures, these observational findings from Japanese retirees may not apply directly to populations with different lifestyle habits. Preparing meals weekly correlated with a 23% lower dementia risk in men and 27% in women over six years. Older adults with limited culinary skills who cooked weekly experienced a 67% reduction in severe dementia risk. Executive challenges like managing timing, measuring, and coordinating physical movements may help maintain cognitive reserve. Reported from This simple weekly habit is linked to up to 67% lower dementia risk (ScienceDaily Healthy Aging)."
       },
       "mpt_job": {
         "status": "ready_for_mpt",
-        "subject": "Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans",
-        "article_url": "https://agewellbrief.com/brief/2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e/",
+        "subject": "Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk",
+        "article_url": "https://agewellbrief.com/brief/2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b/",
         "video_aspect": "9:16",
         "voice_name": "en-US-AvaNeural",
-        "script": "From Agewell Brief: Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans. An open-source computational tool converts routine, low-resolution hospital MRI records into high-precision structural maps of human brain degeneration. Structural neuroimaging studies of brain aging typically rely on pristine, research-grade MRI scans collected under uniform scanner settings. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777611v1?rss=1",
+        "script": "From Agewell Brief: Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk. Preparing a weekly meal from scratch linked to lower dementia rates in over 10,000 older adults, showing the strongest association among those with minimal culinary experience. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
         "trend": null,
         "text_fore_color": "#FAF6EE",
         "highlight_color": "#C98B3B",
@@ -44,19 +44,19 @@
         "requires_video_qa": false
       },
       "facebook": {
-        "title": "Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans\n\nAn open-source computational tool converts routine, low-resolution hospital MRI records into high-precision structural maps of human brain degeneration.",
-        "link_url": "https://agewellbrief.com/brief/2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e/"
+        "title": "Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk\n\nPreparing a weekly meal from scratch linked to lower dementia rates in over 10,000 older adults, showing the strongest association among those with minimal culinary experience.",
+        "link_url": "https://agewellbrief.com/brief/2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b/"
       },
       "tiktok": {
-        "hook": "Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans",
-        "script": "From Agewell Brief: Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans. An open-source computational tool converts routine, low-resolution hospital MRI records into high-precision structural maps of human brain degeneration. Structural neuroimaging studies of brain aging typically rely on pristine, research-grade MRI scans collected under uniform scanner settings. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
-        "caption": "Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
-        "link_in_bio": "https://agewellbrief.com/brief/2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e/",
+        "hook": "Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk",
+        "script": "From Agewell Brief: Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk. Preparing a weekly meal from scratch linked to lower dementia rates in over 10,000 older adults, showing the strongest association among those with minimal culinary experience. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
+        "caption": "Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk. Source-linked longevity and biophysics reporting from Agewell Brief. Full study and evidentiary notes in bio. #longevityscience #biophysics #healthspan #agewellbrief",
+        "link_in_bio": "https://agewellbrief.com/brief/2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b/",
         "media_status": "ready_for_mpt"
       },
       "youtube": {
-        "title": "Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans",
-        "description": "From Agewell Brief: Deep Learning Algorithm Maps Brain Aging from Millions of Fragmented Hospital Scans. An open-source computational tool converts routine, low-resolution hospital MRI records into high-precision structural maps of human brain degeneration. Structural neuroimaging studies of brain aging typically rely on pristine, research-grade MRI scans collected under uniform scanner settings. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-31-deep-learning-algorithm-maps-brain-aging-from-millions-of-fragmented-h-4fbb9d2e/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
+        "title": "Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk",
+        "description": "From Agewell Brief: Weekly Cooking From Scratch Tracks With a Sharply Reduced Dementia Risk. Preparing a weekly meal from scratch linked to lower dementia rates in over 10,000 older adults, showing the strongest association among those with minimal culinary experience. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.\n\nRead the full source-linked brief: https://agewellbrief.com/brief/2026-12-31-weekly-cooking-from-scratch-tracks-with-a-sharply-reduced-dementia-ris-1a1a7c9b/\n\nIndependent healthspan and biophysics reporting from Agewell Brief.",
         "media_status": "ready_for_mpt"
       }
     }
