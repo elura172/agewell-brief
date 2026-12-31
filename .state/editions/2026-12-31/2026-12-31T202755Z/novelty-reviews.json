@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "9a199b2f044b5c5261ac0d47": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "broad evidence synthesis",
+      "reason": "This systematic review offers high-level conclusions about exercise for osteosarcopenia (muscle benefits good, bone evidence weak), but lacks a specific new experimental finding or novel physical mechanism.",
+      "angle": "Why exercise helps muscles far more reliably than bone density in osteosarcopenia patients.",
+      "mode": "agent"
+    },
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "epidemiological correlation",
+      "reason": "Observational cohort study correlating IgG glycosylation trajectories with dementia and mortality without isolating a novel actionable biological pathway.",
+      "angle": "Tracking serum IgG glycosylation signatures as prospective biomarkers for late-life cognitive decline.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "broad literature review",
+      "reason": "Comprehensive overview of 200 small-molecule anti-AD agents, but functions as a broad historical review rather than reporting a singular new mechanistic breakthrough.",
+      "angle": "Multi-target small molecules vs. single-pathway drugs in the post-amyloid Alzheimer's drug pipeline.",
+      "mode": "agent"
+    },
+    "bd117b2f46474bcf45354cb3": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "pediatric lifestyle intervention",
+      "reason": "Educational toolkit for primary school children and walking school buses; lacks aging or longevity relevance.",
+      "angle": "Designing family-centered habit interventions to curb childhood obesity.",
+      "mode": "agent"
+    },
+    "1a1a7c9b27d0733b679eb6e2": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "observational lifestyle association",
+      "reason": "Observational association between weekly home cooking and lower dementia risk lacking detailed cellular or physiological mechanistic validation.",
+      "angle": "How everyday complex motor-cognitive tasks like cooking stimulate neural reserve in aging brains.",
+      "mode": "agent"
+    },
+    "54dd0becbd34c064b392f8fc": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "clinical risk correlation",
+      "reason": "Retrospective observational study finding pre-op sarcopenia correlates with postoperative delirium after hip surgery; lacks investigation into underlying biological drivers.",
+      "angle": "Preoperative chest CT muscle measurements as a screening tool for post-hip fracture delirium.",
+      "mode": "agent"
+    },
+    "4fbb9d2ef04d808f160a8737": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "frontier imaging technology",
+      "reason": "Presents InstantSurfer, a major deep-learning tool capable of extracting standardized brain morphometry and anatomical aging trajectories from raw clinical scans in 3 seconds.",
+      "angle": "Unlocking millions of archived clinical MRIs: How 3-second AI segmentation turns routine hospital scans into population-scale brain aging data.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant environmental toxicology",
+      "reason": "Study focuses on microplastics and heavy metal toxicity in cucumber seedlings; held back as agricultural/botanical toxicology.",
+      "angle": "Using LA-ICP-MS imaging to map microplastic uptake and heavy metal synergetic toxicity in crops.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 10,
+      "decision": "hold",
+      "novelty_type": "empty metadata",
+      "reason": "Empty abstract/content body with insufficient detail to evaluate.",
+      "angle": "Impact of sleep patterns on intrinsic capacity decline in older adults.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "4fbb9d2ef04d808f160a8737"
+  ],
+  "held_back": [
+    "9a199b2f044b5c5261ac0d47",
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "bd117b2f46474bcf45354cb3",
+    "1a1a7c9b27d0733b679eb6e2",
+    "54dd0becbd34c064b392f8fc",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b"
+  ],
+  "mode": "agent"
+}

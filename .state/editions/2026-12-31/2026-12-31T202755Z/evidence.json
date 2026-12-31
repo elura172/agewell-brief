@@ -1,0 +1,22 @@
+[
+  {
+    "article_id": "4fbb9d2ef04d808f160a8737",
+    "study_type": "Computational method development and validation study",
+    "key_claims": [
+      "InstantSurfer is an open-source deep learning framework designed to estimate cortical surfaces, subcortical structures, and their uncertainties from heterogeneous MRI scans in approximately three seconds per scan.",
+      "The framework processes individual scans and fuses within-session scans into uncertainty-weighted volumetric and cortical measurements.",
+      "Using more than 500,000 scans from 75,683 subjects, the tool charted anatomical patterns across 23 clinical phenotypes and recovered brain aging trajectories.",
+      "The software showed agreement with paired high-resolution acquisitions and enabled morphometric analysis on portable and postmortem MRI scans."
+    ],
+    "limitations": [
+      "The provided summary does not detail specific error margins or diagnostic accuracy rates across each of the 23 clinical phenotypes.",
+      "Performance depends on deep learning models handling extreme variations in contrast, resolution, and spatial coverage across clinical image archives."
+    ],
+    "what_not_to_say": [
+      "Do not claim InstantSurfer provides direct clinical diagnoses or replaces medical imaging evaluations.",
+      "Do not state that the tool improves patient clinical outcomes or cures neurodegenerative conditions.",
+      "Do not claim surrogate clock scores or neuroimaging metrics measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "high"
+  }
+]
