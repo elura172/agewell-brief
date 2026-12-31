@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "80a5fe76d01836bddd9ed3da",
+    "study_type": "Computational modeling and animal electrophysiology study",
+    "key_claims": [
+      "Electric fields from invasive and non-invasive brain stimulation can modulate neural activity, spike timing, subthreshold oscillations, and cognitive performance.",
+      "LFP data from the monkey visual cortex during passive fixation shows that coupling between neural activity and the extracellular electric field increases monotonically with stimulus contrast.",
+      "Computational modeling provided evidence that endogenous electric fields and ephaptic coupling can alter neural gain and regulate neural responsiveness.",
+      "The findings support a potential role for endogenous electric fields in sensory processing and neural gain optimization, aligning with the cytoelectric coupling hypothesis."
+    ],
+    "limitations": [
+      "The evidence for endogenous fields altering neural gain is based on model characterizations and observational LFP data from monkeys during passive fixation rather than direct causal human interventions.",
+      "The study does not establish specific clinical or behavioral outcomes in humans.",
+      "The author declares a potential conflict of interest as a consultant for Ephapsys, Inc."
+    ],
+    "what_not_to_say": [
+      "Do not claim that endogenous electric fields or ephaptic coupling have been proven to treat neurological or cognitive disorders in humans.",
+      "Do not state definitively that endogenous fields cause behavioral improvements without further causal validation.",
+      "Do not imply surrogate clock scores measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "moderate"
+  }
+]
