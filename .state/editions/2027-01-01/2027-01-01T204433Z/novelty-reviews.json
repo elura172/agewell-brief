@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "9a199b2f044b5c5261ac0d47": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "systematic review",
+      "reason": "Systematic review of exercise for osteosarcopenia without presenting a novel cellular mechanism or breaking experimental data; reiterates known gaps in real-world adherence and heterogeneous outcomes.",
+      "angle": "Why exercise prescriptions fail the real-world test for osteosarcopenia.",
+      "mode": "agent"
+    },
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Large multi-cohort association study tracking IgG glycosylation trajectories with mortality and dementia; lacks a direct mechanistic experiment explaining how specific glycan structures drive neuropathology.",
+      "angle": "Can your immune system's sugar tags predict dementia years in advance?",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "literature review",
+      "reason": "Extensive cataloging review of small-molecule anti-Alzheimer's agents across ~200 compounds. Helpful reference, but standard review format lacks a single breaking experimental breakthrough.",
+      "angle": "Beyond monoclonal antibodies: The small-molecule pipeline racing to outsmart Alzheimer's.",
+      "mode": "agent"
+    },
+    "54dd0becbd34c064b392f8fc": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "retrospective clinical observation",
+      "reason": "Retrospective observational study connecting preoperative sarcopenia to postoperative delirium in hip fracture patients. Purely clinical risk association without a cellular or biophysical pathway investigation.",
+      "angle": "The hidden cost of muscle loss: Why sarcopenia spikes surgical delirium risk.",
+      "mode": "agent"
+    },
+    "608246134f271ec83b19d767": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "clinical case series",
+      "reason": "Small retrospective case series (12 patients) examining magnesium supplementation for post-COVID ME/CFS with normal vitamin D. Too small and preliminary to shift practice or provide robust physiological proof.",
+      "angle": "When vitamin D isn't enough: The magnesium link in post-viral fatigue.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant toxicology",
+      "reason": "Hydroponic study examining microplastics and cadmium co-exposure in cucumber seedlings. Outside the scope of human aging and healthspan.",
+      "angle": "How microplastics alter heavy metal toxicity in crops.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Empty summary/title placeholder pointing to an epidemiological study on sleep duration, insomnia, and intrinsic capacity in the ELSA cohort. Lacks explicit mechanistic data.",
+      "angle": "How poor sleep dismantles physical and cognitive resilience in older age.",
+      "mode": "agent"
+    },
+    "9bfc15ace4fb515c783595d4": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "exploratory cross-sectional study",
+      "reason": "Exploratory cross-sectional analysis of oxidative stress and inflammatory markers in advanced chronic liver disease outpatients. Small cohort (48 patients) and mostly null associations with disease severity scores.",
+      "angle": "Unraveling the web of oxidative stress, sarcopenia, and frailty in chronic liver disease.",
+      "mode": "agent"
+    },
+    "18909cf6e88e9fdfa5be5147": {
+      "score": 48,
+      "decision": "hold",
+      "novelty_type": "narrative AI review",
+      "reason": "Narrative review discussing artificial intelligence tools for screening food-derived polyphenols. Interesting methodological perspective, but primarily a software/informatics review rather than a biological discovery.",
+      "angle": "How machine learning is supercharging polyphenol screening for healthy aging.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [],
+  "held_back": [
+    "9a199b2f044b5c5261ac0d47",
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "54dd0becbd34c064b392f8fc",
+    "608246134f271ec83b19d767",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b",
+    "9bfc15ace4fb515c783595d4",
+    "18909cf6e88e9fdfa5be5147"
+  ],
+  "mode": "agent",
+  "rescue": "No candidate cleared the novelty threshold; retained the strongest available story."
+}

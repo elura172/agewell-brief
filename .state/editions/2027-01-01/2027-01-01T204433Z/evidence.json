@@ -1,0 +1,23 @@
+[
+  {
+    "article_id": "18909cf6e88e9fdfa5be5147",
+    "study_type": "Narrative review",
+    "key_claims": [
+      "Artificial intelligence can assist in selecting food-derived polyphenols for functional screening by linking chemical structures and food composition to experimental outcomes.",
+      "Predictive models have successfully connected the chemical profiles of food extracts to cellular responses and used graph neural networks to select candidate polyphenols for binding assays.",
+      "Evaluating dietary effects of polyphenols requires confirming that active compounds or their metabolites reach the target tissue, beyond what chemical reactivity assays measure.",
+      "Validating fixed models on newly collected samples and tracking compound exposure after food intake can improve candidate selection for dietary studies and personalized food development."
+    ],
+    "limitations": [
+      "Predictive performance estimates can be artificially inflated by small datasets, shared chemical scaffolds, and repeated measurements.",
+      "Chemical reactivity assays are limited to defined conditions and do not confirm target tissue exposure or metabolic transformations in vivo.",
+      "Note that surrogate clock scores do not measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "what_not_to_say": [
+      "Do not claim that AI models can directly confirm clinical efficacy or health outcomes without physical biological testing and tissue exposure data.",
+      "Do not state or imply specific quantitative performance metrics, institutional affiliations, or numerical data not present in the text.",
+      "Do not claim that surrogate clock scores measure tissue-specific botanical, anti-inflammatory, joint, enzymatic, or mucosal benefits."
+    ],
+    "confidence": "moderate"
+  }
+]
