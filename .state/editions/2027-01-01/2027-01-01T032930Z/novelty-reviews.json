@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "9a199b2f044b5c5261ac0d47": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "generic exercise review",
+      "reason": "It offers a broad review of exercise for osteosarcopenia without pinpointing a novel, specific biological mechanism or actionable breakthrough, reiterating well-known heterogeneous outcomes.",
+      "angle": "Why exercise selectively preserves muscle function over bone density in combined osteosarcopenia.",
+      "mode": "agent"
+    },
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Lacks detail in the provided text beyond issue metadata and relies on purely observational biomarker-mortality correlations without mechanistic validation.",
+      "angle": "How shifting IgG glycosylation patterns act as biological clocks for dementia risk.",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "broad narrative review",
+      "reason": "A high-level summary of existing Alzheimer's drug targets and lead optimization strategies rather than a novel empirical discovery.",
+      "angle": "Multi-target small molecules: redesigning fail-safe drugs for complex Alzheimer's pathways.",
+      "mode": "agent"
+    },
+    "54dd0becbd34c064b392f8fc": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "clinical observational study",
+      "reason": "A single-center retrospective correlation between preoperative sarcopenia and delirium after hip surgery. Does not explore a distinct physiological pathway.",
+      "angle": "Screening T12 muscle mass on chest CTs to predict post-surgical delirium.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant science / environmental toxicity",
+      "reason": "Focuses entirely on crop toxicology (cucumber seedlings exposed to microplastics and cadmium) with no human aging or healthspan relevance.",
+      "angle": "LA-ICP-MS imaging reveals tissue-specific microplastic accumulation in plant vasculature.",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "empty / observational cohort",
+      "reason": "Missing summary text and appears to be a basic observational survey association between sleep/insomnia and intrinsic capacity.",
+      "angle": "Quantifying how insomnia degrades functional intrinsic capacity in longitudinal cohorts.",
+      "mode": "agent"
+    },
+    "024723d362e3cb84c3d2f4ce": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "mechanistic discovery",
+      "reason": "Identifies a specific molecular mechanism (structural aging of the memory protein Orb2) and demonstrates that targeted structural modification can reverse age-related memory decline.",
+      "angle": "Reversibility of cognitive decline: how altering the physical conformation of Orb2 restores long-term memory.",
+      "mode": "agent"
+    },
+    "a791bed0a1d4c1fcaf9e4d1d": {
+      "score": 20,
+      "decision": "hold",
+      "novelty_type": "aquaculture / environmental toxicology",
+      "reason": "Focuses on heavy metal toxicity and gut damage in common carp, falling under holding rules for aquatic/animal toxicology lacking human translation.",
+      "angle": "Hexavalent chromium suppresses Hedgehog signaling to accelerate gut tissue senescence.",
+      "mode": "agent"
+    },
+    "81b6a63c7bd5530b1e782bd3": {
+      "score": 52,
+      "decision": "hold",
+      "novelty_type": "recycled news headline",
+      "reason": "Contains no abstract text or details, referencing a general consumer news report on CBT-I and biological aging.",
+      "angle": "Can non-pharmacological sleep therapy measurably alter epigenetic aging clocks?",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "024723d362e3cb84c3d2f4ce"
+  ],
+  "held_back": [
+    "9a199b2f044b5c5261ac0d47",
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "54dd0becbd34c064b392f8fc",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b",
+    "a791bed0a1d4c1fcaf9e4d1d",
+    "81b6a63c7bd5530b1e782bd3"
+  ],
+  "mode": "agent"
+}
