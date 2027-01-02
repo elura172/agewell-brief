@@ -6,7 +6,10 @@
   "voice_name": "en-US-AvaNeural",
   "script": "From Agewell Brief: Oral Magnesium Restores Cellular Function and Relieves Post-Vaccination Fatigue Symptoms. A retrospective case series tracks twelve patients whose lingering post-viral exhaustion lifted after clinicians added oral magnesium to stabilize their vitamin D metabolism. Read the full source-linked dispatch and primary study caveats at AgewellBrief.com.",
   "source_url": "https://www.mdpi.com/2072-6643/19/1/144",
-  "trend": null,
+  "trend": {
+    "rank": 1,
+    "reader_visits": 65
+  },
   "text_fore_color": "#FAF6EE",
   "highlight_color": "#D98A2B",
   "stroke_color": "#181A1B",
