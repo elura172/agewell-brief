@@ -1,0 +1,90 @@
+{
+  "scores": {
+    "9a199b2f044b5c5261ac0d47": {
+      "score": 40,
+      "decision": "hold",
+      "novelty_type": "systematic review",
+      "reason": "This is a broad systematic review highlighting familiar gaps regarding exercise interventions for osteosarcopenia (heterogeneous profiles and lack of standardized prescription). It lacks a novel, granular cellular or mechanistic breakthrough.",
+      "angle": "Moving beyond generic exercise guidelines: what specific mechanical loading thresholds actually reverse muscle-bone crosstalk?",
+      "mode": "agent"
+    },
+    "af9a6aca9c684a1ec7ffc8bc": {
+      "score": 35,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Multi-cohort correlational analysis linking immunoglobulin G glycosylation trajectories to mortality and dementia in older adults. Pure epidemiological association without an isolated mechanistic pathway.",
+      "angle": "Can glycan profiles serve as an actionable early warning system for neurodegeneration?",
+      "mode": "agent"
+    },
+    "72af861fdf612bd52d876955": {
+      "score": 45,
+      "decision": "hold",
+      "novelty_type": "literature review",
+      "reason": "A comprehensive review summarizing nearly 200 small-molecule anti-Alzheimer's agents across diverse pathways. While thorough, review-level summaries of existing development pipelines lack a single, breakthrough experimental finding.",
+      "angle": "Beyond amyloid and tau: which multi-target small molecules are rewriting the Alzheimer's drug pipeline?",
+      "mode": "agent"
+    },
+    "54dd0becbd34c064b392f8fc": {
+      "score": 30,
+      "decision": "hold",
+      "novelty_type": "clinical observation",
+      "reason": "Retrospective observational study examining the association between preoperative sarcopenia and postoperative delirium in hip fracture patients. Routine clinical correlation lacking novel cellular mechanics.",
+      "angle": "Preoperative muscle mass as a predictor of surgical brain vulnerability.",
+      "mode": "agent"
+    },
+    "9404da098bb029ddba1c98c8": {
+      "score": 15,
+      "decision": "hold",
+      "novelty_type": "plant toxicology",
+      "reason": "Investigates microplastics and cadmium co-exposure in cucumber seedlings. Excluded due to being a plant-production/agriculture toxicology study with no direct aging or human healthspan relevance.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "01303360b406aea8fab0d93b": {
+      "score": 25,
+      "decision": "hold",
+      "novelty_type": "observational epidemiology",
+      "reason": "Study exploring sleep duration and insomnia risks regarding intrinsic capacity in older adults using the ELSA cohort. Relies on questionnaire-based metrics without a direct cellular or physiological mechanism tested.",
+      "angle": "N/A",
+      "mode": "agent"
+    },
+    "9bfc15ace4fb515c783595d4": {
+      "score": 42,
+      "decision": "hold",
+      "novelty_type": "exploratory clinical analysis",
+      "reason": "Cross-sectional analysis of oxidative stress and inflammatory markers in advanced chronic liver disease outpatients. Offers limited novelty beyond confirming expected inflammatory correlations in advanced organ failure.",
+      "angle": "Unpacking the inflammatory fingerprint of liver-induced frailty.",
+      "mode": "agent"
+    },
+    "579b2fd93b582100233584d2": {
+      "score": 38,
+      "decision": "hold",
+      "novelty_type": "epidemiological reporting",
+      "reason": "News reporting on observational correlations between age-related muscle loss and dementia risk. Broad public health reminder lacking a specific newly isolated physiological mechanism.",
+      "angle": "The muscle-brain axis: translating grip strength drops into neurological warnings.",
+      "mode": "agent"
+    },
+    "62a411f6b1f013b37834e85d": {
+      "score": 78,
+      "decision": "commission",
+      "novelty_type": "cellular immunology / single-cell discovery",
+      "reason": "Single-cell analysis uncovers a unique population of circulating GZMKhi CD27hi double negative T cells possessing distinct self-renewal markers (TCF7, FOXP1, MYB) and longevity potential. Provides a concrete cellular and transcriptomic signature linking immune senescence and persistence.",
+      "angle": "Mining the immune system's hidden longevity reservoirs: how GZMKhi double negative T cells defy exhaustion.",
+      "mode": "agent"
+    }
+  },
+  "commissioned_ids": [
+    "62a411f6b1f013b37834e85d"
+  ],
+  "held_back": [
+    "9a199b2f044b5c5261ac0d47",
+    "af9a6aca9c684a1ec7ffc8bc",
+    "72af861fdf612bd52d876955",
+    "54dd0becbd34c064b392f8fc",
+    "9404da098bb029ddba1c98c8",
+    "01303360b406aea8fab0d93b",
+    "9bfc15ace4fb515c783595d4",
+    "579b2fd93b582100233584d2"
+  ],
+  "mode": "agent"
+}

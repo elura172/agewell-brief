@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:00:04.207303+00:00",
+  "generated_at": "2027-01-02T03:03:20.294280+00:00",
   "policy": "Discovery aid only; every topic requires editorial and source review before publication.",
   "topics": [
     {
@@ -55,6 +55,47 @@
           "published": "Wed, 28 Jan 2026 12:04:50 GMT",
           "seed": "consumer safety",
           "category": "consumer safety"
+        }
+      ]
+    },
+    {
+      "topic": "care framework healthy improving",
+      "headline": "Digital Rehabilitation for Healthy Aging Depends on Coordinated Care - Bioengineer.org",
+      "category": "general wellness",
+      "score": 23.46,
+      "mention_count": 3,
+      "source_count": 3,
+      "sources": [
+        "Bioengineer.org",
+        "Dartmouth Geisel School of Medicine",
+        "Frontiers"
+      ],
+      "newest": "2027-01-01T02:40:39+00:00",
+      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
+      "items": [
+        {
+          "title": "Healthy Aging: A Framework for Improving Care of Older Adults - Dartmouth Geisel School of Medicine",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjVYSWZGNUI5c21McnlEeExjdUcyRUZJUkZRemMzNGpmRm95NmpaZVI5U2JmMWFlTW51NXlqbmRLVmVKNzhkRVRkLTh3UmlnYUlkMUxIRzhYcFVrS1I4VkVGLTZhM2l5aFhnemRDX0t5UXBJZC1lUkpEdEFvM05oOHhRc1Z3RFViaTc2ODM2OHhRZkh6bXhObVhhRk1lN3BiczFxTEpR?oc=5",
+          "source": "Dartmouth Geisel School of Medicine",
+          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
+        },
+        {
+          "title": "Digital Rehabilitation for Healthy Aging Depends on Coordinated Care - Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTlsZGl6VlVyNFBka1VtNEtjMFlDbUlFLTNiS19pdWRjZWpWXzh2ZzBfU1lob1RzcEY0U3d1NEdCaURsYkkxNDMzdGJMay1paTdMRVhrRVpsU29WaC1UODJ3TFF1QnZ3WDh3RXhERE9DNWJsbnc1cEY1ZjFiM3RLYlVWa19SSzJJTjJFdGw4OVREZ1FOT3A5MQ?oc=5",
+          "source": "Bioengineer.org",
+          "published": "Fri, 01 Jan 2027 02:40:39 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
+        },
+        {
+          "title": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWw4VURqcm1xS0REMFY0VVNEb29VNzJEVzA2SXlLQ3VDbV9zMlVzS2c1eFNhN1RLcXdubXpKLVFEQWQ1dHlJdVR5YlZYeEx6akxsN3FzTGJXcERJcE03M3dlaTRKTy1jTGcweDIzSkFrMFFEQkR2aW1jSzFEWEFMY0ljTHUyMklxaWlF?oc=5",
+          "source": "Frontiers",
+          "published": "Mon, 23 Nov 2026 14:04:22 GMT",
+          "seed": "sleep and biological aging",
+          "category": "sleep health"
         }
       ]
     },
@@ -141,78 +182,6 @@
       ]
     },
     {
-      "topic": "affect brain circadian disrupted might rhythm",
-      "headline": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
-      "category": "sleep health",
-      "score": 18.0,
-      "mention_count": 3,
-      "source_count": 2,
-      "sources": [
-        "Healthline",
-        "Medical News Today"
-      ],
-      "newest": "2026-04-17T07:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRtdWdYNHZTenJ0bExWazlHQWg5NVFudGZoTVAwclFROVhMTTBYVWVzdTcxY3YyaG5uekpnQlllNFI3SGh2UmJKMldHX2xfSTdiaHBPTlJub3dQQmxHZXVxa0JtWFRaOHVDWTI4dVBQLXBvU3R6c1hHSDNTNHRRaERxT0VHcWhIRHNuRk4tdFhmb0ZoRWg0eXJiVXJHNFlXOWlsRU01Q2ZMR2FxeGFDc0IydEpadw?oc=5",
-          "source": "Medical News Today",
-          "published": "Fri, 17 Apr 2026 07:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        },
-        {
-          "title": "Your Circadian Rhythm and Getting Older - Healthline",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmxoV2pWM01QOVZWN1VQOF9mQmNleS1hTk13SVhqOTZsWGVPcDB0cE5PYTBHclBiU0IyVDFRUVQwVTBKS2VDTWdaYkZOSnlER3llMGR4MFBpb0phT2MtcTBMUWU0MnVtQWQ0NlQ3RnhlSXE1RE5zdUI0VUhiRkVDc00yWU1MSV9ETHp5R0pUMA?oc=5",
-          "source": "Healthline",
-          "published": "Mon, 14 Jul 2025 07:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        },
-        {
-          "title": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRtdWdYNHZTenJ0bExWazlHQWg5NVFudGZoTVAwclFROVhMTTBYVWVzdTcxY3YyaG5uekpnQlllNFI3SGh2UmJKMldHX2xfSTdiaHBPTlJub3dQQmxHZXVxa0JtWFRaOHVDWTI4dVBQLXBvU3R6c1hHSDNTNHRRaERxT0VHcWhIRHNuRk4tdFhmb0ZoRWg0eXJiVXJHNFlXOWlsRU01Q2ZMR2FxeGFDc0IydEpadw?oc=5",
-          "source": "Medical News Today",
-          "published": "Fri, 17 Apr 2026 07:00:00 GMT",
-          "seed": "circadian brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
-      "topic": "care coordinated depends digital healthy rehabilitation",
-      "headline": "Digital Rehabilitation for Healthy Aging Depends on Coordinated Care - Bioengineer.org",
-      "category": "general wellness",
-      "score": 16.88,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "Bioengineer.org",
-        "Dartmouth Geisel School of Medicine"
-      ],
-      "newest": "2027-01-01T02:40:39+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "Digital Rehabilitation for Healthy Aging Depends on Coordinated Care - Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTlsZGl6VlVyNFBka1VtNEtjMFlDbUlFLTNiS19pdWRjZWpWXzh2ZzBfU1lob1RzcEY0U3d1NEdCaURsYkkxNDMzdGJMay1paTdMRVhrRVpsU29WaC1UODJ3TFF1QnZ3WDh3RXhERE9DNWJsbnc1cEY1ZjFiM3RLYlVWa19SSzJJTjJFdGw4OVREZ1FOT3A5MQ?oc=5",
-          "source": "Bioengineer.org",
-          "published": "Fri, 01 Jan 2027 02:40:39 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        },
-        {
-          "title": "Healthy Aging: A Framework for Improving Care of Older Adults - Dartmouth Geisel School of Medicine",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjVYSWZGNUI5c21McnlEeExjdUcyRUZJUkZRemMzNGpmRm95NmpaZVI5U2JmMWFlTW51NXlqbmRLVmVKNzhkRVRkLTh3UmlnYUlkMUxIRzhYcFVrS1I4VkVGLTZhM2l5aFhnemRDX0t5UXBJZC1lUkpEdEFvM05oOHhRc1Z3RFViaTc2ODM2OHhRZkh6bXhObVhhRk1lN3BiczFxTEpR?oc=5",
-          "source": "Dartmouth Geisel School of Medicine",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "brain learning protects",
       "headline": "Overall Brain Health Protects Memory From Early Alzheimer’s - Neuroscience News",
       "category": "brain health",
@@ -241,38 +210,6 @@
           "published": "Sat, 16 May 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
-        }
-      ]
-    },
-    {
-      "topic": "does science sleep understanding work",
-      "headline": "How Does Sleep Work? Understanding the Science of Sleep - Sleep Foundation",
-      "category": "sleep health",
-      "score": 14.0,
-      "mention_count": 2,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "Sleep Foundation"
-      ],
-      "newest": "2026-07-21T07:00:00+00:00",
-      "recommendation": "Investigate now: verify against a primary or authoritative source, then draft a timely explainer.",
-      "items": [
-        {
-          "title": "How Does Sleep Work? Understanding the Science of Sleep - Sleep Foundation",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90WTAtbGg3T3pERThQYmZRd24zYWVKVFBXNTNHZ1JBazV2RlAySERxSUVKck5IWUM5amRoVDBoalV5YlpONWNVWWxSOUIxd0FuMzh0em1jUTZvOTA?oc=5",
-          "source": "Sleep Foundation",
-          "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-          "seed": "sleep health",
-          "category": "sleep health"
-        },
-        {
-          "title": "Do phone sleep trackers work? - NPR",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JS1l3M2hlMmstSFNSYXpndWZiVkIwUkhENWkzTmdXWUtnNXRRcWEwbTBqM2tHM05MU1k0NW1ZVjczV2RmYWtfS1NDLUtLTnFZbWk2bjJZUjd2dElmMkJQMDVpRlVSeVN0UFNnUkEwZUtTRGFrQW50LUtSZHhfUQ?oc=5",
-          "source": "NPR",
-          "published": "Sun, 18 Jan 2026 08:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
         }
       ]
     },
@@ -500,6 +437,37 @@
       ]
     },
     {
+      "topic": "affect brain circadian disrupted might rhythm",
+      "headline": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
+      "category": "sleep health",
+      "score": 11.0,
+      "mention_count": 2,
+      "source_count": 1,
+      "sources": [
+        "Medical News Today"
+      ],
+      "newest": "2026-04-17T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRtdWdYNHZTenJ0bExWazlHQWg5NVFudGZoTVAwclFROVhMTTBYVWVzdTcxY3YyaG5uekpnQlllNFI3SGh2UmJKMldHX2xfSTdiaHBPTlJub3dQQmxHZXVxa0JtWFRaOHVDWTI4dVBQLXBvU3R6c1hHSDNTNHRRaERxT0VHcWhIRHNuRk4tdFhmb0ZoRWg0eXJiVXJHNFlXOWlsRU01Q2ZMR2FxeGFDc0IydEpadw?oc=5",
+          "source": "Medical News Today",
+          "published": "Fri, 17 Apr 2026 07:00:00 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        },
+        {
+          "title": "How might a disrupted circadian rhythm affect brain health? - Medical News Today",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRtdWdYNHZTenJ0bExWazlHQWg5NVFudGZoTVAwclFROVhMTTBYVWVzdTcxY3YyaG5uekpnQlllNFI3SGh2UmJKMldHX2xfSTdiaHBPTlJub3dQQmxHZXVxa0JtWFRaOHVDWTI4dVBQLXBvU3R6c1hHSDNTNHRRaERxT0VHcWhIRHNuRk4tdFhmb0ZoRWg0eXJiVXJHNFlXOWlsRU01Q2ZMR2FxeGFDc0IydEpadw?oc=5",
+          "source": "Medical News Today",
+          "published": "Fri, 17 Apr 2026 07:00:00 GMT",
+          "seed": "circadian brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
       "topic": "antioxidant healthy life melatonin nutrition rhythms sleep strategies",
       "headline": "Rhythms of life: melatonin, nutrition, sleep, and antioxidant strategies for healthy aging - Frontiers",
       "category": "sleep health",
@@ -576,7 +544,7 @@
       "items": [
         {
           "title": "Healthy aging: Helping older adults stay independent with InnovAge - Metro Philadelphia",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12Z1ZXVXo0VXZHRDVzWm9MMmNqQkFRTDNXUGRmWW1MVTJzdTRxTDVIQ0w2dXhGM195RnA3TGtCT3dYbk9zSmRkblZHOHFsSDhMOWQyeW94dFdsVVhJYmRIS0tnZ1FrRWRFbmI1TTVRNkw0eFNHTlRZa2Rldw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4RWJDalgzZWxxTVlmY0lzNlFySjl0MkU5TzB6Rmt1UmpRcVBYZkpCTHNXbl9XcHFJNlduUUJDQVlKNEFjcE9FUklEOVdZaks2SmR3WUNmaXd1YV8tRzZaaVVCLXBWWDJOR2hHQWMwX1F0TU1x?oc=5",
           "source": "Metro Philadelphia",
           "published": "Sun, 27 Dec 2026 17:06:08 GMT",
           "seed": "healthy aging",
@@ -677,29 +645,6 @@
       ]
     },
     {
-      "topic": "according best bread dietitians every healthy",
-      "headline": "The Best Bread to Eat Every Day for Healthy Aging, According to Dietitians - Health.com",
-      "category": "general wellness",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Health.com"
-      ],
-      "newest": "2026-12-28T08:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "The Best Bread to Eat Every Day for Healthy Aging, According to Dietitians - Health.com",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwNko2bVJTOXAycEF0dWozTkVybDBGY1FNS1d1cmdObVVRakF5OUh5UW95N0ROMmxCTms4cnN1RkhTc0xRNnczMmpNWEFIa2pTUnZxSXVKZU50RzVxX1NyaA?oc=5",
-          "source": "Health.com",
-          "published": "Mon, 28 Dec 2026 08:00:00 GMT",
-          "seed": "healthy aging",
-          "category": "general wellness"
-        }
-      ]
-    },
-    {
       "topic": "community determinants engagement healthy isolation leisure social",
       "headline": "Social isolation, community leisure engagement and the social determinants of healthy aging - Nature",
       "category": "general wellness",
@@ -717,6 +662,29 @@
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiUEg3LXBDcUJOOFJGS2g5UnFoUHRrb2NzTEpEdnJGWElpU2dKZ0pYUWxodDdRclVYOGtQUXBUWEJUbmZERkdVei1XMHJ3UTNjVHY3cjFlaGlfRjZZa3Vv?oc=5",
           "source": "Nature",
           "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "seed": "healthy aging",
+          "category": "general wellness"
+        }
+      ]
+    },
+    {
+      "topic": "according best bread dietitians every healthy",
+      "headline": "The Best Bread to Eat Every Day for Healthy Aging, According to Dietitians - Health.com",
+      "category": "general wellness",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Health.com"
+      ],
+      "newest": "2026-12-28T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "The Best Bread to Eat Every Day for Healthy Aging, According to Dietitians - Health.com",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwNko2bVJTOXAycEF0dWozTkVybDBGY1FNS1d1cmdObVVRakF5OUh5UW95N0ROMmxCTms4cnN1RkhTc0xRNnczMmpNWEFIa2pTUnZxSXVKZU50RzVxX1NyaA?oc=5",
+          "source": "Health.com",
+          "published": "Mon, 28 Dec 2026 08:00:00 GMT",
           "seed": "healthy aging",
           "category": "general wellness"
         }
@@ -999,6 +967,52 @@
       ]
     },
     {
+      "topic": "association daytime mortality napping",
+      "headline": "Daytime Napping and Mortality Association in Older Adults - Lifespan Research Institute",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Lifespan Research Institute"
+      ],
+      "newest": "2026-04-29T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Daytime Napping and Mortality Association in Older Adults - Lifespan Research Institute",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUl8wRUw3M2x4Q2RSdzM1eDU4cEZlUy0tX2lUc1JGNVpUZGJJQWNScDNfaVRJb1lPSXhTVEpmM3JIMHFjMU9QTjJNd0V3MGRyeFd4dW9uanJtRHZzaG1SUGVVWm5vc1RZNExDVkVETkhQMGhnNDdULWpnY19IaWlvWGczYkY?oc=5",
+          "source": "Lifespan Research Institute",
+          "published": "Wed, 29 Apr 2026 07:00:00 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "does science sleep understanding work",
+      "headline": "How Does Sleep Work? Understanding the Science of Sleep - Sleep Foundation",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Sleep Foundation"
+      ],
+      "newest": "2026-07-21T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "How Does Sleep Work? Understanding the Science of Sleep - Sleep Foundation",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90WTAtbGg3T3pERThQYmZRd24zYWVKVFBXNTNHZ1JBazV2RlAySERxSUVKck5IWUM5amRoVDBoalV5YlpONWNVWWxSOUIxd0FuMzh0em1jUTZvOTA?oc=5",
+          "source": "Sleep Foundation",
+          "published": "Tue, 21 Jul 2026 07:00:00 GMT",
+          "seed": "sleep health",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
       "topic": "alzheimer before body clock disruptions loss memory occur years",
       "headline": "Body clock disruptions occur years before memory loss in Alzheimer’s - WashU Medicine",
       "category": "sleep health",
@@ -1252,29 +1266,6 @@
       ]
     },
     {
-      "topic": "altered flexibility glucose kinetics metabolic occurs outlook",
-      "headline": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journals",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "American Physiological Society Journals"
-      ],
-      "newest": "2025-07-10T14:57:50+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journals",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MU3FNLUEwVXk2S294cUJOVHoyNnJwbXNjTWpkNkZ5bEFBSF83dUJjeUw1YVZ3MFVQRy1VRGl0ZlF1aXRHQUVTQ29iWjR2aVdrdEVxcUg1NmE1c01pM0JONXdnM3RQa05OcmQ1TWVJU01qb0dic1E?oc=5",
-          "source": "American Physiological Society Journals",
-          "published": "Thu, 10 Jul 2025 14:57:50 GMT",
-          "seed": "metabolic health",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "2025 cell effects glucose lien lipid metabolism mice",
       "headline": "Effects of Aging on Glucose and Lipid Metabolism in Mice - Lien - 2025 - Aging Cell - Wiley Online Library",
       "category": "metabolic health",
@@ -1292,6 +1283,29 @@
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5ZDhzbzh3a21rWW53RUxkWnRpc01kTmlYVWU5dEtOSkRNOHZUeTF5SGR1YU5VcEc2NVc3VE16QkV1cHBEV2EydzNRY2R0YnBCRTYzOFpRZUkxdXotOVFXUU1hM004TGc2WEJJ?oc=5",
           "source": "Wiley Online Library",
           "published": "Fri, 27 Dec 2024 08:00:00 GMT",
+          "seed": "metabolic health",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "altered flexibility glucose kinetics metabolic occurs outlook",
+      "headline": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journals",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "American Physiological Society Journals"
+      ],
+      "newest": "2025-07-10T14:57:50+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Altered glucose kinetics occurs with aging: a new outlook on metabolic flexibility - American Physiological Society Journals",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MU3FNLUEwVXk2S294cUJOVHoyNnJwbXNjTWpkNkZ5bEFBSF83dUJjeUw1YVZ3MFVQRy1VRGl0ZlF1aXRHQUVTQ29iWjR2aVdrdEVxcUg1NmE1c01pM0JONXdnM3RQa05OcmQ1TWVJU01qb0dic1E?oc=5",
+          "source": "American Physiological Society Journals",
+          "published": "Thu, 10 Jul 2025 14:57:50 GMT",
           "seed": "metabolic health",
           "category": "metabolic health"
         }
@@ -1482,6 +1496,29 @@
       ]
     },
     {
+      "topic": "highest popular product recall receives risk supplement warning",
+      "headline": "Supplement Recall: Popular Product Receives FDA’s Highest Risk Warning - The Healthy",
+      "category": "consumer safety",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Healthy"
+      ],
+      "newest": "2026-11-19T08:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Supplement Recall: Popular Product Receives FDA’s Highest Risk Warning - The Healthy",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObl9pazlVOXNhZkxxUkRQWnM1dE96Yy05eEJhV0V3UmNVZzdWNVNMc2NfV19Sd2kxOFg1UXhaN0x6TjF2aXFpa1Zuc2FGTm9Yc0s3Zlc2LU84RjB4dnFtLVBaaG9WMjRxaE1tS2pucnlwTWk0UDZaVldPT2lEc0JpX1BIaW0xNnJJM3hhMVQ2Nlo?oc=5",
+          "source": "The Healthy",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        }
+      ]
+    },
+    {
       "topic": "consumers product purchase risks serious tianeptine warns",
       "headline": "FDA warns consumers not to purchase or use any tianeptine product due to serious risks - U.S. Food and Drug Administration (.gov)",
       "category": "consumer safety",
@@ -1499,29 +1536,6 @@
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb000OVRfYml2NVNLcDdyZHNJLXNNUWpyYXlwQUx1V0FsVm1KcTZjd3JHb0p1UHQybEVkajIwYUE3QTlmUE5GREplQ3UxT1FqcmZ3NG45TjdGQlh2VVJhQmFzZ3VvZkRxeGtRSDR2TkN3MzN1WkRVbWpXYlJERFZXcXVQalhkajNNeHBKX2RramVKUnNKUHBRY3paOW5BLVdTWGlsc21HRHRqWHBNTjRVcjgzSzAxSGNlbVdyTFl3ZHViWjNCc3l0WFVDZkwzdw?oc=5",
           "source": "U.S. Food and Drug Administration (.gov)",
           "published": "Fri, 03 Apr 2026 01:14:25 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        }
-      ]
-    },
-    {
-      "topic": "cardiovascular potential powder problems recall supplement warns",
-      "headline": "Supplement Powder Recall: FDA Warns of Potential ‘Cardiovascular Problems’ - The Healthy",
-      "category": "consumer safety",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Healthy"
-      ],
-      "newest": "2026-10-08T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Supplement Powder Recall: FDA Warns of Potential ‘Cardiovascular Problems’ - The Healthy",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mQVpzRU9kV3BVcHpvU2dhdU5UWm1ieDRHYkJ5SHl1RmpvaF9OaS1FTjhvbXAtM3RvYUR5SlFIdXFtcmFvalhSTmZLREUwQTVocEFiNkJ4OWREUE1EZkZWaHY1N0RIUC13YVBiSUZSQ3ZoeU1xbjlIQjR3?oc=5",
-          "source": "The Healthy",
-          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
           "seed": "consumer safety",
           "category": "consumer safety"
         }
@@ -1574,6 +1588,29 @@
       ]
     },
     {
+      "topic": "cardiovascular potential powder problems recall supplement warns",
+      "headline": "Supplement Powder Recall: FDA Warns of Potential ‘Cardiovascular Problems’ - The Healthy",
+      "category": "consumer safety",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Healthy"
+      ],
+      "newest": "2026-10-08T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Supplement Powder Recall: FDA Warns of Potential ‘Cardiovascular Problems’ - The Healthy",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mQVpzRU9kV3BVcHpvU2dhdU5UWm1ieDRHYkJ5SHl1RmpvaF9OaS1FTjhvbXAtM3RvYUR5SlFIdXFtcmFvalhSTmZLREUwQTVocEFiNkJ4OWREUE1EZkZWaHY1N0RIUC13YVBiSUZSQ3ZoeU1xbjlIQjR3?oc=5",
+          "source": "The Healthy",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "seed": "consumer safety",
+          "category": "consumer safety"
+        }
+      ]
+    },
+    {
       "topic": "cardiovascular claim disease letters supplements that treat warning",
       "headline": "Warning Letters Supplements that Claim to Treat Cardiovascular Disease - U.S. Food and Drug Administration (.gov)",
       "category": "consumer safety",
@@ -1591,29 +1628,6 @@
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGFWNFBIT3k5U2gtcmhrNEdNRVpsQzJORElEdl8zZE9vRmRDWkh2dmxuWlhyX3V2c3M1M2JDbVpMa2o4YmxmLWdUVFZGcnNVdHhGNUpob2tqLWhWTDRpY09zdDJzTGhodVctQ09iUXlyTE11T3FlSE9NS1JwM2FmTG5DM2NTOUtqNTBCYXNGWjVHVGplV1VrRC1RQVJUNVU3a3M0eWZ3OE4yZmIzbHA0YVA1ZlZQLVNQLUIwN1NfWlhBYVotRDJ1bHd1Z2pzTFhVRjRRb1RkY205RnNSQzZZZTNR?oc=5",
           "source": "U.S. Food and Drug Administration (.gov)",
           "published": "Thu, 17 Nov 2022 08:00:00 GMT",
-          "seed": "consumer safety",
-          "category": "consumer safety"
-        }
-      ]
-    },
-    {
-      "topic": "been effective haven products proven safe",
-      "headline": "7-OH Products Haven’t Been Proven Safe or Effective for Any Use - U.S. Food and Drug Administration (.gov)",
-      "category": "consumer safety",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "U.S. Food and Drug Administration (.gov)"
-      ],
-      "newest": "2025-07-29T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "7-OH Products Haven’t Been Proven Safe or Effective for Any Use - U.S. Food and Drug Administration (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlBVc0VnQXhQbkEyd084ME9aNWhzb0VLWXZTLVZNdm5YSlV3LWJ5R1J6SEctZk9sQ2VNVlhQV2d6dnNRYUQxRVFKSk5ibkN2dnJiOWJLaWxjeEZzTU1SM2tMbThZVlB4NjhfSHEwdGxiU0ZYWjhZakFyNVJMMGVROEx4dkxWaXluX0xYZkpmR0ZXQXJZOFVkTVRn?oc=5",
-          "source": "U.S. Food and Drug Administration (.gov)",
-          "published": "Tue, 29 Jul 2025 07:00:00 GMT",
           "seed": "consumer safety",
           "category": "consumer safety"
         }
@@ -1942,29 +1956,6 @@
       ]
     },
     {
-      "topic": "framework guidance healthy japanese living longevity yojo",
-      "headline": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity - Frontiers",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Frontiers"
-      ],
-      "newest": "2026-11-23T14:04:22+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity - Frontiers",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRWw4VURqcm1xS0REMFY0VVNEb29VNzJEVzA2SXlLQ3VDbV9zMlVzS2c1eFNhN1RLcXdubXpKLVFEQWQ1dHlJdVR5YlZYeEx6akxsN3FzTGJXcERJcE03M3dlaTRKTy1jTGcweDIzSkFrMFFEQkR2aW1jSzFEWEFMY0ljTHUyMklxaWlF?oc=5",
-          "source": "Frontiers",
-          "published": "Mon, 23 Nov 2026 14:04:22 GMT",
-          "seed": "sleep and biological aging",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
       "topic": "dementia less move nearly poorly risk show sleep twice",
       "headline": "Older adults who move less and sleep poorly show nearly twice the dementia risk - Medical Xpress",
       "category": "brain health",
@@ -2103,69 +2094,23 @@
       ]
     },
     {
-      "topic": "boosts drugs patch sleep surgery ultrasound wearable without",
-      "headline": "New wearable ultrasound patch boosts REM sleep without drugs or surgery - Science Daily",
+      "topic": "insomnia sticking",
+      "headline": "Sticking it to insomnia - Johns Hopkins University",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Science Daily"
+        "Johns Hopkins University"
       ],
-      "newest": "2026-11-16T08:00:00+00:00",
+      "newest": "2026-10-09T02:55:35+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery - Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tdUpFV0tZaWtScmZZUFNEYkswYXdhZW5JR3plMkN0RFpjaWkxZURiOGZTemlwS2xNVDlTbkstLVhxX1NVWkN0ZTJlU2o0eG1lZmJydVN0dXU0aTZLamczWjk5YXJsSndaQ1drSmJXaw?oc=5",
-          "source": "Science Daily",
-          "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
-      "topic": "ballistographic behavioural medicine potential sleep technology untapped",
-      "headline": "The untapped potential of ballistographic technology in behavioural sleep medicine - Nature",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Nature"
-      ],
-      "newest": "2026-03-25T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "The untapped potential of ballistographic technology in behavioural sleep medicine - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vN1ZMc25YZTV3M0U0VUZSMWxTQ0w3czZLMFp5Y3EtaVd3WmczUU8xaUFZanlabENYbVFTTXljQmNmT0ZPaHo0Y2lZekg0VVlXaHB4aWVsMDhacWFVeWZz?oc=5",
-          "source": "Nature",
-          "published": "Wed, 25 Mar 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
-      "topic": "bedtime best devices improve routine sleep tech your",
-      "headline": "The Best Sleep Tech Devices To Improve Your Bedtime Routine - Forbes",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Forbes"
-      ],
-      "newest": "2026-06-17T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "The Best Sleep Tech Devices To Improve Your Bedtime Routine - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlU2dTZ0WDBRWU1Hd0RGQXVtYm90bFhXNVRUWUtkV01EczZjdms1TVhCNFdrWHI5VnJsRWhrSWZwU2JiMnpkUEJmc29TWld2VUFBbmQ1ZXdXMG13ajN0UWNnTkNETndoYlMwRWRTcnZIZXZ5UDM0VzFGamxzTU9sMmJfbw?oc=5",
-          "source": "Forbes",
-          "published": "Wed, 17 Jun 2026 07:00:00 GMT",
+          "title": "Sticking it to insomnia - Johns Hopkins University",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Tejh0Nm52TkdmbzE4ZkVPYk9wSTZ1X3ZjWkFYWElhR0hNUkU2dVFDWFNqNEZFVFJDNUFvczJOZ0h0M2V0VWF3TTlNcDJYb3NCZFY5anpQM0hXcmNRX0N4NmdPb2VCNmIzV0Nyc3VOSHo?oc=5",
+          "source": "Johns Hopkins University",
+          "published": "Fri, 09 Oct 2026 02:55:35 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2195,69 +2140,46 @@
       ]
     },
     {
-      "topic": "devices intervening just meet real sleep tech that time track wake wayside will",
-      "headline": "‘Devices that just track sleep will go by the wayside’ — meet the new tech intervening in real time to end 3 a.m. wake-ups - Tom's Guide",
+      "topic": "brain hack improve reviews sleep tried waves wirecutter",
+      "headline": "I Tried to Hack My Brain Waves to Improve My Sleep | Reviews by Wirecutter - The New York Times",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Tom's Guide"
+        "The New York Times"
       ],
-      "newest": "2026-07-31T07:00:00+00:00",
+      "newest": "2026-07-01T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "‘Devices that just track sleep will go by the wayside’ — meet the new tech intervening in real time to end 3 a.m. wake-ups - Tom's Guide",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkZacnVNaFR5T0pnajkyMWhuZmNrWU9XVHlBRGh4TGZ3RWs5SEY1N0lxdXRDUUwySXF4ZlpsaGNMRlF6MGZkbTRIUnVycFhDajVqTjJ5bUNaUldoc0w4cGtXenFFZ0FWbzhXRHBvcnpEZFFYcW5EVEZCb0xsaEtMS3lYcDNqdw?oc=5",
-          "source": "Tom's Guide",
-          "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+          "title": "I Tried to Hack My Brain Waves to Improve My Sleep | Reviews by Wirecutter - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWxMajlUQ2VYcVpHeVliR3JjbHQybF9ZcmYxNTZSNnEyM3RLOUJSX0FaT01QY1hRTkFSaU9SWjVvSVg4Z3ItaFlDM2MyMEpZQTljNGRidXBkbVZtYVh2M3E0S01IRXI2aDNfRjRzVmJvUHhhZ2F6Rkh3N2NhNzBHZDI2MEROdw?oc=5",
+          "source": "The New York Times",
+          "published": "Wed, 01 Jul 2026 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
       ]
     },
     {
-      "topic": "innovator kimba launches novel scent sleep system tech therapy",
-      "headline": "Sleep tech innovator 'Kimba' launches novel scent therapy system - Mugglehead Investment Magazine",
+      "topic": "beauty becoming frontier next sleep tech",
+      "headline": "Sleep Tech Is Becoming Beauty's Next Frontier - BeautyMatter",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Mugglehead Investment Magazine"
+        "BeautyMatter"
       ],
-      "newest": "2026-06-16T07:00:00+00:00",
+      "newest": "2026-08-13T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "Sleep tech innovator 'Kimba' launches novel scent therapy system - Mugglehead Investment Magazine",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTF1Y1NrVFlDeWVZNVV1N3ZFb3Ftb252UW9RbzZKNk9uVEtwRlFvLVk2cjZWUmpNcTZEcmxyNEhwQjczTGtZRTdlVnFQU0pOYnJ3d0lWVkNWX0Rxb2ZraHdlaEFHekxqVDdHTkZJVFJvbHZIYV91NmRWeDl0RVRFVDlCWVhEMXFLN1ZxVTYwVQ?oc=5",
-          "source": "Mugglehead Investment Magazine",
-          "published": "Tue, 16 Jun 2026 07:00:00 GMT",
-          "seed": "intervention sleep technology",
-          "category": "sleep health"
-        }
-      ]
-    },
-    {
-      "topic": "been cohort core feature have identified insomnia prospective surprising",
-      "headline": "A Surprising 'Core Feature of Insomnia' May Have Been Identified in New Prospective Cohort Study - Sleep Review",
-      "category": "sleep health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Sleep Review"
-      ],
-      "newest": "2026-05-08T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "A Surprising 'Core Feature of Insomnia' May Have Been Identified in New Prospective Cohort Study - Sleep Review",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZzhhaFZfUGtNRjdlVTVxZDY1T3dVSDVndWt0emRPNlpoZ1JITnk1bkoyNVlJb1l3U0xmYk15SVFBakh0d2c0TEJSdGFpQW5pNS1KRUhwY2xEUXNtT2NYbTlETG42dHRxcnBWVUtTTF9tN1Q3MmpvSlNwTDlxTFVWZk51dTR3YzNjTmF2WG9UZ1BXdHZlUHpYbGE1OEZSV1M2ZUtxanFXckFIZjh4am5ZQUFORTQwOWtfSVBKdlhQcU42aFktUE5wVk1FZWlwdEpRRm9EN3dZRFlLSmM?oc=5",
-          "source": "Sleep Review",
-          "published": "Fri, 08 May 2026 07:00:00 GMT",
+          "title": "Sleep Tech Is Becoming Beauty's Next Frontier - BeautyMatter",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tek9YQ0RMNllPMm93R1V1ZDU5engyZ3k4LW5XMXd4Ry11TnJoWUI3YVVKanREbnlsZVJ1bXQwTzlyMmRERGRVS3B2LUdLdGl4alh1QXlCYUtRR0M4MnFVLWlPS0xDdTBMLTZDa2FkRGV5SFFNeENBXw?oc=5",
+          "source": "BeautyMatter",
+          "published": "Thu, 13 Aug 2026 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2310,23 +2232,115 @@
       ]
     },
     {
-      "topic": "insomnia korea lands pivotal research trial",
-      "headline": "C&R Research lands US pivotal trial for Korea’s 1st insomnia DTx - Korea Biomedical Review",
+      "topic": "audio best brain headbands more personalized sleep that training",
+      "headline": "The Best Sleep Headbands That Use Personalized Audio, Brain Training And More - Forbes",
       "category": "sleep health",
       "score": 7.0,
       "mention_count": 1,
       "source_count": 1,
       "sources": [
-        "Korea Biomedical Review"
+        "Forbes"
       ],
-      "newest": "2026-06-04T07:00:00+00:00",
+      "newest": "2026-03-10T07:00:00+00:00",
       "recommendation": "Watch: gather more independent coverage before drafting.",
       "items": [
         {
-          "title": "C&R Research lands US pivotal trial for Korea’s 1st insomnia DTx - Korea Biomedical Review",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aMFFKTkRtYjRiVHJZXy15cXNibmVuSGM2WVQzSmZVbkg1Wm9VSWp0ZkpEZEpwOHd3T1VYUVR3aGtYSFdPUFdGVnlQSlVycGd1TWV3YzgzaFVzMnNSM05aX0o5VWlsNlRSRTRva3hR0gFyQVVfeXFMTWtNYWV1MXVtU04wdVRDVXpHNjRNNVBlVzVnbkdoemV5V1N1NUJDVW9NTWdTOFJsYnFzakd6VTRCMkJCV1BTLW1fbUdRMXZPNWNQT25DX0h1SU5LQ3VET1NqdS1zMEdYRlVtT09OMEEzbmhB?oc=5",
-          "source": "Korea Biomedical Review",
-          "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+          "title": "The Best Sleep Headbands That Use Personalized Audio, Brain Training And More - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVjFPZ0VqaWxOV1FKVkJOR0llcU9hZDVIWWNYMkxSOXBsSk5KZHNHc1lSWW1xNV92WF9oajd1blJaUEIzMzFCVUJ4UEd2b3lLSEkzX1cySkhlX1JRcXMweFhwZUhCSzRoVm81cUJRNXlHeGxoamRvZVpDU2hjVnRZLTdaQXUxN3VDTWc?oc=5",
+          "source": "Forbes",
+          "published": "Tue, 10 Mar 2026 07:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "acoustic closed comprehensive device efficacy featuring loop real reports scientific sleep stimulation time wearable",
+      "headline": "A comprehensive study on the efficacy of a wearable sleep aid device featuring closed-loop real-time acoustic stimulation | Scientific Reports - Nature",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Nature"
+      ],
+      "newest": "2023-10-16T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "A comprehensive study on the efficacy of a wearable sleep aid device featuring closed-loop real-time acoustic stimulation | Scientific Reports - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ic0ZFdnlrTzI2WnJOaDdlaGpUN1RTeXBWNVk1LVVkdXl2SmtoTWRwZXpHYmI4U191ZXZ3SjJPaU8xbEFyQVpyTjRDQUtkNmhNUVBGNzNQc0hibm9KeERV?oc=5",
+          "source": "Nature",
+          "published": "Mon, 16 Oct 2023 07:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "device extending promising results sleep suggests tactile time total wearable",
+      "headline": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "PsyPost"
+      ],
+      "newest": "2026-07-18T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "A tactile wearable device suggests promising results for extending total sleep time - PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjh5Qm5oTWdIQS1MY1VfX1BtakVKSFdsTFVUcndic2Zxa2VocmJNVF81cTgwZ08zanh4UHVSMTdjR0t0ckY3T3NOdHZiTDVoUF9Pcjk2LWpwMjRGTk12bXZBRVZsb2lya2J1djdWaGQySXYtRE9DcHRoNFhVM25jNDdXbjZKZ2U4bjJ5dko0S1RNZzZ0aS1tdGVtTW9yTnM3MTVZYzk0dFNyTHFS?oc=5",
+          "source": "PsyPost",
+          "published": "Sat, 18 Jul 2026 07:00:00 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "digital ecosystem interventions into microbiome mood neuroimmune precision signals sleep translating twin",
+      "headline": "AI digital-twin ecosystem translating gut-microbiome–neuroimmune signals into precision sleep–mood interventions - Frontiers",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Frontiers"
+      ],
+      "newest": "2026-03-25T20:01:01+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "AI digital-twin ecosystem translating gut-microbiome–neuroimmune signals into precision sleep–mood interventions - Frontiers",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSV9uVzdVS2tMX21ZZWJKUERmaWhfRkVsZUR0emJMa09ZeEpSU2wwQVhNVk9DZ0FEQUdrNE9xM0x5bExIdy1ldi0tVkkwWU1iYlBxZmpDWTJfbmVxdlhjSTREMWR0bVpIdWNOWjlkZTZTQzZCUk1RUkxUMC1CNTVvam14RFBZdmNlb3BjUDQ2WktCQQ?oc=5",
+          "source": "Frontiers",
+          "published": "Wed, 25 Mar 2026 20:01:01 GMT",
+          "seed": "intervention sleep technology",
+          "category": "sleep health"
+        }
+      ]
+    },
+    {
+      "topic": "checkups circadian improving medicine preventive sleep",
+      "headline": "Preventive circadian medicine: improving health with sleep checkups - Nature",
+      "category": "sleep health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Nature"
+      ],
+      "newest": "2025-09-04T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Preventive circadian medicine: improving health with sleep checkups - Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCU19jRklRaFNJdXhMSzNUdms3OTJlQ2E4dHN3QXRnbTZmZ2RNQXhBOXE3TFpnLW9LNjJqZlRMeC0tLVpURF9ySFdFY0RYZFdmS2lJcGFSeHJ0cklKcmlv?oc=5",
+          "source": "Nature",
+          "published": "Thu, 04 Sep 2025 07:00:00 GMT",
           "seed": "intervention sleep technology",
           "category": "sleep health"
         }
@@ -2356,29 +2370,6 @@
       ]
     },
     {
-      "topic": "anti benefits fight inflammation longevity",
-      "headline": "GLP-1 Anti-Aging and Longevity Benefits: A Way to Fight Inflammation? - Healthline",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Healthline"
-      ],
-      "newest": "2026-06-29T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "GLP-1 Anti-Aging and Longevity Benefits: A Way to Fight Inflammation? - Healthline",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkpCODF1RHNmcGNYVEN2T2xFUldlQlA3RUR5VXc5TG00eTB5NkYzRGRxeF84b0tJM2NMVjhTdTg1YVZIZXBuelpUNkVDZ3pGTDJZT184Y2JHQTh4ek1iUjhsbF9sNlY5eHktRTQ2czhlQXlvdTNVRjVqTTd5blJUSzBjYjF2Zw?oc=5",
-          "source": "Healthline",
-          "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
       "topic": "being frailty inevitable threatens well",
       "headline": "Frailty threatens the health and well-being of older adults, but it’s not inevitable - UCHealth",
       "category": "metabolic health",
@@ -2396,29 +2387,6 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01UFRFb1lQZ1BKRm1naHpaRE9ZN3V3a3hibFkxcnJnNjJYMUswNXZ1alZDN2xjNkFpRWZMOTBJNW1tYU53M2cwQS1kRjZwcFlseUxxYjhmS0xHTjZYOXN5Qmx3dnYyUTNEel9UNnhBZU5RdVpoOHdRM3hR?oc=5",
           "source": "UCHealth",
           "published": "Wed, 22 Apr 2026 07:00:00 GMT",
-          "seed": "GLP-1 and healthy aging",
-          "category": "metabolic health"
-        }
-      ]
-    },
-    {
-      "topic": "adult care cognition frailty integrates that urges",
-      "headline": "ACC Urges Older Adult CVD Care That Integrates Cognition & Frailty - Physicians Weekly",
-      "category": "metabolic health",
-      "score": 7.0,
-      "mention_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Physicians Weekly"
-      ],
-      "newest": "2026-08-27T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "ACC Urges Older Adult CVD Care That Integrates Cognition & Frailty - Physicians Weekly",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTlsMFBLSDlvS016ZDNqalBKMXd4djQ3bGNYSXl4QnJzWlNBTTVqTXF1MnRqeXdvb1NCaUJsVlF6NXhNUlBaY3ptajBzaE9CNmJSeXRVYTU0LU9mNXdDTUxLbWpIY09oZnJUV1VHZHZBNzhHWE5LUHNHVUJYR3M2T1NKcTVoNm01ak42R2E5VVhBSGYxODBSZFAwalVCMGhKbnNLaw?oc=5",
-          "source": "Physicians Weekly",
-          "published": "Thu, 27 Aug 2026 07:00:00 GMT",
           "seed": "GLP-1 and healthy aging",
           "category": "metabolic health"
         }
@@ -2563,6 +2531,52 @@
       ]
     },
     {
+      "topic": "brain changes lifestyle slow than younger",
+      "headline": "Lifestyle Changes May Slow Brain Aging in Adults Younger Than 70 - MedPage Today",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "MedPage Today"
+      ],
+      "newest": "2026-07-13T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Lifestyle Changes May Slow Brain Aging in Adults Younger Than 70 - MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVk9VUG9TWHA5RzEwblBTYVh5WWpfT3FVSzVSV3lEZWZKSTl5NzBEcWtSeVdJYjVhNGxKaEhnM0ZmSUZQRGJtRW9DSk1nMVBjT2xvenBqYmo4VW1sWTkxenBjNzA1T0E?oc=5",
+          "source": "MedPage Today",
+          "published": "Mon, 13 Jul 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
+      "topic": "clocks data makers ozempic patients prove report slower unreviewed zepbound",
+      "headline": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
+      "category": "metabolic health",
+      "score": 7.0,
+      "mention_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Medical Daily"
+      ],
+      "newest": "2026-10-08T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Ozempic and Zepbound Makers Report Slower Aging Clocks, but Unreviewed Data Do Not Prove Patients Age Slower - Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWdRemw2QjhWUTIwcDdFZy1vZC1SV0FWUEdtTThJUllqMERSdU1jNk1KQ195MXBZWHBVRmQ4NHQ1RlJNNTZJUXIxTGNLWUU0WVQ0T2tUazJSWFFkLVVGVXBJZTcxdmdQMnphTFFCZEl4QjFpdnEweWVwb3hGVU5YVFl0N19xeGs?oc=5",
+          "source": "Medical Daily",
+          "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "seed": "GLP-1 and healthy aging",
+          "category": "metabolic health"
+        }
+      ]
+    },
+    {
       "topic": "healthy hsrc standard supports times",
       "headline": "HSRC supports healthy aging - Times-Standard",
       "category": "general wellness",
@@ -2584,27 +2598,6 @@
       ]
     },
     {
-      "topic": "brain care causes cedars down loss memory sinai slow",
-      "headline": "Can You Slow Down Memory Loss? Causes, Care and Brain Health - Cedars-Sinai",
-      "category": "brain health",
-      "score": 4.0,
-      "mention_count": 1,
-      "source_count": 0,
-      "sources": [],
-      "newest": "2026-04-16T07:00:00+00:00",
-      "recommendation": "Watch: gather more independent coverage before drafting.",
-      "items": [
-        {
-          "title": "Can You Slow Down Memory Loss? Causes, Care and Brain Health - Cedars-Sinai",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVdPVEs2b2JzbHRPVVl2aGZrUnVTbG1rQmNvdTllVzFBRlVwVEtFeER2RzVYTGlzVHhuS080bFVOYmNBdVE3NzBaS0VnZkdwM2xVM29SWjJ4V3JNZjJSR0Rybi05ZmtBck5UYkxNaklJeVVrMW1fSm4yM19DOTV3OGdoVlBLNVFseDdBOVJ4TnQ5WXB2VUtJRTd3?oc=5",
-          "source": "",
-          "published": "Thu, 16 Apr 2026 07:00:00 GMT",
-          "seed": "brain health",
-          "category": "brain health"
-        }
-      ]
-    },
-    {
       "topic": "financial hardship medical memory midlife news persistent poorer processing speed tracks",
       "headline": "Persistent financial hardship tracks with poorer memory and processing speed by midlife - News-Medical",
       "category": "brain health",
@@ -2620,6 +2613,27 @@
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbXc0T3J5ejg2MHYwNmNwLVdIeEdWc0V3eG5KYS1iOGhEeEFoWVpPNFZxMWloZU5UUl9mb1doYTZDWGRpanlvbFh0NEZDeGJCOVI1Smh4SFpuS2EwQXhLbXkxcFowd0xjUzcwTmg5dmUxb1U1dVdub3NJcVQyU19nanRLX3ZPam9rSWIzcmJwQzRPbFU3QndJVnpubVcxaDRYOG9aMUlMQmpOQ0FWRV9IZF83NDdOc0FEQURCWXZSOG9HdDdZdWJ4ajM4Z1A2bmpL?oc=5",
           "source": "",
           "published": "Sun, 02 Aug 2026 07:00:00 GMT",
+          "seed": "brain health",
+          "category": "brain health"
+        }
+      ]
+    },
+    {
+      "topic": "brain care causes cedars down loss memory sinai slow",
+      "headline": "Can You Slow Down Memory Loss? Causes, Care and Brain Health - Cedars-Sinai",
+      "category": "brain health",
+      "score": 4.0,
+      "mention_count": 1,
+      "source_count": 0,
+      "sources": [],
+      "newest": "2026-04-16T07:00:00+00:00",
+      "recommendation": "Watch: gather more independent coverage before drafting.",
+      "items": [
+        {
+          "title": "Can You Slow Down Memory Loss? Causes, Care and Brain Health - Cedars-Sinai",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVdPVEs2b2JzbHRPVVl2aGZrUnVTbG1rQmNvdTllVzFBRlVwVEtFeER2RzVYTGlzVHhuS080bFVOYmNBdVE3NzBaS0VnZkdwM2xVM29SWjJ4V3JNZjJSR0Rybi05ZmtBck5UYkxNaklJeVVrMW1fSm4yM19DOTV3OGdoVlBLNVFseDdBOVJ4TnQ5WXB2VUtJRTd3?oc=5",
+          "source": "",
+          "published": "Thu, 16 Apr 2026 07:00:00 GMT",
           "seed": "brain health",
           "category": "brain health"
         }
